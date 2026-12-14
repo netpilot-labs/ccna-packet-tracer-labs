@@ -1,10 +1,14 @@
 # Beginner labs: static NAT, PAT with an ACL and static routing: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/nat-estatico-pat-rutas-estaticas-principiantes/) · [Português](../pt/nat-estatico-pat-rota-estatica-iniciante/)
+
 Three small labs in one file, each with every command kept in the running config so `show running-config` shows how it is done.
 
 **Download:** [`static-nat-pat-static-routing-beginner.pkt`](static-nat-pat-static-routing-beginner.pkt) (12 devices, 9 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 3.3 (IPv4 and IPv6 static routing), 4.1 (NAT), 5.6 (Access control lists).
 
 ## What is in the file
 
@@ -25,7 +29,16 @@ Three small labs in one file, each with every command kept in the running config
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Static NAT: map the web server 192.168.1.10 to 203.0.113.10 and mark the inside and outside interfaces.
+2. PAT: write an extended ACL for 192.168.2.0/24 and use it with `overload` on the outside interface.
+3. Static routing: add a route on each router to the other router's LAN.
+4. Find each part in `show running-config` and run its check below.
+
+## Check your work
 
 1. Static NAT: `show ip nat translations` on its router lists 192.168.1.10 to 203.0.113.10.
 2. PAT: ping out from a 192.168.2.x PC, then `show ip nat translations`.

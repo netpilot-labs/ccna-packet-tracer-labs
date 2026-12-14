@@ -1,10 +1,14 @@
 # IPv6 dual stack with OSPFv3, SLAAC and stateless DHCPv6: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/ipv6-doble-pila-ospfv3-slaac-dhcpv6/) · [Português](../pt/ipv6-dual-stack-ospfv3-slaac-dhcpv6/)
+
 Three 2911 routers run OSPFv2 and OSPFv3 side by side. One site uses static IPv6 on its PCs, the other SLAAC with stateless DHCPv6 for DNS.
 
 **Download:** [`ipv6-dual-stack-ospfv3-dhcpv6.pkt`](ipv6-dual-stack-ospfv3-dhcpv6.pkt) (9 devices, 8 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.8 (IPv6 addressing and prefix), 1.9 (IPv6 address types), 3.4 (Single area OSPFv2).
 
 ## What is in the file
 
@@ -22,7 +26,17 @@ Three 2911 routers run OSPFv2 and OSPFv3 side by side. One site uses static IPv6
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Address the three router links with IPv4 10.0.x.0/30 and IPv6 2001:db8:0:x::/64.
+2. Turn on `ipv6 unicast-routing` and run OSPFv2 and OSPFv3 in area 0 on every router.
+3. Give R1's LAN PCs static IPv6 addresses in 2001:db8:1::/64.
+4. On R3's LAN, give PCs addresses by SLAAC and the DNS server 2001:db8:1::100 by stateless DHCPv6.
+5. Ping every PC from every other PC over IPv6, and find the link-local address of each router interface.
+
+## Check your work
 
 1. On an R3 LAN PC, Desktop > IP Configuration > IPv6 Automatic shows a 2001:db8:3:: address.
 2. From that PC, ping an R1 LAN PC's IPv6 address.

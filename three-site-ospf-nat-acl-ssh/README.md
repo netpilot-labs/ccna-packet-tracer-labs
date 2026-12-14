@@ -1,10 +1,14 @@
 # Three-site enterprise network with OSPF, NAT, ACLs and SSH: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/red-empresarial-tres-sedes-ospf-nat-acl-ssh/) · [Português](../pt/rede-empresa-tres-filiais-ospf-nat-acl-ssh/)
+
 Three ISR 4331 sites in an OSPF triangle with a VLSM plan, PAT to an ISP, a standard and an extended ACL, and SSH-only management with syslog and NTP.
 
 **Download:** [`three-site-ospf-nat-acl-ssh.pkt`](three-site-ospf-nat-acl-ssh.pkt) (14 devices, 14 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.6 (IPv4 addressing and subnetting), 3.4 (Single area OSPFv2), 4.1 (NAT), 4.2 (NTP), 4.8 (SSH remote access), 5.6 (Access control lists).
 
 ## What is in the file
 
@@ -27,7 +31,17 @@ Three ISR 4331 sites in an OSPF triangle with a VLSM plan, PAT to an ISP, a stan
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Split 172.16.0.0/16 into a VLSM plan for the three LANs and the three router links.
+2. Run OSPF area 0 on HQ, BR1 and BR2 and check every LAN reaches every LAN.
+3. Connect HQ to the ISP on 203.0.113.0/30 and add PAT on HQ for all three LANs.
+4. Add the standard ACL that lets only the HQ LAN reach the VTY lines, and the extended ACL on BR2 that stops telnet from BR1's LAN.
+5. On every router: SSH version 2 only with the local user admin, the enable secret, a login banner, and syslog and NTP to 172.16.0.10.
+
+## Check your work
 
 1. From a PC at BR1, ping a PC at HQ and at BR2.
 2. From a PC at HQ: `ssh -l admin 172.16.x.1` to HQ logs in with the secret from the prompt.

@@ -1,10 +1,14 @@
 # Campus network with VLANs, HSRP, EtherChannel and DHCP: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/red-de-campus-vlan-hsrp-etherchannel-dhcp/) · [Português](../pt/rede-de-campus-vlans-hsrp-etherchannel-dhcp/)
+
 Two 3650 core switches share each VLAN's gateway with HSRP and reach four access switches over LACP EtherChannel, with DHCP for every VLAN and a DNS and web server.
 
 **Download:** [`campus-vlans-hsrp-etherchannel-dhcp.pkt`](campus-vlans-hsrp-etherchannel-dhcp.pkt) (11 devices, 23 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 2.1 (VLANs), 2.2 (Trunks and 802.1Q), 2.4 (EtherChannel (LACP)), 3.5 (First hop redundancy), 4.3 (DHCP and DNS).
 
 ## What is in the file
 
@@ -24,7 +28,18 @@ Two 3650 core switches share each VLAN's gateway with HSRP and reach four access
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Create VLANs 10 ADMIN, 20 STAFF, 30 STUDENTS, 40 VOICE and 50 SERVERS on every switch.
+2. Join each core switch to each access switch with an LACP EtherChannel trunk, and the two cores with a two-link LACP EtherChannel.
+3. Give both cores an address in every VLAN and an HSRP group with the virtual gateway .1, CORE1 active.
+4. Make CORE1 the DHCP server for VLANs 10 to 40.
+5. Put the server in VLAN 50 at 10.10.50.10 with DNS and the web page for www.campus.lab.
+6. Set every PC to DHCP and open www.campus.lab from one.
+
+## Check your work
 
 1. A PC on any access switch: Desktop > IP Configuration > DHCP gets a 10.10.x.x address.
 2. Desktop > Web Browser: `www.campus.lab` opens.

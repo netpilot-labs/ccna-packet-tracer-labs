@@ -1,10 +1,14 @@
 # Router-on-a-stick inter-VLAN routing: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/enrutamiento-inter-vlan-router-on-a-stick/) · [Português](../pt/roteamento-entre-vlans-router-on-a-stick/)
+
 One 2911 router routes between three VLANs on a 2960 switch over a single 802.1Q trunk, with two PCs in each VLAN.
 
 **Download:** [`router-on-a-stick-inter-vlan-routing.pkt`](router-on-a-stick-inter-vlan-routing.pkt) (8 devices, 7 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.6 (IPv4 addressing and subnetting), 2.1 (VLANs), 2.2 (Trunks and 802.1Q).
 
 ## What is in the file
 
@@ -21,7 +25,17 @@ One 2911 router routes between three VLANs on a 2960 switch over a single 802.1Q
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. On SW1, create VLAN 10 Sales, VLAN 20 HR and VLAN 30 IT, and put two PC ports in each.
+2. Make SW1 G0/1 an 802.1Q trunk.
+3. On R1, bring up G0/0 and add sub-interfaces G0/0.10, G0/0.20 and G0/0.30 with `encapsulation dot1Q` and the .1 gateway of each VLAN.
+4. Give each PC its static address (.10 or .11) and its VLAN's gateway.
+5. Ping from every VLAN to the other two.
+
+## Check your work
 
 1. On PC-S1, Desktop > Command Prompt: `ping 192.168.20.10` and `ping 192.168.30.11`. The first ping can time out while ARP resolves.
 2. On R1: `show ip interface brief` lists G0/0.10, G0/0.20 and G0/0.30 up.

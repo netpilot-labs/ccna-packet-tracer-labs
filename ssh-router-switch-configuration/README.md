@@ -1,10 +1,14 @@
 # SSH on a router and a switch: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/configurar-ssh-en-router-y-switch/) · [Português](../pt/configurar-ssh-roteador-e-switch/)
+
 A 1941 router and a 2960 switch with SSH version 2 only, a local admin user, an enable secret and a management VLAN, reached from an admin PC.
 
 **Download:** [`ssh-router-switch-configuration.pkt`](ssh-router-switch-configuration.pkt) (3 devices, 2 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 2.8 (Device management access), 4.8 (SSH remote access), 5.3 (Local passwords).
 
 ## What is in the file
 
@@ -16,7 +20,17 @@ A 1941 router and a 2960 switch with SSH version 2 only, a local admin user, an 
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Put R1 (.1), S1 (.2) and the admin PC (.10) on management VLAN 99, 192.168.99.0/24.
+2. On both devices, set the hostname, the domain netlab.local and generate 1024-bit RSA keys.
+3. Turn on `ip ssh version 2`, add the local user admin and the enable secret.
+4. Allow only SSH on the VTY lines with `login local` and a 5-minute timeout.
+5. Log in to both devices from the PC by SSH.
+
+## Check your work
 
 1. On the PC, Command Prompt: `ssh -l admin 192.168.99.1` and `ssh -l admin 192.168.99.2` both log in.
 2. On R1: `show ip ssh` shows version 2.0.

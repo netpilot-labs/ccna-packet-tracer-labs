@@ -1,10 +1,14 @@
 # IPv6 basics: SLAAC and IPv6 static routes: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/ipv6-slaac-rutas-estaticas/) · [Português](../pt/ipv6-basico-slaac-rota-estatica/)
+
 Two 1941 routers with IPv6 unicast routing, SLAAC on both LANs and IPv6 static routes between them.
 
 **Download:** [`ipv6-slaac-static-routing-packet-tracer.pkt`](ipv6-slaac-static-routing-packet-tracer.pkt) (8 devices, 7 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.8 (IPv6 addressing and prefix), 1.9 (IPv6 address types), 3.3 (IPv4 and IPv6 static routing).
 
 ## What is in the file
 
@@ -21,7 +25,17 @@ Two 1941 routers with IPv6 unicast routing, SLAAC on both LANs and IPv6 static r
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Turn on `ipv6 unicast-routing` on both routers.
+2. Address the router link 2001:db8:12::/64 and set the link-local addresses FE80::1 and FE80::2.
+3. Give each LAN its /64 and let the PCs take addresses by SLAAC.
+4. Add an IPv6 static route on each router to the other LAN.
+5. Ping every PC from every other PC over IPv6.
+
+## Check your work
 
 1. Each PC: Desktop > IP Configuration > IPv6 Automatic gets a 2001:db8:1:: or 2001:db8:2:: address.
 2. Ping across the routers over IPv6. Then `show ipv6 route` shows the static routes.

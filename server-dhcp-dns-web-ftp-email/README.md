@@ -1,10 +1,14 @@
 # Server services lab: DHCP, DNS, web, FTP and email: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/servidores-dhcp-dns-web-ftp-correo/) · [Português](../pt/servidor-dhcp-dns-web-ftp-email/)
+
 Three small networks joined by a 2911 router share one server for DHCP (through a relay), DNS, a web page, FTP with a user account and email with two mailboxes.
 
 **Download:** [`server-dhcp-dns-web-ftp-email.pkt`](server-dhcp-dns-web-ftp-email.pkt) (11 devices, 10 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 4.3 (DHCP and DNS), 4.6 (DHCP client and relay), 4.9 (TFTP and FTP).
 
 ## What is in the file
 
@@ -24,7 +28,17 @@ Three small networks joined by a 2911 router share one server for DHCP (through 
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Give each hostel network its subnet (192.168.10, 20 and 30.0/24) on its own router interface.
+2. On the server at 192.168.100.10, add a DHCP pool per hostel and set `ip helper-address` on the router.
+3. Add the DNS record and the web page for www.hostel.lab.
+4. Add the FTP user student and the mail users alice and bob on the domain hostel.lab.
+5. Set up email for alice on PC-A1 and for bob on PC-B1, and send a message between them.
+
+## Check your work
 
 1. A PC in each network gets an address by DHCP.
 2. Desktop > Web Browser: `www.hostel.lab` shows the welcome text.

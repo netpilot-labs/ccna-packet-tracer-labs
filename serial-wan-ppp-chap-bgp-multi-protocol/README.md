@@ -1,10 +1,14 @@
 # Serial WAN with PPP CHAP, HDLC, OSPF, EIGRP, RIPv2 and eBGP: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/wan-serial-ppp-chap-ospf-eigrp-rip-bgp/) · [Português](../pt/wan-serial-ppp-chap-hdlc-ospf-eigrp-rip-bgp/)
+
 Four 2911 routers in a chain of serial links (PPP with CHAP, HDLC, PPP) run OSPF, EIGRP and RIPv2 with redistribution, and eBGP to an ISP.
 
 **Download:** [`serial-wan-ppp-chap-bgp-multi-protocol.pkt`](serial-wan-ppp-chap-bgp-multi-protocol.pkt) (9 devices, 8 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.2 (Network topology architectures), 3.1 (Routing table), 3.2 (Router forwarding decisions), 3.4 (Single area OSPFv2).
 
 ## What is in the file
 
@@ -22,7 +26,18 @@ Four 2911 routers in a chain of serial links (PPP with CHAP, HDLC, PPP) run OSPF
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Add HWIC-2T modules and cable R1 to R4 in a chain with serial links.
+2. Set PPP with CHAP on R1-R2, HDLC on R2-R3 and PPP on R3-R4.
+3. Run OSPF on R1 (area 1) and R2 (the ABR to area 0), EIGRP 100 between R2 and R3, and RIPv2 between R3 and R4.
+4. Redistribute between the protocols until every LAN reaches every LAN.
+5. On R4, bring up eBGP AS 65002 to the ISP in AS 65001, which advertises 8.8.8.8/32.
+6. Read `show ip route` on R1 and name the source of each route.
+
+## Check your work
 
 1. On R1: `show interfaces serial0/0/0` shows encapsulation PPP, up and up.
 2. From PC1, ping PC4 and `8.8.8.8`.

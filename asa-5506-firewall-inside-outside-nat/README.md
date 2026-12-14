@@ -1,10 +1,14 @@
 # ASA 5506-X firewall: inside, outside, PAT and inspection: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/firewall-asa-5506-x-inside-outside-pat/) · [Português](../pt/firewall-asa-5506-inside-outside-pat/)
+
 An ASA 5506-X gives inside PCs DHCP and PAT to the outside, inspects ICMP and HTTP so replies come back, and lets nothing in from outside.
 
 **Download:** [`asa-5506-firewall-inside-outside-nat.pkt`](asa-5506-firewall-inside-outside-nat.pkt) (6 devices, 5 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.1 (Network components), 4.1 (NAT), 4.3 (DHCP and DNS).
 
 ## What is in the file
 
@@ -19,7 +23,17 @@ An ASA 5506-X gives inside PCs DHCP and PAT to the outside, inspects ICMP and HT
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Name and address the ASA's inside (G1/2, security 100) and outside (G1/1, security 0) interfaces.
+2. Run a DHCP server on the inside for the two PCs.
+3. Add a default route to R1 at 209.165.200.225.
+4. Add dynamic PAT from inside to outside.
+5. Add the inspection policy for ICMP and HTTP, then show that the outside cannot start a connection in.
+
+## Check your work
 
 1. An inside PC gets a 192.168.1.x address by DHCP.
 2. From it, ping 10.10.10.10 and open `http://10.10.10.10`.

@@ -1,10 +1,14 @@
 # IoT smart home with a home gateway and IoT server: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/casa-inteligente-iot/) · [Português](../pt/casa-inteligente-iot-home-gateway/)
+
 A home gateway, an IoT server, a smart door, lamp, motion detector and webcam registered to it, and a smartphone that controls them.
 
 **Download:** [`iot-smart-home-packet-tracer.pkt`](iot-smart-home-packet-tracer.pkt) (7 devices, 1 link). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.1 (Network components), 1.2 (Network topology architectures), 1.11 (Wireless principles).
 
 ## What is in the file
 
@@ -20,7 +24,16 @@ A home gateway, an IoT server, a smart door, lamp, motion detector and webcam re
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Set the home gateway's SSID to HOME.
+2. Turn on the IoT service on the server with user admin / admin123.
+3. Join the door, lamp, motion detector and webcam to HOME and register each one to the IoT server.
+4. Join the smartphone to HOME, log in to the IoT server and switch the lamp on and off.
+
+## Check your work
 
 1. Give the devices about 2 minutes to register with the IoT server.
 2. On the smartphone, Desktop > IoT Monitor: set the server address to 192.168.25.10 (not the home gateway's 192.168.25.1) and log in as admin / admin123. Door1, Lamp1, Motion1 and Cam1 are listed.

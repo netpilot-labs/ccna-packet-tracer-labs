@@ -1,10 +1,14 @@
 # Email, web and DNS servers: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/servidor-de-correo-web-y-dns/) · [Português](../pt/servidor-de-email-web-dns/)
+
 A DNS server, a web server and a mail server with two users on one LAN, with email set up on two PCs.
 
 **Download:** [`email-web-dns-server-packet-tracer.pkt`](email-web-dns-server-packet-tracer.pkt) (8 devices, 7 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.1 (Network components), 4.3 (DHCP and DNS).
 
 ## What is in the file
 
@@ -21,7 +25,17 @@ A DNS server, a web server and a mail server with two users on one LAN, with ema
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Give the DNS, web and mail servers 192.168.1.2, .3 and .4.
+2. Add the DNS record for www.netlab.com and the web page on the web server.
+3. Add the domain netlab.com and the users user1 and user2 on the mail server.
+4. Set up email for user1 on PC1 and user2 on PC2.
+5. Send mail from user1 to user2 and open www.netlab.com by name on every PC.
+
+## Check your work
 
 1. Desktop > Web Browser: `www.netlab.com` opens on every PC.
 2. On PC1, Desktop > Email: send a message to user2. On PC2, Receive.

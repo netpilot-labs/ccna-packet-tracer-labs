@@ -1,10 +1,14 @@
 # Wireless LAN controller with lightweight APs and WPA2-Enterprise: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/controlador-wlc-ap-ligeros-wpa2-enterprise-radius/) · [Português](../pt/controladora-wlc-ap-lightweight-radius-wpa2-enterprise/)
+
 A WLC-2504 runs two lightweight access points with a staff WLAN on WPA2-Enterprise against a RADIUS server and a guest WLAN on WPA2-PSK.
 
 **Download:** [`wireless-lan-controller-lightweight-ap-radius.pkt`](wireless-lan-controller-lightweight-ap-radius.pkt) (9 devices, 6 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 2.6 (Wireless architectures and AP modes), 2.7 (WLAN component connections), 2.9 (Wireless LAN GUI configuration), 5.8 (AAA), 5.9 (Wireless security protocols), 5.10 (WLAN with WPA2 PSK).
 
 ## What is in the file
 
@@ -22,7 +26,17 @@ A WLC-2504 runs two lightweight access points with a staff WLAN on WPA2-Enterpri
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. On the 3650, create VLAN 10 management, VLAN 20 STAFF and VLAN 30 GUEST, and route between them.
+2. Give the WLC 10.0.10.5 and let the two lightweight APs get addresses by DHCP and join it.
+3. Point the WLC at the RADIUS server 10.0.10.20 with key Radius123, and add the user staff1 on the server.
+4. Create WLAN STAFF with WPA2-Enterprise and WLAN GUEST with WPA2-PSK Guest2026.
+5. Join one laptop to each WLAN and ping its gateway.
+
+## Check your work
 
 1. The two LAP-PT access points join the controller (their link lights turn green).
 2. Laptop-Staff joins STAFF with the RADIUS user and pings its gateway. Laptop-Guest joins GUEST and pings its gateway.

@@ -1,10 +1,14 @@
 # IP phones and a voice VLAN on exact models: 2811, 3650, 3560, hub and AP: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/telefonia-ip-vlan-de-voz-cme/) · [Português](../pt/telefonia-ip-vlan-de-voz-cme/)
+
 A lab built to an exact device list and ports: a 2811 running the phone service, a 3650-24PS core, a 3560-24PS floor switch, a hub, an access point and two 7960 IP phones, with a note per subnet on the canvas.
 
 **Download:** [`ip-phones-voice-vlan-cme-exact-models.pkt`](ip-phones-voice-vlan-cme-exact-models.pkt) (10 devices, 8 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.1 (Network components), 2.1 (VLANs), 2.2 (Trunks and 802.1Q).
 
 ## What is in the file
 
@@ -23,7 +27,17 @@ A lab built to an exact device list and ports: a 2811 running the phone service,
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Place every device with the exact model and name from the prompt, and cable each port as listed.
+2. Create data VLAN 10 and voice VLAN 20 and route both on CORE.
+3. On FLOOR1, set the phone ports with the data VLAN and `switchport voice vlan 20`.
+4. On EDGE, set up the phone service with extensions 1001 and 1002.
+5. Call one phone from the other, and ping PC2 and LAP1 from PC1.
+
+## Check your work
 
 1. Every device has the name and model from the prompt and sits on the port named.
 2. PHONE1 and PHONE2 each show one of the extensions 1001 and 1002 (which phone gets which depends on the order they register). Dial the other phone's extension: it rings.

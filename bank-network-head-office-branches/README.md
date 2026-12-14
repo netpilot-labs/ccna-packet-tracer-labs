@@ -1,10 +1,14 @@
 # Bank network: head office and three branches: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/red-bancaria-oficina-central-y-sucursales/) · [Português](../pt/rede-de-banco-matriz-e-agencias/)
+
 A head office with dual ISP edge routers, an HSRP core, department and voice VLANs, a server farm and staff wireless, plus three branches, all in OSPF area 0.
 
 **Download:** [`bank-network-head-office-branches.pkt`](bank-network-head-office-branches.pkt) (30 devices, 29 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.2 (Network topology architectures), 2.1 (VLANs), 3.4 (Single area OSPFv2), 3.5 (First hop redundancy), 4.3 (DHCP and DNS).
 
 ## What is in the file
 
@@ -43,7 +47,17 @@ A head office with dual ISP edge routers, an HSRP core, department and voice VLA
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. At head office, create VLANs for Management, Tellers, Loans, Servers and Voice, and give the two core switches HSRP for each one.
+2. Connect the two edge routers to the two ISPs.
+3. Put the DHCP, DNS and web servers in the server farm, the access point on the staff network and the IP phones on the voice VLAN.
+4. At each branch, set up the router, the switch, two PCs and an IP phone.
+5. Run OSPF area 0 between all sites and open the head office web server by name from every branch.
+
+## Check your work
 
 1. From a PC in each branch, Desktop > Web Browser opens the head office web server by name.
 2. On a head office core switch: `show standby brief`.

@@ -1,10 +1,14 @@
 # Small office wireless network with WPA2, DHCP, DNS and a web server: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/red-inalambrica-oficina-wpa2-dhcp-dns-web/) · [Português](../pt/rede-sem-fio-escritorio-wpa2-dhcp-dns-web/)
+
 A 1941 router, a 2960 switch, an access point with WPA2-PSK, a server for DHCP, DNS and a web page, three wireless laptops, a smartphone and two wired PCs.
 
 **Download:** [`small-office-wireless-wpa2-dhcp-dns-web.pkt`](small-office-wireless-wpa2-dhcp-dns-web.pkt) (10 devices, 5 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 1.2 (Network topology architectures), 1.11 (Wireless principles), 4.3 (DHCP and DNS), 5.9 (Wireless security protocols), 5.10 (WLAN with WPA2 PSK).
 
 ## What is in the file
 
@@ -23,7 +27,17 @@ A 1941 router, a 2960 switch, an access point with WPA2-PSK, a server for DHCP, 
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Address the LAN 192.168.1.0/24: router .1, server .10.
+2. On the server, turn on DHCP, DNS and the web page for www.office.lab.
+3. On the access point, set SSID OFFICE with WPA2-PSK key Office2026.
+4. Give the laptops and the smartphone wireless cards and join them to OFFICE.
+5. Open www.office.lab from a wireless client.
+
+## Check your work
 
 1. Each laptop and the phone show a wireless link to AP1 and a 192.168.1.x address from the server.
 2. On a laptop, Desktop > Web Browser: `www.office.lab` opens.

@@ -1,10 +1,14 @@
 # DHCP on a router for VLANs and a remote LAN with ip helper-address: Cisco Packet Tracer lab (.pkt)
 
+English · [Español](../es/servidor-dhcp-en-router-ip-helper-address/) · [Português](../pt/servidor-dhcp-no-roteador-ip-helper-address/)
+
 A 1941 router serves DHCP to two VLANs through router-on-a-stick and to a second router's LAN through a DHCP relay.
 
 **Download:** [`dhcp-server-router-packet-tracer.pkt`](dhcp-server-router-packet-tracer.pkt) (10 devices, 9 links). Packet Tracer 9.0 or later.
 
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-14: every check below passed there.
+
+**CCNA 200-301:** covers topics 2.1 (VLANs), 4.3 (DHCP and DNS), 4.6 (DHCP client and relay).
 
 ## What is in the file
 
@@ -23,7 +27,16 @@ A 1941 router serves DHCP to two VLANs through router-on-a-stick and to a second
 
 Every device is configured: open the CLI tab, or Config for PCs and servers, to see the commands.
 
-## How to check it works
+## Tasks
+
+Practice on blank devices in a new Packet Tracer file, or find each step in this one:
+
+1. Set up router-on-a-stick on R1 for VLAN 10 and VLAN 20, gateway .1.
+2. On R1, exclude the first ten addresses of each network and add a DHCP pool per network with DNS 8.8.8.8.
+3. Add a pool for R2's LAN 192.168.30.0/24 and set `ip helper-address` on R2's LAN interface.
+4. Set every PC to DHCP and check which pool each address came from.
+
+## Check your work
 
 1. Each PC: Desktop > IP Configuration > DHCP gets an address from its own pool.
 2. On R1: `show ip dhcp binding` lists every PC.
