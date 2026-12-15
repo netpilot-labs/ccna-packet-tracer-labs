@@ -1,45 +1,214 @@
-# Cisco Packet Tracer labs (.pkt files)
+# CCNA Packet Tracer labs: free .pkt files for CCNA 200-301
 
 English · [Español](es/) · [Português](pt/)
 
-Free Cisco Packet Tracer lab files, each opened and checked in real Packet Tracer, each with the exact prompt that built it, a task list to practice and the checks to confirm your work. Download a `.pkt`, open it, and follow its page.
+Free labs for every CCNA 200-301 v1.1 exam topic that Cisco Packet Tracer can show, in six sections and in learning
+order. Each lab has three files: a **start** file (cabled, nothing configured), the **solution**, and a **broken**
+version with planted faults to troubleshoot. Every file is opened and checked in real Packet Tracer before it is
+published, and each lab page shows the screenshots from that check. No sign-up needed.
 
-| Lab | Topic | CCNA 200-301 topics | File |
-|---|---|---|---|
-| [Beginner labs: static NAT, PAT with an ACL and static routing](static-nat-pat-static-routing-beginner/) | Beginner | 3.3, 4.1, 5.6 | [`static-nat-pat-static-routing-beginner.pkt`](static-nat-pat-static-routing-beginner/static-nat-pat-static-routing-beginner.pkt) |
-| [Campus network with VLANs, HSRP, EtherChannel and DHCP](campus-vlans-hsrp-etherchannel-dhcp/) | Campus design | 2.1, 2.2, 2.4, 3.5, 4.3 | [`campus-vlans-hsrp-etherchannel-dhcp.pkt`](campus-vlans-hsrp-etherchannel-dhcp/campus-vlans-hsrp-etherchannel-dhcp.pkt) |
-| [DHCP on a router for VLANs and a remote LAN with ip helper-address](dhcp-server-router-packet-tracer/) | DHCP | 2.1, 4.3, 4.6 | [`dhcp-server-router-packet-tracer.pkt`](dhcp-server-router-packet-tracer/dhcp-server-router-packet-tracer.pkt) |
-| [SSH on a router and a switch](ssh-router-switch-configuration/) | Device security | 2.8, 4.8, 5.3 | [`ssh-router-switch-configuration.pkt`](ssh-router-switch-configuration/ssh-router-switch-configuration.pkt) |
-| [ASA 5506-X firewall: inside, outside, PAT and inspection](asa-5506-firewall-inside-outside-nat/) | Firewalls and VPN | 1.1, 4.1, 4.3 | [`asa-5506-firewall-inside-outside-nat.pkt`](asa-5506-firewall-inside-outside-nat/asa-5506-firewall-inside-outside-nat.pkt) |
-| [IPv6 basics: SLAAC and IPv6 static routes](ipv6-slaac-static-routing-packet-tracer/) | IPv6 | 1.8, 1.9, 3.3 | [`ipv6-slaac-static-routing-packet-tracer.pkt`](ipv6-slaac-static-routing-packet-tracer/ipv6-slaac-static-routing-packet-tracer.pkt) |
-| [IPv6 dual stack with OSPFv3, SLAAC and stateless DHCPv6](ipv6-dual-stack-ospfv3-dhcpv6/) | IPv6 | 1.8, 1.9, 3.4 | [`ipv6-dual-stack-ospfv3-dhcpv6.pkt`](ipv6-dual-stack-ospfv3-dhcpv6/ipv6-dual-stack-ospfv3-dhcpv6.pkt) |
-| [IoT smart home with a home gateway and IoT server](iot-smart-home-packet-tracer/) | IoT | 1.1, 1.2, 1.11 | [`iot-smart-home-packet-tracer.pkt`](iot-smart-home-packet-tracer/iot-smart-home-packet-tracer.pkt) |
-| [Bank network: head office and three branches](bank-network-head-office-branches/) | Network design projects | 1.2, 2.1, 3.4, 3.5, 4.3 | [`bank-network-head-office-branches.pkt`](bank-network-head-office-branches/bank-network-head-office-branches.pkt) |
-| [Three-site enterprise network with OSPF, NAT, ACLs and SSH](three-site-ospf-nat-acl-ssh/) | Routing and security | 1.6, 3.4, 4.1, 4.2, 4.8, 5.6 | [`three-site-ospf-nat-acl-ssh.pkt`](three-site-ospf-nat-acl-ssh/three-site-ospf-nat-acl-ssh.pkt) |
-| [Email, web and DNS servers](email-web-dns-server-packet-tracer/) | Servers and services | 1.1, 4.3 | [`email-web-dns-server-packet-tracer.pkt`](email-web-dns-server-packet-tracer/email-web-dns-server-packet-tracer.pkt) |
-| [Server services lab: DHCP, DNS, web, FTP and email](server-dhcp-dns-web-ftp-email/) | Servers and services | 4.3, 4.6, 4.9 | [`server-dhcp-dns-web-ftp-email.pkt`](server-dhcp-dns-web-ftp-email/server-dhcp-dns-web-ftp-email.pkt) |
-| [Router-on-a-stick inter-VLAN routing](router-on-a-stick-inter-vlan-routing/) | VLANs and inter-VLAN routing | 1.6, 2.1, 2.2 | [`router-on-a-stick-inter-vlan-routing.pkt`](router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing.pkt) |
-| [IP phones and a voice VLAN on exact models: 2811, 3650, 3560, hub and AP](ip-phones-voice-vlan-cme-exact-models/) | Voice and exact topologies | 1.1, 2.1, 2.2 | [`ip-phones-voice-vlan-cme-exact-models.pkt`](ip-phones-voice-vlan-cme-exact-models/ip-phones-voice-vlan-cme-exact-models.pkt) |
-| [Serial WAN with PPP CHAP, HDLC, OSPF, EIGRP, RIPv2 and eBGP](serial-wan-ppp-chap-bgp-multi-protocol/) | WAN and routing protocols | 1.2, 3.1, 3.2, 3.4 | [`serial-wan-ppp-chap-bgp-multi-protocol.pkt`](serial-wan-ppp-chap-bgp-multi-protocol/serial-wan-ppp-chap-bgp-multi-protocol.pkt) |
-| [Small office wireless network with WPA2, DHCP, DNS and a web server](small-office-wireless-wpa2-dhcp-dns-web/) | Wireless | 1.2, 1.11, 4.3, 5.9, 5.10 | [`small-office-wireless-wpa2-dhcp-dns-web.pkt`](small-office-wireless-wpa2-dhcp-dns-web/small-office-wireless-wpa2-dhcp-dns-web.pkt) |
-| [Wireless LAN controller with lightweight APs and WPA2-Enterprise](wireless-lan-controller-lightweight-ap-radius/) | Wireless | 2.6, 2.7, 2.9, 5.8, 5.9, 5.10 | [`wireless-lan-controller-lightweight-ap-radius.pkt`](wireless-lan-controller-lightweight-ap-radius/wireless-lan-controller-lightweight-ap-radius.pkt) |
+Live now: 6 of 51 labs. The rest are published section by section as they pass. Watch or star the
+repository to hear when a section lands.
 
-The CCNA column gives the CCNA 200-301 v1.1 exam topics each lab covers, numbered as in Cisco's published list ([exam topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf)). These labs are not from Cisco or its Networking Academy and are not graded: they are plain `.pkt` files.
+## The labs
+
+
+### 1. Network fundamentals
+
+| # | Lab | CCNA topics | Level | Time | Course day |
+|---|---|---|---|---|---|
+| 1 | Your first network: cabling, CLI basics and ping (coming) | 1.1, 1.6 | ⭐ | 20 min | 1, 4 |
+| 2 | Cables and interfaces: speed, duplex and interface errors (coming) | 1.3, 1.4 | ⭐ | 25 min | 2, 9 |
+| 3 | How a switch learns: the MAC address table, flooding and aging (coming) | 1.13 | ⭐ | 20 min | 5, 6 |
+| 4 | IPv4 addressing, private ranges and checking a client's IP settings (coming) | 1.6, 1.7, 1.10 | ⭐ | 25 min | 7, 8 |
+| 5 | Subnetting with VLSM: one block split across three LANs (coming) | 1.6 | ⭐⭐ | 35 min | 13, 14, 15 |
+| 6 | TCP and UDP in simulation mode: a web page and a DNS lookup (coming) | 1.5 | ⭐ | 25 min | 30 |
+| 7 | IPv6 addressing: global, link-local, unique local and EUI-64 (coming) | 1.8, 1.9 | ⭐⭐ | 30 min | 31, 32, 33 |
+| 8 | Wireless basics: SSID, channels and a home router (coming) | 1.11 | ⭐ | 20 min | 55 |
+| 9 | Project: a small office with wireless, DHCP, DNS and a web server (coming) | 1.1, 1.2, 1.11, 4.3, 5.10 | ⭐⭐ | 60 min | - |
+
+
+### 2. Network access
+
+| # | Lab | CCNA topics | Level | Time | Course day |
+|---|---|---|---|---|---|
+| 10 | [VLANs: access ports for data and voice](2-network-access/10-vlans-access-ports-data-voice/) | 2.1 | ⭐ | 25 min | 16, 46 |
+| 11 | [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-network-access/11-trunks-802-1q-native-vlan/) | 2.1, 2.2 | ⭐⭐ | 30 min | 17, 19 |
+| 12 | [Router-on-a-stick inter-VLAN routing](2-network-access/12-router-on-a-stick-inter-vlan-routing/) | 1.6, 2.1, 2.2 | ⭐⭐ | 35 min | 18 |
+| 13 | [Inter-VLAN routing on a layer 3 switch with SVIs](2-network-access/13-layer-3-switch-svi-inter-vlan-routing/) | 2.1, 3.1 | ⭐⭐ | 30 min | 18 |
+| 14 | [CDP and LLDP: map a network you cannot see](2-network-access/14-cdp-lldp-neighbor-discovery/) | 2.3 | ⭐ | 20 min | 36 |
+| 15 | Rapid PVST+: root bridge, port roles, PortFast and BPDU guard (coming) | 2.5 | ⭐⭐ | 40 min | 20, 21, 22 |
+| 16 | EtherChannel with LACP, layer 2 and layer 3 (coming) | 2.4 | ⭐⭐ | 35 min | 23 |
+| 17 | Managing devices: console, Telnet and SSH (coming) | 2.8, 4.8 | ⭐ | 30 min | 42 |
+| 18 | [IP phones on a voice VLAN](2-network-access/18-ip-phones-voice-vlan/) | 1.1, 2.1 | ⭐⭐ | 40 min | 46 |
+| 19 | A wireless LAN controller, lightweight APs and the WLAN GUI (coming) | 2.6, 2.7, 2.9 | ⭐⭐⭐ | 50 min | 56, 58 |
+| 20 | Project: a campus with VLANs, EtherChannel, HSRP and DHCP (coming) | 2.1, 2.2, 2.4, 3.5, 4.3 | ⭐⭐⭐ | 90 min | - |
+
+
+### 3. IP connectivity
+
+| # | Lab | CCNA topics | Level | Time | Course day |
+|---|---|---|---|---|---|
+| 21 | Reading the routing table: codes, AD, metric and longest prefix match (coming) | 3.1, 3.2 | ⭐⭐ | 30 min | 11, 12 |
+| 22 | IPv4 static routes: network, host and default routes (coming) | 3.3 | ⭐ | 30 min | 11 |
+| 23 | A floating static route as a backup link (coming) | 3.2, 3.3 | ⭐⭐ | 25 min | 11, 24 |
+| 24 | IPv6 static routing and SLAAC (coming) | 1.8, 3.3 | ⭐⭐ | 35 min | 32, 33 |
+| 25 | Single-area OSPF: neighbors on point-to-point links (coming) | 3.4 | ⭐⭐ | 35 min | 26 |
+| 26 | OSPF on a shared LAN: DR and BDR election and the router ID (coming) | 3.4 | ⭐⭐ | 35 min | 27, 28 |
+| 27 | OSPF: a default route, passive interfaces and cost (coming) | 3.1, 3.4 | ⭐⭐ | 35 min | 28 |
+| 28 | First hop redundancy with HSRP (coming) | 3.5 | ⭐⭐ | 30 min | 29 |
+| 29 | Project: three sites with OSPF, NAT, ACLs and SSH (coming) | 1.6, 3.4, 4.1, 4.2, 4.8, 5.6 | ⭐⭐⭐ | 90 min | - |
+
+
+### 4. IP services
+
+| # | Lab | CCNA topics | Level | Time | Course day |
+|---|---|---|---|---|---|
+| 30 | Inside source NAT: static and with a pool (coming) | 4.1 | ⭐⭐ | 30 min | 44, 45 |
+| 31 | PAT (NAT overload) to the internet (coming) | 3.3, 4.1 | ⭐ | 30 min | 45 |
+| 32 | NTP: a server, clients and checking the clock (coming) | 4.2 | ⭐ | 20 min | 37 |
+| 33 | A DHCP server on a router (coming) | 4.3, 4.6 | ⭐ | 25 min | 39 |
+| 34 | DHCP relay with ip helper-address (coming) | 4.3, 4.6 | ⭐⭐ | 30 min | 39 |
+| 35 | DNS, web and email servers (coming) | 4.3 | ⭐ | 30 min | 38 |
+| 36 | SNMP and syslog: what the network tells you (coming) | 4.4, 4.5 | ⭐⭐ | 30 min | 40, 41 |
+| 37 | QoS: classify and mark voice traffic (coming) | 4.7 | ⭐⭐⭐ | 40 min | 46, 47 |
+| 38 | TFTP and FTP: back up and restore a configuration (coming) | 4.9 | ⭐ | 25 min | 43 |
+| 39 | Project: a server farm with DHCP, DNS, web, FTP and email (coming) | 4.3, 4.6, 4.9 | ⭐⭐ | 60 min | - |
+
+
+### 5. Security fundamentals
+
+| # | Lab | CCNA topics | Level | Time | Course day |
+|---|---|---|---|---|---|
+| 40 | Device access with local passwords and enable secret (coming) | 5.3 | ⭐ | 20 min | 4 |
+| 41 | Standard ACLs (coming) | 5.6 | ⭐⭐ | 30 min | 34 |
+| 42 | Extended ACLs (coming) | 5.6 | ⭐⭐ | 35 min | 35 |
+| 43 | Port security (coming) | 5.7 | ⭐ | 25 min | 49 |
+| 44 | DHCP snooping against a rogue DHCP server (coming) | 5.7 | ⭐⭐ | 30 min | 50 |
+| 45 | Dynamic ARP inspection (coming) | 5.7 | ⭐⭐ | 30 min | 51 |
+| 46 | AAA: logins checked by a RADIUS server (coming) | 2.8, 5.8 | ⭐⭐ | 35 min | 48 |
+| 47 | A site-to-site IPsec VPN between two routers (coming) | 5.5 | ⭐⭐⭐ | 45 min | 53 |
+| 48 | A WLAN with WPA2 PSK in the GUI (coming) | 2.9, 5.9, 5.10 | ⭐ | 25 min | 57, 58 |
+| 49 | Project: a bank head office and branches (coming) | 1.6, 2.1, 3.4, 4.1, 5.6 | ⭐⭐⭐ | 120 min | - |
+
+
+### 6. Automation and programmability
+
+| # | Lab | CCNA topics | Level | Time | Course day |
+|---|---|---|---|---|---|
+| 50 | Controller-based networking with the Packet Tracer network controller (coming) | 6.2, 6.3 | ⭐⭐ | 35 min | 62 |
+| 51 | REST API calls and JSON from a PC to the network controller (coming) | 6.5, 6.7 | ⭐⭐⭐ | 40 min | 60, 61 |
+
+"Course day" matches each lab to the days of Jeremy's IT Lab free CCNA course ([playlist](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ)), so you can do
+the lab after the video. The CCNA column uses the topic numbers of Cisco's published exam list ([exam topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf)).
+These labs are not from Cisco and are not graded: they are plain `.pkt` files for practice.
+
+
+## Labs from the first set
+
+Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab when its section lands.
+
+- [Project: a small office with wireless, DHCP, DNS and a web server](small-office-wireless-wpa2-dhcp-dns-web/) (becomes lab 9)
+- [Managing devices: console, Telnet and SSH](ssh-router-switch-configuration/) (becomes lab 17)
+- [A wireless LAN controller, lightweight APs and the WLAN GUI](wireless-lan-controller-lightweight-ap-radius/) (becomes lab 19)
+- [Project: a campus with VLANs, EtherChannel, HSRP and DHCP](campus-vlans-hsrp-etherchannel-dhcp/) (becomes lab 20)
+- [IPv6 static routing and SLAAC](ipv6-slaac-static-routing-packet-tracer/) (becomes lab 24)
+- [Project: three sites with OSPF, NAT, ACLs and SSH](three-site-ospf-nat-acl-ssh/) (becomes lab 29)
+- [PAT (NAT overload) to the internet](static-nat-pat-static-routing-beginner/) (becomes lab 31)
+- [A DHCP server on a router](dhcp-server-router-packet-tracer/) (becomes lab 33)
+- [DNS, web and email servers](email-web-dns-server-packet-tracer/) (becomes lab 35)
+- [Project: a server farm with DHCP, DNS, web, FTP and email](server-dhcp-dns-web-ftp-email/) (becomes lab 39)
+- [Project: a bank head office and branches](bank-network-head-office-branches/) (becomes lab 49)
+
+## Exam topic coverage
+
+| Topic | What | Lab |
+|---|---|---|
+| 1.1 | Network components | 1, 9, 18 |
+| 1.2 | Network topology architectures | 9 |
+| 1.3 | Interface and cabling types | 2 |
+| 1.4 | Interface and cable issues | 2 |
+| 1.5 | TCP and UDP | 6 |
+| 1.6 | IPv4 addressing and subnetting | 1, 4, 5, 12, 29, 49 |
+| 1.7 | Private IPv4 addressing | 4 |
+| 1.8 | IPv6 addressing and prefix | 7, 24 |
+| 1.9 | IPv6 address types | 7 |
+| 1.10 | Client IP settings | 4 |
+| 1.11 | Wireless principles | 8, 9 |
+| 1.12 | Virtualization | Not in Packet Tracer: Server virtualization, containers and VRFs: Packet Tracer has no hypervisor or containers. |
+| 1.13 | Switching concepts | 3 |
+| 2.1 | VLANs | 10, 11, 12, 13, 18, 20, 49 |
+| 2.2 | Trunks and 802.1Q | 11, 12, 20 |
+| 2.3 | CDP and LLDP | 14 |
+| 2.4 | EtherChannel (LACP) | 16, 20 |
+| 2.5 | Rapid PVST+ | 15 |
+| 2.6 | Wireless architectures and AP modes | 19 |
+| 2.7 | WLAN component connections | 19 |
+| 2.8 | Device management access | 17, 46 |
+| 2.9 | Wireless LAN GUI configuration | 19, 48 |
+| 3.1 | Routing table | 13, 21, 27 |
+| 3.2 | Router forwarding decisions | 21, 23 |
+| 3.3 | IPv4 and IPv6 static routing | 22, 23, 24, 31 |
+| 3.4 | Single-area OSPFv2 | 25, 26, 27, 29, 49 |
+| 3.5 | First hop redundancy | 20, 28 |
+| 4.1 | NAT | 29, 30, 31, 49 |
+| 4.2 | NTP | 29, 32 |
+| 4.3 | DHCP and DNS | 9, 20, 33, 34, 35, 39 |
+| 4.4 | SNMP | 36 |
+| 4.5 | Syslog | 36 |
+| 4.6 | DHCP client and relay | 33, 34, 39 |
+| 4.7 | QoS per-hop behavior | 37 |
+| 4.8 | SSH remote access | 17, 29 |
+| 4.9 | TFTP and FTP | 38, 39 |
+| 5.1 | Security concepts | Not in Packet Tracer: Threats, vulnerabilities and exploits are concepts, not configuration. |
+| 5.2 | Security program elements | Not in Packet Tracer: User awareness, training and physical access control are a program, not configuration. |
+| 5.3 | Local passwords | 40 |
+| 5.4 | Password policies | Not in Packet Tracer: Password policy, MFA, certificates and biometrics are policy. Labs 40 and 46 configure the parts a device holds. |
+| 5.5 | IPsec VPNs | 47 |
+| 5.6 | Access control lists | 29, 41, 42, 49 |
+| 5.7 | Layer 2 security | 43, 44, 45 |
+| 5.8 | AAA | 46 |
+| 5.9 | Wireless security protocols | 48 |
+| 5.10 | WLAN with WPA2 PSK | 9, 48 |
+| 6.1 | Automation and network management | Not in Packet Tracer: How automation changes network management is a concept. |
+| 6.2 | Controller-based networking | 50 |
+| 6.3 | Software-defined architecture | 50 |
+| 6.4 | AI and machine learning | Not in Packet Tracer: AI and machine learning in network operations: no Packet Tracer feature. |
+| 6.5 | REST APIs | 51 |
+| 6.6 | Ansible and Terraform | Not in Packet Tracer: Ansible and Terraform do not run inside Packet Tracer. |
+| 6.7 | JSON | 51 |
+
+## Beyond the CCNA
+
+| Lab | Why it is extra |
+|---|---|
+| [IPv6 dual stack with OSPFv3 and DHCPv6](ipv6-dual-stack-ospfv3-dhcpv6/) | OSPFv3 and DHCPv6 go past the CCNA list |
+| [Serial WAN with PPP, CHAP and BGP](serial-wan-ppp-chap-bgp-multi-protocol/) | PPP and BGP left the CCNA in 2020 |
+| [ASA 5506 firewall: inside, outside and NAT](asa-5506-firewall-inside-outside-nat/) | an ASA is a CCNP Security device |
+| [IoT smart home](iot-smart-home-packet-tracer/) | IoT is not on the CCNA list |
 
 ## How these files are made
 
-Each lab is built by [NetPilot](https://netpilot.io) from one plain-English prompt, then opened in real Cisco Packet Tracer, where the checks on its page are run (pings, web pages, logins). A file is added here only after it passes. Each lab's page says which Packet Tracer version it was checked in and when.
+Each lab is built by [NetPilot](https://netpilot.io) from one plain-English prompt that names every device and port,
+three times: the solution, the start file and the broken file. Then each file is opened in real Cisco Packet Tracer,
+the page's checks are run on the solution and each fault's symptom on the broken file, and the screenshots are taken
+there. A file is published only after it passes. For example, lab 10's prompt:
+
+> Build me a Cisco Packet Tracer file for a VLAN lab with access ports for data and voice. One 2960 switch SW1 and four PCs. VLAN 10 SALES (192.168.10.0/24), VLAN 20 ENG (192.168.20.0/24) and VLAN 50 VOICE. PC-S1 and PC-S2 on SW1 F0/1 and F0/2 in VLAN 10 at 192.168.10.11 and .12, PC-E1 and PC-E2 on SW1 F0/3 and F0/4 in VLAN 20 at 192.168.20.11 and .12. F0/1 to F0/4 are static access ports with switchport voice vlan 50. Every unused port from F0/5 to F0/24 and G0/1 to G0/2 is shut down. PCs in the same VLAN ping each other, and PCs in different VLANs cannot. Do not ask me questions.
 
 ## Get a Packet Tracer file for your own lab
 
 Describe the network you need (devices, models, VLANs, addresses, protocols) and get a `.pkt` back:
 
-- **NetPilot app:** [app.netpilot.io](https://app.netpilot.io/sign-in), then download the file from the export card.
+- **NetPilot app:** [app.netpilot.io](https://app.netpilot.io/sign-in?utm_source=github&utm_medium=readme&utm_campaign=ccna-labs), then download the file from the export card.
 - **ChatGPT:** add [the NetPilot plugin](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32) and ask for a Packet Tracer file.
 - **Claude:** add [the NetPilot connector](https://claude.ai/directory/netpilot) and ask for a Packet Tracer file.
 
 Using Packet Tracer 8.2? Say so in the prompt and you get a file that opens there.
 
-Questions or a lab you want added: [open an issue](https://github.com/netpilot-labs/ccna-packet-tracer-labs/issues).
+## Want a lab that is not here?
+
+[Request a lab](https://github.com/netpilot-labs/ccna-packet-tracer-labs/issues/new?template=request-a-lab.yml). Every change is in the [change log](CHANGELOG.md).
+The whole set is one download on the [releases page](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases).
 
 By the NetPilot team. Lab files under the [BSD 3-Clause license](LICENSE).

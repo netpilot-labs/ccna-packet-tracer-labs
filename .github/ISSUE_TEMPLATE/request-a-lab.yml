@@ -1,0 +1,29 @@
+name: Request a lab
+description: Ask for a Packet Tracer lab that is not in the set yet
+title: "Lab request: "
+labels: ["lab request"]
+body:
+  - type: textarea
+    id: lab
+    attributes:
+      label: The lab you want
+      description: The topic and what the network should have (devices, models, VLANs, protocols). No school or personal details, please.
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Closest CCNA section
+      options:
+        - 1. Network fundamentals
+        - 2. Network access
+        - 3. IP connectivity
+        - 4. IP services
+        - 5. Security fundamentals
+        - 6. Automation and programmability
+        - Not on the CCNA
+  - type: input
+    id: version
+    attributes:
+      label: Your Packet Tracer version
+      placeholder: "9.0.1"
