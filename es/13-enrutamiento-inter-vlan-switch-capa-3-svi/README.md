@@ -1,14 +1,16 @@
 # 13. Enrutamiento inter-VLAN en un switch de capa 3 con SVIs: laboratorio de Cisco Packet Tracer (.pkt)
 
-[English](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/) · Español · [Português](../../pt/13-roteamento-entre-vlans-switch-camada-3-svi/)
+[English](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) · Español · [Português](../../pt/13-roteamento-entre-vlans-switch-camada-3-svi/)
 
-![Espacio de trabajo de Packet Tracer del laboratorio: MLS1, SW1, PC1, PC2, PC3, PC4, PC5](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/topology.png)
+![Espacio de trabajo de Packet Tracer del laboratorio: MLS1, SW1, PC1, PC2, PC3, PC4, PC5](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/topology.png)
 
 Un switch multicapa 3560 enruta entre tres VLANs con SVIs, una en sus propios puertos y dos por un troncal hacia un 2960.
 
-**Sección:** 2. Acceso a la red · **Nivel:** ⭐⭐ · **Tiempo:** unos 30 minutos
+**Sección:** 2. Conmutación y acceso a la red · **Nivel:** ⭐⭐ · **Tiempo:** unos 30 minutos
 
-**CCNA 200-301:** cubre los temas 2.1 (VLANs), 3.1 (Tabla de enrutamiento).
+**CCNA 200-301 v2.0:** 2.1.a (Interfaces de capa 2 y capa 3), 2.1.d (Interfaces virtuales de switch (SVI)), 2.4 (Conectividad de capa 2 y 3 con show, ping y traceroute).
+
+**v1.1, último día de examen 2 de febrero de 2027:** 2.1 (VLANs), 3.1 (Tabla de enrutamiento).
 
 ## Qué aprendes
 
@@ -20,9 +22,9 @@ Un switch multicapa 3560 enruta entre tres VLANs con SVIs, una en sus propios pu
 
 | Archivo | Qué es |
 |---|---|
-| [`layer-3-switch-svi-inter-vlan-routing-start.pkt`](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
-| [`layer-3-switch-svi-inter-vlan-routing-solution.pkt`](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-solution.pkt) | El laboratorio terminado |
-| [`layer-3-switch-svi-inter-vlan-routing-broken.pkt`](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
+| [`layer-3-switch-svi-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`layer-3-switch-svi-inter-vlan-routing-solution.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-solution.pkt) | El laboratorio terminado |
+| [`layer-3-switch-svi-inter-vlan-routing-broken.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -52,15 +54,15 @@ Abre el archivo de inicio y:
 
 1. En PC1, Desktop > Command Prompt: `ping 192.168.20.12` y `ping 192.168.30.11`. Respuesta de PC4 y de PC5. El primer ping puede fallar mientras se resuelve ARP.
 
-   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/check-1.png)
+   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/check-1.png)
 
 2. En MLS1: `show ip route`. Rutas C para 192.168.10.0/24, 192.168.20.0/24 y 192.168.30.0/24 en Vlan10, Vlan20 y Vlan30.
 
-   ![En Packet Tracer: Comprueba tu trabajo 2](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/check-2.png)
+   ![En Packet Tracer: Comprueba tu trabajo 2](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/check-2.png)
 
 3. En MLS1: `show ip interface brief`. Vlan10, Vlan20 y Vlan30 up/up con 192.168.10.1, 192.168.20.1 y 192.168.30.1.
 
-   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/check-3.png)
+   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/check-3.png)
 
 ## Trampas comunes del examen
 
@@ -142,13 +144,13 @@ interface FastEthernet0/4
 
 1. **Síntoma:** PC1, PC2 y PC5 hacen ping a su puerta de enlace, pero ninguno llega a otra VLAN. `show ip route` en MLS1 no tiene rutas C. **Corrección:** En MLS1, `ip routing`.
 
-   ![Síntoma 1](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/fault-1.png)
+   ![Síntoma 1](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/fault-1.png)
 
-   ![Síntoma 1](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/fault-1b.png)
+   ![Síntoma 1](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/fault-1b.png)
 
 2. **Síntoma:** PC3 y PC4 no hacen ping a 192.168.20.1, y `show ip interface brief` muestra Vlan20 administratively down. **Corrección:** En MLS1 interface Vlan20, `no shutdown`.
 
-   ![Síntoma 2](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/fault-2.png)
+   ![Síntoma 2](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/images/fault-2.png)
 
 </details>
 

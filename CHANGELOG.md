@@ -2,6 +2,17 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-15: organised for CCNA 200-301 v2.0
+
+The new exam starts on 3 February 2027. The last day to take v1.1 is 2 February 2027. Lab numbers and lab files are unchanged.
+
+- The sections now follow the five v2.0 domains, plus Foundations for labs that v2.0 does not name.
+- The section 2 folder is now `2-switching-and-network-access`. It was `2-network-access`.
+- The front page starts with the eight v2.0 topics that ask you to troubleshoot, and the labs with a broken file for each.
+- Every lab page shows its topics in v2.0 and in v1.1. The v1.1 index stays until its last test day.
+- Added: a guide to AI prompts for network operations, topics 5.1 and 5.2, in English, Spanish and Portuguese.
+- Built and waiting for their check in Packet Tracer: 52 OSPFv3, 53 Root guard and storm control, 54 SCP, 56 Client troubleshooting.
+
 ## 2026-12-15: section 2, network access, the first six labs
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.

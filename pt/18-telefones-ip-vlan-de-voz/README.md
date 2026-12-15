@@ -1,14 +1,16 @@
 # 18. Telefones IP numa VLAN de voz: laboratório do Cisco Packet Tracer (.pkt)
 
-[English](../../2-network-access/18-ip-phones-voice-vlan/) · [Español](../../es/18-telefonos-ip-vlan-de-voz/) · Português
+[English](../../2-switching-and-network-access/18-ip-phones-voice-vlan/) · [Español](../../es/18-telefonos-ip-vlan-de-voz/) · Português
 
-![Área de trabalho do Packet Tracer do laboratório: R1, SW1, PC1, PHONE1, PHONE2](../../2-network-access/18-ip-phones-voice-vlan/images/topology.png)
+![Área de trabalho do Packet Tracer do laboratório: R1, SW1, PC1, PHONE1, PHONE2](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/topology.png)
 
 Dois telefones IP 7960 num 3560-24PS recebem endereço e ramal de um roteador 2811, numa VLAN de voz ao lado da VLAN de dados.
 
-**Seção:** 2. Acesso à rede · **Nível:** ⭐⭐ · **Tempo:** uns 40 minutos
+**Seção:** 2. Switching e acesso à rede · **Nível:** ⭐⭐ · **Tempo:** uns 40 minutos
 
-**CCNA 200-301:** cobre os tópicos 1.1 (Componentes de rede), 2.1 (VLANs).
+**CCNA 200-301 v2.0:** 1.7 (DHCPv4: cliente, servidor e relay), 2.2.c (Portas para telefones IP).
+
+**v1.1, último dia de prova 2 de fevereiro de 2027:** 1.1 (Componentes de rede), 2.1 (VLANs).
 
 ## O que você aprende
 
@@ -20,9 +22,9 @@ Dois telefones IP 7960 num 3560-24PS recebem endereço e ramal de um roteador 28
 
 | Arquivo | O que é |
 |---|---|
-| [`ip-phones-voice-vlan-start.pkt`](../../2-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
-| [`ip-phones-voice-vlan-solution.pkt`](../../2-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-solution.pkt) | O laboratório pronto |
-| [`ip-phones-voice-vlan-broken.pkt`](../../2-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
+| [`ip-phones-voice-vlan-start.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`ip-phones-voice-vlan-solution.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-solution.pkt) | O laboratório pronto |
+| [`ip-phones-voice-vlan-broken.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 
 Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-15: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
@@ -51,19 +53,19 @@ Abra o arquivo inicial e:
 
 1. Clique no PHONE1 e depois no PHONE2, aba GUI. Um mostra o ramal 1001 e o outro o 1002 (a ordem segue a ordem em que se registram).
 
-   ![No Packet Tracer: Confira seu trabalho 1](../../2-network-access/18-ip-phones-voice-vlan/images/check-1.png)
+   ![No Packet Tracer: Confira seu trabalho 1](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/check-1.png)
 
-   ![No Packet Tracer: Confira seu trabalho 1](../../2-network-access/18-ip-phones-voice-vlan/images/check-1b.png)
+   ![No Packet Tracer: Confira seu trabalho 1](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/check-1b.png)
 
 2. Num telefone, tire o fone do gancho e disque o ramal do outro. O outro telefone toca. Atenda e a ligação conecta.
 
-   ![No Packet Tracer: Confira seu trabalho 2](../../2-network-access/18-ip-phones-voice-vlan/images/check-2.png)
+   ![No Packet Tracer: Confira seu trabalho 2](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/check-2.png)
 
 3. No SW1: `show interfaces f0/1 switchport`. No PC1, Desktop > Command Prompt: `ipconfig`. Access Mode VLAN: 10, Voice VLAN: 20. O PC1 tem um endereço 10.1.10.x com gateway 10.1.10.1.
 
-   ![No Packet Tracer: Confira seu trabalho 3](../../2-network-access/18-ip-phones-voice-vlan/images/check-3.png)
+   ![No Packet Tracer: Confira seu trabalho 3](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/check-3.png)
 
-   ![No Packet Tracer: Confira seu trabalho 3](../../2-network-access/18-ip-phones-voice-vlan/images/check-3b.png)
+   ![No Packet Tracer: Confira seu trabalho 3](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/check-3b.png)
 
 ## Pegadinhas comuns da prova
 
@@ -174,13 +176,13 @@ end
 
 1. **Sintoma:** Nenhum telefone mostra um ramal. O PHONE1 para em Configuring CM List, embora `show ip dhcp binding` no R1 tenha uma concessão 10.1.20.x. **Correção:** No pool VOICE do R1, `option 150 ip 10.1.20.1`.
 
-   ![Sintoma 1](../../2-network-access/18-ip-phones-voice-vlan/images/fault-1.png)
+   ![Sintoma 1](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/fault-1.png)
 
-   ![Sintoma 1](../../2-network-access/18-ip-phones-voice-vlan/images/fault-1b.png)
+   ![Sintoma 1](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/fault-1b.png)
 
 2. **Sintoma:** O PHONE2 fica em Configuring Vlan e não mostra ramal. **Correção:** No SW1 F0/2, `switchport voice vlan 20`.
 
-   ![Sintoma 2](../../2-network-access/18-ip-phones-voice-vlan/images/fault-2.png)
+   ![Sintoma 2](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/fault-2.png)
 
 </details>
 

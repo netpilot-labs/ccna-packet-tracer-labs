@@ -6,9 +6,11 @@ English · [Español](../../es/18-telefonos-ip-vlan-de-voz/) · [Português](../
 
 Two 7960 IP phones on a 3560-24PS get their addresses and extensions from a 2811 router, on a voice VLAN beside the data VLAN.
 
-**Section:** 2. Network access · **Level:** ⭐⭐ · **Time:** about 40 minutes
+**Section:** 2. Switching and Network Access · **Level:** ⭐⭐ · **Time:** about 40 minutes
 
-**CCNA 200-301:** covers topics 1.1 (Network components), 2.1 (VLANs).
+**CCNA 200-301 v2.0:** 1.7 (DHCPv4 client, server and relay), 2.2.c (Ports for IP phones).
+
+**v1.1, last test day 2 February 2027:** 1.1 (Network components), 2.1 (VLANs).
 
 ## What you learn
 
@@ -186,6 +188,6 @@ end
 
 ---
 
-[← Previous](../../2-network-access/14-cdp-lldp-neighbor-discovery/) · [All CCNA labs](../../README.md)
+[← Previous](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/) · [All CCNA labs](../../README.md)
 
 Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20IP%20phones%20on%20a%20voice%20VLAN.%20One%202811%20router%20R1%20running%20the%20IP%20phone%20service%2C%20one%203560-24PS%20switch%20SW1%2C%20two%207960%20IP%20phones%20PHONE1%20and%20PHONE2%20and%20one%20PC%20PC1.%20R1%20Fa0%2F0%20to%20SW1%20G0%2F1%2C%20an%20802.1Q%20trunk%20with%20sub-interfaces%20Fa0%2F0.10%20%28data%20VLAN%2010%2C%2010.1.10.1%2F24%29%20and%20Fa0%2F0.20%20%28voice%20VLAN%2020%2C%2010.1.20.1%2F24%29.%20PHONE1%20on%20SW1%20F0%2F1%2C%20PHONE2%20on%20SW1%20F0%2F2%2C%20PC1%20on%20SW1%20F0%2F3.%20F0%2F1%20to%20F0%2F3%20are%20access%20ports%20in%20VLAN%2010%20with%20switchport%20voice%20vlan%2020.%20R1%20is%20the%20DHCP%20server%3A%20pool%20DATA%20for%2010.1.10.0%2F24%20with%20gateway%2010.1.10.1%2C%20pool%20VOICE%20for%2010.1.20.0%2F24%20with%20gateway%2010.1.20.1%20and%20option%20150%20ip%2010.1.20.1.%20telephony-service%20with%20max-ephones%202%2C%20max-dn%202%2C%20ip%20source-address%2010.1.20.1%20port%202000%20and%20auto%20assign%201%20to%202%2C%20ephone-dn%201%20number%201001%20and%20ephone-dn%202%20number%201002.%20Both%20phones%20register%20and%20call%20each%20other%2C%20PC1%20gets%20a%2010.1.10.x%20address.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=18-ip-phones-voice-vlan).

@@ -6,9 +6,11 @@ English · [Español](../../es/12-enrutamiento-inter-vlan-router-on-a-stick/) ·
 
 One 2911 router routes between three VLANs on a 2960 switch over a single 802.1Q trunk, with two PCs in each VLAN.
 
-**Section:** 2. Network access · **Level:** ⭐⭐ · **Time:** about 35 minutes
+**Section:** 2. Switching and Network Access · **Level:** ⭐⭐ · **Time:** about 35 minutes
 
-**CCNA 200-301:** covers topics 1.6 (IPv4 addressing and subnetting), 2.1 (VLANs), 2.2 (Trunks and 802.1Q).
+**CCNA 200-301 v2.0:** 1.3 (IPv4 addressing and subnetting), 2.1.b (802.1Q trunks).
+
+**v1.1, last test day 2 February 2027:** 1.6 (IPv4 addressing and subnetting), 2.1 (VLANs), 2.2 (Trunks and 802.1Q).
 
 ## What you learn
 
@@ -167,6 +169,6 @@ end
 
 ---
 
-[← Previous](../../2-network-access/11-trunks-802-1q-native-vlan/) · [All CCNA labs](../../README.md) · [Next →](../../2-network-access/13-layer-3-switch-svi-inter-vlan-routing/)
+[← Previous](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/) · [All CCNA labs](../../README.md) · [Next →](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/)
 
 Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20router-on-a-stick%20inter-VLAN%20routing.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20and%20six%20PCs%3A%20PC-S1%20and%20PC-S2%20in%20VLAN%2010%20%28Sales%2C%20192.168.10.0%2F24%29%20on%20SW1%20F0%2F1%20and%20F0%2F2%2C%20PC-H1%20and%20PC-H2%20in%20VLAN%2020%20%28HR%2C%20192.168.20.0%2F24%29%20on%20F0%2F3%20and%20F0%2F4%2C%20PC-I1%20and%20PC-I2%20in%20VLAN%2030%20%28IT%2C%20192.168.30.0%2F24%29%20on%20F0%2F5%20and%20F0%2F6.%20R1%20G0%2F0%20is%20an%20802.1Q%20trunk%20to%20SW1%20G0%2F1%20with%20sub-interfaces%20G0%2F0.10%2C%20G0%2F0.20%2C%20G0%2F0.30%20using%20.1%20as%20each%20gateway.%20PCs%20use%20static%20addresses%20.10%20and%20.11.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=12-router-on-a-stick-inter-vlan-routing).

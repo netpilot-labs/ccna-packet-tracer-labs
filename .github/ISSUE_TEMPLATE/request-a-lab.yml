@@ -15,12 +15,12 @@ body:
     attributes:
       label: Closest CCNA section
       options:
-        - 1. Network fundamentals
-        - 2. Network access
-        - 3. IP connectivity
-        - 4. IP services
-        - 5. Security fundamentals
-        - 6. Automation and programmability
+        - 1. Network Infrastructure and Connectivity
+        - 2. Switching and Network Access
+        - 3. IP Routing
+        - 4. Network Services and Security
+        - 5. AI, and Network Operations and Management
+        - Foundations
         - Not on the CCNA
   - type: input
     id: version

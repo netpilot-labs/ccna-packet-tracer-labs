@@ -6,9 +6,11 @@ English · [Español](../../es/11-troncales-802-1q-vlan-nativa/) · [Português]
 
 Two 2960 switches carry two VLANs over one static 802.1Q trunk with native VLAN 99 and a pruned allowed list.
 
-**Section:** 2. Network access · **Level:** ⭐⭐ · **Time:** about 30 minutes
+**Section:** 2. Switching and Network Access · **Level:** ⭐⭐ · **Time:** about 30 minutes
 
-**CCNA 200-301:** covers topics 2.1 (VLANs), 2.2 (Trunks and 802.1Q).
+**CCNA 200-301 v2.0:** 2.1.b (802.1Q trunks), 2.4 (Layer 2 and layer 3 connectivity with show, ping and traceroute).
+
+**v1.1, last test day 2 February 2027:** 2.1 (VLANs), 2.2 (Trunks and 802.1Q).
 
 ## What you learn
 
@@ -157,6 +159,6 @@ end
 
 ---
 
-[← Previous](../../2-network-access/10-vlans-access-ports-data-voice/) · [All CCNA labs](../../README.md) · [Next →](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/)
+[← Previous](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/) · [All CCNA labs](../../README.md) · [Next →](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/)
 
 Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20802.1Q%20trunk%20lab.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20VLAN%2010%20SALES%20%28192.168.10.0%2F24%29%2C%20VLAN%2020%20ENG%20%28192.168.20.0%2F24%29%20and%20VLAN%2099%20NATIVE%20on%20both%20switches.%20PC-A1%20on%20SW1%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.11%2C%20PC-B1%20on%20SW1%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.11%2C%20PC-A2%20on%20SW2%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.12%2C%20PC-B2%20on%20SW2%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.12.%20G0%2F1%20on%20both%20switches%20is%20a%20static%20802.1Q%20trunk%20with%20switchport%20nonegotiate%2C%20native%20VLAN%2099%20and%20allowed%20VLANs%2010%2C%2020%20and%2099.%20PC-A1%20pings%20PC-A2%20and%20PC-B1%20pings%20PC-B2%20across%20the%20trunk.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=11-trunks-802-1q-native-vlan).

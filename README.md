@@ -1,107 +1,148 @@
-# CCNA Packet Tracer labs: free .pkt files for CCNA 200-301
+# CCNA Packet Tracer labs: free .pkt files for CCNA 200-301 v2.0
 
 English · [Español](es/) · [Português](pt/)
 
-Free labs for every CCNA 200-301 v1.1 exam topic that Cisco Packet Tracer can show, in six sections and in learning
-order. Each lab has three files: a **start** file (cabled, nothing configured), the **solution**, and a **broken**
-version with planted faults to troubleshoot. Every file is opened and checked in real Packet Tracer before it is
-published, and each lab page shows the screenshots from that check. No sign-up needed.
+Free Cisco Packet Tracer labs for the new CCNA exam, 200-301 v2.0 (CCNA 2.0), grouped by its five domains. Each lab has
+three files: a **start** file (cabled, nothing configured), the **solution**, and a **broken** version with planted
+faults to troubleshoot. Every file is opened and checked in real Packet Tracer before it is published, and each lab
+page shows the screenshots from that check. No sign-up needed.
 
-Live now: 6 of 51 labs. The rest are published section by section as they pass. Watch or star the
-repository to hear when a section lands.
+**Which version is your exam?** v2.0 starts on 3 February 2027. The last day to take v1.1 is 2 February 2027. The exam
+code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
+[v1.1 coverage](#taking-ccna-v11).
+
+Live now: 6 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
+when new ones land.
+
+## CCNA v2.0 troubleshooting labs
+
+Eight of the 29 topics in v2.0 start with "Troubleshoot" or "Diagnose". None did in v1.1. Open the **broken** file of
+these labs, find the planted faults with `show` commands and ping, fix them, then check yourself against the fault list
+at the bottom of the lab's page.
+
+| v2.0 topic | What you troubleshoot | Labs with a broken file for it |
+|---|---|---|
+| 1.1 | Interface and cable issues | 2. Cables and interfaces: speed, duplex and interface errors (coming) |
+| 1.3 | IPv4 addressing and subnetting | 12. [Router-on-a-stick inter-VLAN routing](2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/)<br>1. Your first network: cabling, CLI basics and ping (coming)<br>4. IPv4 addressing, private ranges and checking a client's IP settings (coming)<br>5. Subnetting with VLSM: one block split across three LANs (coming) |
+| 1.4 | IPv6 addressing and prefixes | 7. IPv6 addressing: global, link-local, unique local and EUI-64 (coming)<br>24. IPv6 static routing and SLAAC (coming) |
+| 1.6 | Wired and wireless client connectivity | 56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming)<br>4. IPv4 addressing, private ranges and checking a client's IP settings (coming)<br>8. Wireless basics: SSID, channels and a home router (coming)<br>9. Project: a small office with wireless, DHCP, DNS and a web server (coming)<br>48. A WLAN with WPA2 PSK in the GUI (coming) |
+| 1.7 | DHCPv4 client, server and relay | 18. [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/)<br>33. A DHCP server on a router (coming)<br>34. DHCP relay with ip helper-address (coming)<br>56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming) |
+| 2.4 | Layer 2 and layer 3 connectivity with show, ping and traceroute | 11. [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-switching-and-network-access/11-trunks-802-1q-native-vlan/)<br>13. [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/)<br>1. Your first network: cabling, CLI basics and ping (coming) |
+| 3.2 | IPv4 and IPv6 static routing | 22. IPv4 static routes: network, host and default routes (coming)<br>23. A floating static route as a backup link (coming)<br>24. IPv6 static routing and SLAAC (coming) |
+| 4.4 | DNS record issues | 35. DNS, web and email servers (coming)<br>55. DNS records: A, AAAA and CNAME, and the faults they cause (coming)<br>39. Project: a server farm with DHCP, DNS, web, FTP and email (coming) |
+
+Every other lab has a broken file too.
 
 ## The labs
 
 
-### 1. Network fundamentals
+### 1. Network Infrastructure and Connectivity
 
-| # | Lab | CCNA topics | Level | Time | Course day |
-|---|---|---|---|---|---|
-| 1 | Your first network: cabling, CLI basics and ping (coming) | 1.1, 1.6 | ⭐ | 20 min | 1, 4 |
-| 2 | Cables and interfaces: speed, duplex and interface errors (coming) | 1.3, 1.4 | ⭐ | 25 min | 2, 9 |
-| 3 | How a switch learns: the MAC address table, flooding and aging (coming) | 1.13 | ⭐ | 20 min | 5, 6 |
-| 4 | IPv4 addressing, private ranges and checking a client's IP settings (coming) | 1.6, 1.7, 1.10 | ⭐ | 25 min | 7, 8 |
-| 5 | Subnetting with VLSM: one block split across three LANs (coming) | 1.6 | ⭐⭐ | 35 min | 13, 14, 15 |
-| 6 | TCP and UDP in simulation mode: a web page and a DNS lookup (coming) | 1.5 | ⭐ | 25 min | 30 |
-| 7 | IPv6 addressing: global, link-local, unique local and EUI-64 (coming) | 1.8, 1.9 | ⭐⭐ | 30 min | 31, 32, 33 |
-| 8 | Wireless basics: SSID, channels and a home router (coming) | 1.11 | ⭐ | 20 min | 55 |
-| 9 | Project: a small office with wireless, DHCP, DNS and a web server (coming) | 1.1, 1.2, 1.11, 4.3, 5.10 | ⭐⭐ | 60 min | - |
+25% of the v2.0 exam.
 
-
-### 2. Network access
-
-| # | Lab | CCNA topics | Level | Time | Course day |
-|---|---|---|---|---|---|
-| 10 | [VLANs: access ports for data and voice](2-network-access/10-vlans-access-ports-data-voice/) | 2.1 | ⭐ | 25 min | 16, 46 |
-| 11 | [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-network-access/11-trunks-802-1q-native-vlan/) | 2.1, 2.2 | ⭐⭐ | 30 min | 17, 19 |
-| 12 | [Router-on-a-stick inter-VLAN routing](2-network-access/12-router-on-a-stick-inter-vlan-routing/) | 1.6, 2.1, 2.2 | ⭐⭐ | 35 min | 18 |
-| 13 | [Inter-VLAN routing on a layer 3 switch with SVIs](2-network-access/13-layer-3-switch-svi-inter-vlan-routing/) | 2.1, 3.1 | ⭐⭐ | 30 min | 18 |
-| 14 | [CDP and LLDP: map a network you cannot see](2-network-access/14-cdp-lldp-neighbor-discovery/) | 2.3 | ⭐ | 20 min | 36 |
-| 15 | Rapid PVST+: root bridge, port roles, PortFast and BPDU guard (coming) | 2.5 | ⭐⭐ | 40 min | 20, 21, 22 |
-| 16 | EtherChannel with LACP, layer 2 and layer 3 (coming) | 2.4 | ⭐⭐ | 35 min | 23 |
-| 17 | Managing devices: console, Telnet and SSH (coming) | 2.8, 4.8 | ⭐ | 30 min | 42 |
-| 18 | [IP phones on a voice VLAN](2-network-access/18-ip-phones-voice-vlan/) | 1.1, 2.1 | ⭐⭐ | 40 min | 46 |
-| 19 | A wireless LAN controller, lightweight APs and the WLAN GUI (coming) | 2.6, 2.7, 2.9 | ⭐⭐⭐ | 50 min | 56, 58 |
-| 20 | Project: a campus with VLANs, EtherChannel, HSRP and DHCP (coming) | 2.1, 2.2, 2.4, 3.5, 4.3 | ⭐⭐⭐ | 90 min | - |
+| # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
+|---|---|---|---|---|---|---|
+| 1 | Your first network: cabling, CLI basics and ping (coming) | 1.3, 2.4 | 1.1, 1.6 | ⭐ | 20 min | 1, 4 |
+| 2 | Cables and interfaces: speed, duplex and interface errors (coming) | 1.1 | 1.3, 1.4 | ⭐ | 25 min | 2, 9 |
+| 4 | IPv4 addressing, private ranges and checking a client's IP settings (coming) | 1.3, 1.6 | 1.6, 1.7, 1.10 | ⭐ | 25 min | 7, 8 |
+| 5 | Subnetting with VLSM: one block split across three LANs (coming) | 1.3 | 1.6 | ⭐⭐ | 35 min | 13, 14, 15 |
+| 7 | IPv6 addressing: global, link-local, unique local and EUI-64 (coming) | 1.4 | 1.8, 1.9 | ⭐⭐ | 30 min | 31, 32, 33 |
+| 8 | Wireless basics: SSID, channels and a home router (coming) | 1.5, 1.6 | 1.11 | ⭐ | 20 min | 55 |
+| 9 | Project: a small office with wireless, DHCP, DNS and a web server (coming) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 | ⭐⭐ | 60 min | - |
+| 33 | A DHCP server on a router (coming) | 1.7 | 4.3, 4.6 | ⭐ | 25 min | 39 |
+| 34 | DHCP relay with ip helper-address (coming) | 1.7 | 4.3, 4.6 | ⭐⭐ | 30 min | 39 |
+| 56 | Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming) | 1.6, 1.7 | 1.10, 4.6 | ⭐⭐ | 40 min | - |
 
 
-### 3. IP connectivity
+### 2. Switching and Network Access
 
-| # | Lab | CCNA topics | Level | Time | Course day |
-|---|---|---|---|---|---|
-| 21 | Reading the routing table: codes, AD, metric and longest prefix match (coming) | 3.1, 3.2 | ⭐⭐ | 30 min | 11, 12 |
-| 22 | IPv4 static routes: network, host and default routes (coming) | 3.3 | ⭐ | 30 min | 11 |
-| 23 | A floating static route as a backup link (coming) | 3.2, 3.3 | ⭐⭐ | 25 min | 11, 24 |
-| 24 | IPv6 static routing and SLAAC (coming) | 1.8, 3.3 | ⭐⭐ | 35 min | 32, 33 |
-| 25 | Single-area OSPF: neighbors on point-to-point links (coming) | 3.4 | ⭐⭐ | 35 min | 26 |
-| 26 | OSPF on a shared LAN: DR and BDR election and the router ID (coming) | 3.4 | ⭐⭐ | 35 min | 27, 28 |
-| 27 | OSPF: a default route, passive interfaces and cost (coming) | 3.1, 3.4 | ⭐⭐ | 35 min | 28 |
-| 28 | First hop redundancy with HSRP (coming) | 3.5 | ⭐⭐ | 30 min | 29 |
-| 29 | Project: three sites with OSPF, NAT, ACLs and SSH (coming) | 1.6, 3.4, 4.1, 4.2, 4.8, 5.6 | ⭐⭐⭐ | 90 min | - |
+25% of the v2.0 exam.
 
-
-### 4. IP services
-
-| # | Lab | CCNA topics | Level | Time | Course day |
-|---|---|---|---|---|---|
-| 30 | Inside source NAT: static and with a pool (coming) | 4.1 | ⭐⭐ | 30 min | 44, 45 |
-| 31 | PAT (NAT overload) to the internet (coming) | 3.3, 4.1 | ⭐ | 30 min | 45 |
-| 32 | NTP: a server, clients and checking the clock (coming) | 4.2 | ⭐ | 20 min | 37 |
-| 33 | A DHCP server on a router (coming) | 4.3, 4.6 | ⭐ | 25 min | 39 |
-| 34 | DHCP relay with ip helper-address (coming) | 4.3, 4.6 | ⭐⭐ | 30 min | 39 |
-| 35 | DNS, web and email servers (coming) | 4.3 | ⭐ | 30 min | 38 |
-| 36 | SNMP and syslog: what the network tells you (coming) | 4.4, 4.5 | ⭐⭐ | 30 min | 40, 41 |
-| 37 | QoS: classify and mark voice traffic (coming) | 4.7 | ⭐⭐⭐ | 40 min | 46, 47 |
-| 38 | TFTP and FTP: back up and restore a configuration (coming) | 4.9 | ⭐ | 25 min | 43 |
-| 39 | Project: a server farm with DHCP, DNS, web, FTP and email (coming) | 4.3, 4.6, 4.9 | ⭐⭐ | 60 min | - |
+| # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
+|---|---|---|---|---|---|---|
+| 10 | [VLANs: access ports for data and voice](2-switching-and-network-access/10-vlans-access-ports-data-voice/) | 2.2.a, 2.2.c | 2.1 | ⭐ | 25 min | 16, 46 |
+| 11 | [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-switching-and-network-access/11-trunks-802-1q-native-vlan/) | 2.1.b, 2.4 | 2.1, 2.2 | ⭐⭐ | 30 min | 17, 19 |
+| 12 | [Router-on-a-stick inter-VLAN routing](2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/) | 1.3, 2.1.b | 1.6, 2.1, 2.2 | ⭐⭐ | 35 min | 18 |
+| 13 | [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) | 2.1.a, 2.1.d, 2.4 | 2.1, 3.1 | ⭐⭐ | 30 min | 18 |
+| 14 | [CDP and LLDP: map a network you cannot see](2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/) | 2.3 | 2.3 | ⭐ | 20 min | 36 |
+| 15 | Rapid PVST+: root bridge, port roles, PortFast and BPDU guard (coming) | 2.5 | 2.5 | ⭐⭐ | 40 min | 20, 21, 22 |
+| 53 | Root guard and storm control on switch ports (coming) | 2.5.d, 4.7.c | 2.5 | ⭐⭐ | 30 min | - |
+| 16 | EtherChannel with LACP, layer 2 and layer 3 (coming) | 2.1.c | 2.4 | ⭐⭐ | 35 min | 23 |
+| 18 | [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/) | 1.7, 2.2.c | 1.1, 2.1 | ⭐⭐ | 40 min | 46 |
+| 19 | A wireless LAN controller, lightweight APs and the WLAN GUI (coming) | 1.5, 2.2.b | 2.6, 2.7, 2.9 | ⭐⭐⭐ | 50 min | 56, 58 |
+| 48 | A WLAN with WPA2 PSK in the GUI (coming) | 1.5, 1.6, 2.2.b | 2.9, 5.9, 5.10 | ⭐ | 25 min | 57, 58 |
+| 20 | Project: a campus with VLANs, EtherChannel, HSRP and DHCP (coming) | 1.7, 2.1.c, 2.1.d, 3.4 | 2.1, 2.2, 2.4, 3.5, 4.3 | ⭐⭐⭐ | 90 min | - |
 
 
-### 5. Security fundamentals
+### 3. IP Routing
 
-| # | Lab | CCNA topics | Level | Time | Course day |
-|---|---|---|---|---|---|
-| 40 | Device access with local passwords and enable secret (coming) | 5.3 | ⭐ | 20 min | 4 |
-| 41 | Standard ACLs (coming) | 5.6 | ⭐⭐ | 30 min | 34 |
-| 42 | Extended ACLs (coming) | 5.6 | ⭐⭐ | 35 min | 35 |
-| 43 | Port security (coming) | 5.7 | ⭐ | 25 min | 49 |
-| 44 | DHCP snooping against a rogue DHCP server (coming) | 5.7 | ⭐⭐ | 30 min | 50 |
-| 45 | Dynamic ARP inspection (coming) | 5.7 | ⭐⭐ | 30 min | 51 |
-| 46 | AAA: logins checked by a RADIUS server (coming) | 2.8, 5.8 | ⭐⭐ | 35 min | 48 |
-| 47 | A site-to-site IPsec VPN between two routers (coming) | 5.5 | ⭐⭐⭐ | 45 min | 53 |
-| 48 | A WLAN with WPA2 PSK in the GUI (coming) | 2.9, 5.9, 5.10 | ⭐ | 25 min | 57, 58 |
-| 49 | Project: a bank head office and branches (coming) | 1.6, 2.1, 3.4, 4.1, 5.6 | ⭐⭐⭐ | 120 min | - |
+20% of the v2.0 exam.
+
+| # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
+|---|---|---|---|---|---|---|
+| 21 | Reading the routing table: codes, AD, metric and longest prefix match (coming) | 3.1 | 3.1, 3.2 | ⭐⭐ | 30 min | 11, 12 |
+| 22 | IPv4 static routes: network, host and default routes (coming) | 3.2 | 3.3 | ⭐ | 30 min | 11 |
+| 23 | A floating static route as a backup link (coming) | 3.1, 3.2 | 3.2, 3.3 | ⭐⭐ | 25 min | 11, 24 |
+| 24 | IPv6 static routing and SLAAC (coming) | 1.4, 3.2 | 1.8, 3.3 | ⭐⭐ | 35 min | 32, 33 |
+| 25 | Single-area OSPF: neighbors on point-to-point links (coming) | 3.3 | 3.4 | ⭐⭐ | 35 min | 26 |
+| 26 | OSPF on a shared LAN: DR and BDR election and the router ID (coming) | 3.3 | 3.4 | ⭐⭐ | 35 min | 27, 28 |
+| 27 | OSPF: a default route, passive interfaces and cost (coming) | 3.1, 3.3 | 3.1, 3.4 | ⭐⭐ | 35 min | 28 |
+| 52 | OSPFv3 for IPv6: single area, beside OSPFv2 (coming) | 1.4, 3.3 | 1.8, 3.4 | ⭐⭐ | 40 min | - |
+| 28 | First hop redundancy with HSRP (coming) | 3.4 | 3.5 | ⭐⭐ | 30 min | 29 |
+| 29 | Project: three sites with OSPF, NAT, ACLs and SSH (coming) | 3.3, 4.1, 4.3, 4.6 | 1.6, 3.4, 4.1, 4.2, 4.8, 5.6 | ⭐⭐⭐ | 90 min | - |
 
 
-### 6. Automation and programmability
+### 4. Network Services and Security
 
-| # | Lab | CCNA topics | Level | Time | Course day |
-|---|---|---|---|---|---|
-| 50 | Controller-based networking with the Packet Tracer network controller (coming) | 6.2, 6.3 | ⭐⭐ | 35 min | 62 |
-| 51 | REST API calls and JSON from a PC to the network controller (coming) | 6.5, 6.7 | ⭐⭐⭐ | 40 min | 60, 61 |
+20% of the v2.0 exam.
+
+| # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
+|---|---|---|---|---|---|---|
+| 17 | Managing devices: console, Telnet and SSH (coming) | 4.1 | 2.8, 4.8 | ⭐ | 30 min | 42 |
+| 40 | Device access with local passwords and enable secret (coming) | 4.1 | 5.3 | ⭐ | 20 min | 4 |
+| 46 | AAA: logins checked by a RADIUS server (coming) | 4.1 | 2.8, 5.8 | ⭐⭐ | 35 min | 48 |
+| 54 | SCP: copy a configuration between routers securely (coming) | 4.1, 4.2 | 4.8 | ⭐⭐ | 30 min | - |
+| 30 | Inside source NAT: static and with a pool (coming) | 4.3 | 4.1 | ⭐⭐ | 30 min | 44, 45 |
+| 31 | PAT (NAT overload) to the internet (coming) | 3.2, 4.3 | 3.3, 4.1 | ⭐ | 30 min | 45 |
+| 35 | DNS, web and email servers (coming) | 4.4 | 4.3 | ⭐ | 30 min | 38 |
+| 55 | DNS records: A, AAAA and CNAME, and the faults they cause (coming) | 4.4 | 4.3 | ⭐⭐ | 30 min | - |
+| 41 | Standard ACLs (coming) | 4.6 | 5.6 | ⭐⭐ | 30 min | 34 |
+| 42 | Extended ACLs (coming) | 4.6 | 5.6 | ⭐⭐ | 35 min | 35 |
+| 43 | Port security (coming) | 4.7.e | 5.7 | ⭐ | 25 min | 49 |
+| 44 | DHCP snooping against a rogue DHCP server (coming) | 4.7.a | 5.7 | ⭐⭐ | 30 min | 50 |
+| 45 | Dynamic ARP inspection (coming) | 4.7.b | 5.7 | ⭐⭐ | 30 min | 51 |
+| 47 | A site-to-site IPsec VPN between two routers (coming) | 4.5 | 5.5 | ⭐⭐⭐ | 45 min | 53 |
+| 39 | Project: a server farm with DHCP, DNS, web, FTP and email (coming) | 1.7, 4.4 | 4.3, 4.6, 4.9 | ⭐⭐ | 60 min | - |
+| 49 | Project: a bank head office and branches (coming) | 3.3, 4.3, 4.6 | 1.6, 2.1, 3.4, 4.1, 5.6 | ⭐⭐⭐ | 120 min | - |
+
+
+### 5. AI, and Network Operations and Management
+
+10% of the v2.0 exam.
+
+| # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
+|---|---|---|---|---|---|---|
+| 36 | SNMP and syslog: what the network tells you (coming) | 5.4, 5.6 | 4.4, 4.5 | ⭐⭐ | 30 min | 40, 41 |
+| 50 | Controller-based networking with the Packet Tracer network controller (coming) | 5.3 | 6.2, 6.3 | ⭐⭐ | 35 min | 62 |
+| Guide | [AI prompts for network operations](5-ai-and-network-operations/ai-prompts-for-network-operations/) | 5.1, 5.2 | 6.4 | - | - | - |
+
+
+### Foundations
+
+The v2.0 topics do not name these, and the labs above still build on them. All are on v1.1.
+
+| # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
+|---|---|---|---|---|---|---|
+| 3 | How a switch learns: the MAC address table, flooding and aging (coming) | - | 1.13 | ⭐ | 20 min | 5, 6 |
+| 6 | TCP and UDP in simulation mode: a web page and a DNS lookup (coming) | - | 1.5 | ⭐ | 25 min | 30 |
+| 32 | NTP: a server, clients and checking the clock (coming) | - | 4.2 | ⭐ | 20 min | 37 |
+| 37 | QoS: classify and mark voice traffic (coming) | - | 4.7 | ⭐⭐⭐ | 40 min | 46, 47 |
+| 38 | TFTP and FTP: back up and restore a configuration (coming) | - | 4.9 | ⭐ | 25 min | 43 |
+| 51 | REST API calls and JSON from a PC to the network controller (coming) | - | 6.5, 6.7 | ⭐⭐⭐ | 40 min | 60, 61 |
 
 "Course day" matches each lab to the days of Jeremy's IT Lab free CCNA course ([playlist](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ)), so you can do
-the lab after the video. The CCNA column uses the topic numbers of Cisco's published exam list ([exam topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf)).
-These labs are not from Cisco and are not graded: they are plain `.pkt` files for practice.
+the lab after the video. The topic columns use the numbers of Cisco's published exam lists ([v2.0](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf),
+[v1.1](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf)). These labs are not from Cisco and are not graded: they are plain `.pkt` files for practice.
 
 
 ## Labs from the first set
@@ -109,20 +150,62 @@ These labs are not from Cisco and are not graded: they are plain `.pkt` files fo
 Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab when its section lands.
 
 - [Project: a small office with wireless, DHCP, DNS and a web server](small-office-wireless-wpa2-dhcp-dns-web/) (becomes lab 9)
-- [Managing devices: console, Telnet and SSH](ssh-router-switch-configuration/) (becomes lab 17)
+- [A DHCP server on a router](dhcp-server-router-packet-tracer/) (becomes lab 33)
 - [A wireless LAN controller, lightweight APs and the WLAN GUI](wireless-lan-controller-lightweight-ap-radius/) (becomes lab 19)
 - [Project: a campus with VLANs, EtherChannel, HSRP and DHCP](campus-vlans-hsrp-etherchannel-dhcp/) (becomes lab 20)
 - [IPv6 static routing and SLAAC](ipv6-slaac-static-routing-packet-tracer/) (becomes lab 24)
+- [OSPFv3 for IPv6: single area, beside OSPFv2](ipv6-dual-stack-ospfv3-dhcpv6/) (becomes lab 52)
 - [Project: three sites with OSPF, NAT, ACLs and SSH](three-site-ospf-nat-acl-ssh/) (becomes lab 29)
+- [Managing devices: console, Telnet and SSH](ssh-router-switch-configuration/) (becomes lab 17)
 - [PAT (NAT overload) to the internet](static-nat-pat-static-routing-beginner/) (becomes lab 31)
-- [A DHCP server on a router](dhcp-server-router-packet-tracer/) (becomes lab 33)
 - [DNS, web and email servers](email-web-dns-server-packet-tracer/) (becomes lab 35)
 - [Project: a server farm with DHCP, DNS, web, FTP and email](server-dhcp-dns-web-ftp-email/) (becomes lab 39)
 - [Project: a bank head office and branches](bank-network-head-office-branches/) (becomes lab 49)
 
-## Exam topic coverage
+## CCNA v2.0 exam topic coverage
 
-| Topic | What | Lab |
+All 29 topics. A lab marked "coming" in the tables above is built and waits for its check in Packet Tracer, or is next.
+
+| Topic | What | Labs |
+|---|---|---|
+| 1.1 | Interface and cable issues | 2 |
+| 1.2 | Hypervisors, virtual machines and containers | Not in Packet Tracer: it has no hypervisor or containers. |
+| 1.3 | IPv4 addressing and subnetting | 1, 4, 5, 12 |
+| 1.4 | IPv6 addressing and prefixes | 7, 24, 52 |
+| 1.5 | Wireless principles | 8, 9, 19, 48 |
+| 1.6 | Wired and wireless client connectivity | 4, 8, 9, 48, 56 |
+| 1.7 | DHCPv4 client, server and relay | 18, 20, 33, 34, 39, 56 |
+| 2.1 | Switch-to-switch and switch-to-router links | 11, 12, 13, 16, 20 |
+| 2.2 | Switch ports for hosts, phones and access points | 10, 18, 19, 48 |
+| 2.3 | CDP and LLDP against the documentation | 14 |
+| 2.4 | Layer 2 and layer 3 connectivity with show, ping and traceroute | 1, 11, 13 |
+| 2.5 | Rapid PVST+ | 15, 53. Packet Tracer has no loop guard. |
+| 3.1 | Routing table | 21, 23, 27 |
+| 3.2 | IPv4 and IPv6 static routing | 22, 23, 24, 31 |
+| 3.3 | Single-area OSPFv2 and OSPFv3 | 25, 26, 27, 29, 49, 52 |
+| 3.4 | First hop redundancy status (HSRP and VRRP) | 20, 28. Packet Tracer has HSRP, not VRRP. |
+| 4.1 | Local usernames and AAA (TACACS+ and RADIUS) | 17, 29, 40, 46, 54 |
+| 4.2 | Secure file transfer (SFTP and SCP) | 54. Packet Tracer has SCP, not SFTP. |
+| 4.3 | NAT and PAT | 29, 30, 31, 49 |
+| 4.4 | DNS record issues | 35, 39, 55. Packet Tracer serves A, AAAA, CNAME and NS records, not MX or PTR. |
+| 4.5 | IPsec VPNs | 47 |
+| 4.6 | IPv4 access control lists | 29, 41, 42, 49 |
+| 4.7 | Layer 2 security | 43, 44, 45, 53. Packet Tracer has no RA guard. |
+| 5.1 | Agentic AI in network operations | [guide](5-ai-and-network-operations/ai-prompts-for-network-operations/) |
+| 5.2 | Prompts for generative AI | [guide](5-ai-and-network-operations/ai-prompts-for-network-operations/) |
+| 5.3 | Network management approaches | 50 |
+| 5.4 | SNMP | 36 |
+| 5.5 | Ansible | Not in Packet Tracer: Ansible does not run inside it. |
+| 5.6 | Syslog messages | 36 |
+
+## Taking CCNA v1.1?
+
+The last test day is 2 February 2027. Use the v1.1 column in the tables above, or this index.
+
+<details>
+<summary>CCNA 200-301 v1.1 exam topic coverage</summary>
+
+| Topic | What | Labs |
 |---|---|---|
 | 1.1 | Network components | 1, 9, 18 |
 | 1.2 | Network topology architectures | 9 |
@@ -131,9 +214,9 @@ Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab whe
 | 1.5 | TCP and UDP | 6 |
 | 1.6 | IPv4 addressing and subnetting | 1, 4, 5, 12, 29, 49 |
 | 1.7 | Private IPv4 addressing | 4 |
-| 1.8 | IPv6 addressing and prefix | 7, 24 |
+| 1.8 | IPv6 addressing and prefix | 7, 24, 52 |
 | 1.9 | IPv6 address types | 7 |
-| 1.10 | Client IP settings | 4 |
+| 1.10 | Client IP settings | 4, 56 |
 | 1.11 | Wireless principles | 8, 9 |
 | 1.12 | Virtualization | Not in Packet Tracer: Server virtualization, containers and VRFs: Packet Tracer has no hypervisor or containers. |
 | 1.13 | Switching concepts | 3 |
@@ -141,7 +224,7 @@ Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab whe
 | 2.2 | Trunks and 802.1Q | 11, 12, 20 |
 | 2.3 | CDP and LLDP | 14 |
 | 2.4 | EtherChannel (LACP) | 16, 20 |
-| 2.5 | Rapid PVST+ | 15 |
+| 2.5 | Rapid PVST+ | 15, 53 |
 | 2.6 | Wireless architectures and AP modes | 19 |
 | 2.7 | WLAN component connections | 19 |
 | 2.8 | Device management access | 17, 46 |
@@ -149,16 +232,16 @@ Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab whe
 | 3.1 | Routing table | 13, 21, 27 |
 | 3.2 | Router forwarding decisions | 21, 23 |
 | 3.3 | IPv4 and IPv6 static routing | 22, 23, 24, 31 |
-| 3.4 | Single-area OSPFv2 | 25, 26, 27, 29, 49 |
+| 3.4 | Single-area OSPFv2 | 25, 26, 27, 29, 49, 52 |
 | 3.5 | First hop redundancy | 20, 28 |
 | 4.1 | NAT | 29, 30, 31, 49 |
 | 4.2 | NTP | 29, 32 |
-| 4.3 | DHCP and DNS | 9, 20, 33, 34, 35, 39 |
+| 4.3 | DHCP and DNS | 9, 20, 33, 34, 35, 39, 55 |
 | 4.4 | SNMP | 36 |
 | 4.5 | Syslog | 36 |
-| 4.6 | DHCP client and relay | 33, 34, 39 |
+| 4.6 | DHCP client and relay | 33, 34, 39, 56 |
 | 4.7 | QoS per-hop behavior | 37 |
-| 4.8 | SSH remote access | 17, 29 |
+| 4.8 | SSH remote access | 17, 29, 54 |
 | 4.9 | TFTP and FTP | 38, 39 |
 | 5.1 | Security concepts | Not in Packet Tracer: Threats, vulnerabilities and exploits are concepts, not configuration. |
 | 5.2 | Security program elements | Not in Packet Tracer: User awareness, training and physical access control are a program, not configuration. |
@@ -173,16 +256,17 @@ Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab whe
 | 6.1 | Automation and network management | Not in Packet Tracer: How automation changes network management is a concept. |
 | 6.2 | Controller-based networking | 50 |
 | 6.3 | Software-defined architecture | 50 |
-| 6.4 | AI and machine learning | Not in Packet Tracer: AI and machine learning in network operations: no Packet Tracer feature. |
+| 6.4 | AI and machine learning | [guide](5-ai-and-network-operations/ai-prompts-for-network-operations/) |
 | 6.5 | REST APIs | 51 |
 | 6.6 | Ansible and Terraform | Not in Packet Tracer: Ansible and Terraform do not run inside Packet Tracer. |
 | 6.7 | JSON | 51 |
+
+</details>
 
 ## Beyond the CCNA
 
 | Lab | Why it is extra |
 |---|---|
-| [IPv6 dual stack with OSPFv3 and DHCPv6](ipv6-dual-stack-ospfv3-dhcpv6/) | OSPFv3 and DHCPv6 go past the CCNA list |
 | [Serial WAN with PPP, CHAP and BGP](serial-wan-ppp-chap-bgp-multi-protocol/) | PPP and BGP left the CCNA in 2020 |
 | [ASA 5506 firewall: inside, outside and NAT](asa-5506-firewall-inside-outside-nat/) | an ASA is a CCNP Security device |
 | [IoT smart home](iot-smart-home-packet-tracer/) | IoT is not on the CCNA list |

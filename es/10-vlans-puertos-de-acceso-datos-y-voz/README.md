@@ -1,14 +1,16 @@
 # 10. VLANs: puertos de acceso para datos y voz: laboratorio de Cisco Packet Tracer (.pkt)
 
-[English](../../2-network-access/10-vlans-access-ports-data-voice/) · Español · [Português](../../pt/10-vlans-portas-de-acesso-dados-e-voz/)
+[English](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/) · Español · [Português](../../pt/10-vlans-portas-de-acesso-dados-e-voz/)
 
-![Espacio de trabajo de Packet Tracer del laboratorio: SW1, PC-S1, PC-S2, PC-E1, PC-E2](../../2-network-access/10-vlans-access-ports-data-voice/images/topology.png)
+![Espacio de trabajo de Packet Tracer del laboratorio: SW1, PC-S1, PC-S2, PC-E1, PC-E2](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/images/topology.png)
 
 Un switch 2960 separa cuatro PCs en dos VLANs, con una VLAN de voz en cada puerto de PC lista para un teléfono IP.
 
-**Sección:** 2. Acceso a la red · **Nivel:** ⭐ · **Tiempo:** unos 25 minutos
+**Sección:** 2. Conmutación y acceso a la red · **Nivel:** ⭐ · **Tiempo:** unos 25 minutos
 
-**CCNA 200-301:** cubre los temas 2.1 (VLANs).
+**CCNA 200-301 v2.0:** 2.2.a (Puertos para PC e impresoras), 2.2.c (Puertos para teléfonos IP).
+
+**v1.1, último día de examen 2 de febrero de 2027:** 2.1 (VLANs).
 
 ## Qué aprendes
 
@@ -20,9 +22,9 @@ Un switch 2960 separa cuatro PCs en dos VLANs, con una VLAN de voz en cada puert
 
 | Archivo | Qué es |
 |---|---|
-| [`vlans-access-ports-data-voice-start.pkt`](../../2-network-access/10-vlans-access-ports-data-voice/vlans-access-ports-data-voice-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
-| [`vlans-access-ports-data-voice-solution.pkt`](../../2-network-access/10-vlans-access-ports-data-voice/vlans-access-ports-data-voice-solution.pkt) | El laboratorio terminado |
-| [`vlans-access-ports-data-voice-broken.pkt`](../../2-network-access/10-vlans-access-ports-data-voice/vlans-access-ports-data-voice-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
+| [`vlans-access-ports-data-voice-start.pkt`](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/vlans-access-ports-data-voice-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`vlans-access-ports-data-voice-solution.pkt`](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/vlans-access-ports-data-voice-solution.pkt) | El laboratorio terminado |
+| [`vlans-access-ports-data-voice-broken.pkt`](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/vlans-access-ports-data-voice-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -51,15 +53,15 @@ Abre el archivo de inicio y:
 
 1. En PC-S1, Desktop > Command Prompt: `ping 192.168.10.12` y luego `ping 192.168.20.11`. Respuesta de PC-S2. El ping a PC-E1 falla: no hay router entre las VLANs.
 
-   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-network-access/10-vlans-access-ports-data-voice/images/check-1.png)
+   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/images/check-1.png)
 
 2. En SW1: `show vlan brief`. La VLAN 10 SALES con Fa0/1 y Fa0/2, la VLAN 20 ENG con Fa0/3 y Fa0/4, y la VLAN 50 VOICE en la lista.
 
-   ![En Packet Tracer: Comprueba tu trabajo 2](../../2-network-access/10-vlans-access-ports-data-voice/images/check-2.png)
+   ![En Packet Tracer: Comprueba tu trabajo 2](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/images/check-2.png)
 
 3. En SW1: `show interfaces f0/1 switchport`. Administrative Mode: static access, Access Mode VLAN: 10 (SALES), Voice VLAN: 50.
 
-   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-network-access/10-vlans-access-ports-data-voice/images/check-3.png)
+   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/images/check-3.png)
 
 ## Trampas comunes del examen
 
@@ -168,15 +170,15 @@ end
 
 1. **Síntoma:** PC-S1 no hace ping a PC-S2, aunque los dos tienen direcciones 192.168.10.x. **Corrección:** En SW1 F0/2, `switchport access vlan 10` (estaba en la VLAN 20).
 
-   ![Síntoma 1](../../2-network-access/10-vlans-access-ports-data-voice/images/fault-1.png)
+   ![Síntoma 1](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/images/fault-1.png)
 
 2. **Síntoma:** `show interfaces f0/3 switchport` muestra Voice VLAN: none, así que un teléfono en ese puerto caería en la VLAN de datos. **Corrección:** En SW1 F0/3, `switchport voice vlan 50`.
 
-   ![Síntoma 2](../../2-network-access/10-vlans-access-ports-data-voice/images/fault-2.png)
+   ![Síntoma 2](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/images/fault-2.png)
 
 3. **Síntoma:** PC-E2 no hace ping a PC-E1, y `show interfaces status` muestra Fa0/4 disabled. **Corrección:** En SW1 F0/4, `no shutdown`.
 
-   ![Síntoma 3](../../2-network-access/10-vlans-access-ports-data-voice/images/fault-3.png)
+   ![Síntoma 3](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/images/fault-3.png)
 
 </details>
 

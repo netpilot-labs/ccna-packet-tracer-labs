@@ -1,14 +1,16 @@
 # 11. Trunks: 802.1Q, VLANs permitidas e a VLAN nativa: laboratório do Cisco Packet Tracer (.pkt)
 
-[English](../../2-network-access/11-trunks-802-1q-native-vlan/) · [Español](../../es/11-troncales-802-1q-vlan-nativa/) · Português
+[English](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/) · [Español](../../es/11-troncales-802-1q-vlan-nativa/) · Português
 
-![Área de trabalho do Packet Tracer do laboratório: SW1, SW2, PC-A1, PC-B1, PC-A2, PC-B2](../../2-network-access/11-trunks-802-1q-native-vlan/images/topology.png)
+![Área de trabalho do Packet Tracer do laboratório: SW1, SW2, PC-A1, PC-B1, PC-A2, PC-B2](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/images/topology.png)
 
 Dois switches 2960 levam duas VLANs por um trunk 802.1Q estático com a VLAN nativa 99 e uma lista de VLANs permitidas enxuta.
 
-**Seção:** 2. Acesso à rede · **Nível:** ⭐⭐ · **Tempo:** uns 30 minutos
+**Seção:** 2. Switching e acesso à rede · **Nível:** ⭐⭐ · **Tempo:** uns 30 minutos
 
-**CCNA 200-301:** cobre os tópicos 2.1 (VLANs), 2.2 (Trunks e 802.1Q).
+**CCNA 200-301 v2.0:** 2.1.b (Trunks 802.1Q), 2.4 (Conectividade de camada 2 e 3 com show, ping e traceroute).
+
+**v1.1, último dia de prova 2 de fevereiro de 2027:** 2.1 (VLANs), 2.2 (Trunks e 802.1Q).
 
 ## O que você aprende
 
@@ -20,9 +22,9 @@ Dois switches 2960 levam duas VLANs por um trunk 802.1Q estático com a VLAN nat
 
 | Arquivo | O que é |
 |---|---|
-| [`trunks-802-1q-native-vlan-start.pkt`](../../2-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
-| [`trunks-802-1q-native-vlan-solution.pkt`](../../2-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-solution.pkt) | O laboratório pronto |
-| [`trunks-802-1q-native-vlan-broken.pkt`](../../2-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
+| [`trunks-802-1q-native-vlan-start.pkt`](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`trunks-802-1q-native-vlan-solution.pkt`](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-solution.pkt) | O laboratório pronto |
+| [`trunks-802-1q-native-vlan-broken.pkt`](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 
 Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-15: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
@@ -51,17 +53,17 @@ Abra o arquivo inicial e:
 
 1. No PC-A1, Desktop > Command Prompt: `ping 192.168.10.12`. No PC-B1: `ping 192.168.20.12`. Resposta do PC-A2 e do PC-B2.
 
-   ![No Packet Tracer: Confira seu trabalho 1](../../2-network-access/11-trunks-802-1q-native-vlan/images/check-1.png)
+   ![No Packet Tracer: Confira seu trabalho 1](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/images/check-1.png)
 
-   ![No Packet Tracer: Confira seu trabalho 1](../../2-network-access/11-trunks-802-1q-native-vlan/images/check-1b.png)
+   ![No Packet Tracer: Confira seu trabalho 1](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/images/check-1b.png)
 
 2. No SW1: `show interfaces trunk`. Gig0/1 em modo on, encapsulamento 802.1q, trunking, VLAN nativa 99, VLANs 10, 20 e 99 permitidas e ativas.
 
-   ![No Packet Tracer: Confira seu trabalho 2](../../2-network-access/11-trunks-802-1q-native-vlan/images/check-2.png)
+   ![No Packet Tracer: Confira seu trabalho 2](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/images/check-2.png)
 
 3. No SW2: `show interfaces g0/1 switchport`. Administrative Mode: trunk, Negotiation of Trunking: Off, Trunking Native Mode VLAN: 99 (NATIVE).
 
-   ![No Packet Tracer: Confira seu trabalho 3](../../2-network-access/11-trunks-802-1q-native-vlan/images/check-3.png)
+   ![No Packet Tracer: Confira seu trabalho 3](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/images/check-3.png)
 
 ## Pegadinhas comuns da prova
 
@@ -145,13 +147,13 @@ end
 
 1. **Sintoma:** O SW1 e o SW2 mostram %CDP-4-NATIVE_VLAN_MISMATCH na G0/1, e `show interfaces trunk` no SW2 mostra a VLAN nativa 1. **Correção:** No SW2 G0/1, `switchport trunk native vlan 99`.
 
-   ![Sintoma 1](../../2-network-access/11-trunks-802-1q-native-vlan/images/fault-1.png)
+   ![Sintoma 1](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/images/fault-1.png)
 
 2. **Sintoma:** O PC-A1 pinga o PC-A2, mas o PC-B1 não chega ao PC-B2. `show interfaces trunk` no SW1 só permite as VLANs 10 e 99. **Correção:** No SW1 G0/1, `switchport trunk allowed vlan 10,20,99`.
 
-   ![Sintoma 2](../../2-network-access/11-trunks-802-1q-native-vlan/images/fault-2.png)
+   ![Sintoma 2](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/images/fault-2.png)
 
-   ![Sintoma 2](../../2-network-access/11-trunks-802-1q-native-vlan/images/fault-2b.png)
+   ![Sintoma 2](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/images/fault-2b.png)
 
 </details>
 

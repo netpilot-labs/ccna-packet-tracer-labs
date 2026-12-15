@@ -1,14 +1,16 @@
 # 12. Enrutamiento inter-VLAN con router-on-a-stick: laboratorio de Cisco Packet Tracer (.pkt)
 
-[English](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/) · Español · [Português](../../pt/12-roteamento-entre-vlans-router-on-a-stick/)
+[English](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/) · Español · [Português](../../pt/12-roteamento-entre-vlans-router-on-a-stick/)
 
-![Espacio de trabajo de Packet Tracer del laboratorio: R1, SW1, PC-S1, PC-S2, PC-H1, PC-H2, PC-I1, PC-I2](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/images/topology.png)
+![Espacio de trabajo de Packet Tracer del laboratorio: R1, SW1, PC-S1, PC-S2, PC-H1, PC-H2, PC-I1, PC-I2](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/images/topology.png)
 
 Un router 2911 enruta entre tres VLANs de un switch 2960 por un solo troncal 802.1Q, con dos PCs en cada VLAN.
 
-**Sección:** 2. Acceso a la red · **Nivel:** ⭐⭐ · **Tiempo:** unos 35 minutos
+**Sección:** 2. Conmutación y acceso a la red · **Nivel:** ⭐⭐ · **Tiempo:** unos 35 minutos
 
-**CCNA 200-301:** cubre los temas 1.6 (Direccionamiento IPv4 y subredes), 2.1 (VLANs), 2.2 (Troncales y 802.1Q).
+**CCNA 200-301 v2.0:** 1.3 (Direccionamiento IPv4 y subredes), 2.1.b (Troncales 802.1Q).
+
+**v1.1, último día de examen 2 de febrero de 2027:** 1.6 (Direccionamiento IPv4 y subredes), 2.1 (VLANs), 2.2 (Troncales y 802.1Q).
 
 ## Qué aprendes
 
@@ -20,9 +22,9 @@ Un router 2911 enruta entre tres VLANs de un switch 2960 por un solo troncal 802
 
 | Archivo | Qué es |
 |---|---|
-| [`router-on-a-stick-inter-vlan-routing-start.pkt`](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
-| [`router-on-a-stick-inter-vlan-routing-solution.pkt`](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-solution.pkt) | El laboratorio terminado |
-| [`router-on-a-stick-inter-vlan-routing-broken.pkt`](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
+| [`router-on-a-stick-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`router-on-a-stick-inter-vlan-routing-solution.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-solution.pkt) | El laboratorio terminado |
+| [`router-on-a-stick-inter-vlan-routing-broken.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -53,15 +55,15 @@ Abre el archivo de inicio y:
 
 1. En PC-S1, Desktop > Command Prompt: `ping 192.168.20.10` y `ping 192.168.30.11`. Respuesta de los dos. El primer ping puede fallar mientras se resuelve ARP.
 
-   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/images/check-1.png)
+   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/images/check-1.png)
 
 2. En SW1: `show interfaces trunk`. G0/1 en troncal, VLANs 10, 20 y 30 permitidas y activas.
 
-   ![En Packet Tracer: Comprueba tu trabajo 2](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/images/check-2.png)
+   ![En Packet Tracer: Comprueba tu trabajo 2](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/images/check-2.png)
 
 3. En R1: `show ip interface brief`. G0/0.10, G0/0.20 y G0/0.30 up/up con 192.168.10.1, 192.168.20.1 y 192.168.30.1.
 
-   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/images/check-3.png)
+   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/images/check-3.png)
 
 ## Trampas comunes del examen
 
@@ -153,15 +155,15 @@ end
 
 1. **Síntoma:** Los PCs de HR no hacen ping a su puerta de enlace 192.168.20.1. **Corrección:** En R1 G0/0.20, `encapsulation dot1Q 20` (tenía la etiqueta 21).
 
-   ![Síntoma 1](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/images/fault-1.png)
+   ![Síntoma 1](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/images/fault-1.png)
 
 2. **Síntoma:** PC-H2 sigue sin llegar a otras VLANs después de esa corrección, y PC-H1 sí llega. **Corrección:** En PC-H2, pon la puerta de enlace 192.168.20.1 (tenía 192.168.20.254).
 
-   ![Síntoma 2](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/images/fault-2.png)
+   ![Síntoma 2](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/images/fault-2.png)
 
 3. **Síntoma:** Los PCs de IT no llegan a nada fuera de la VLAN 30. **Corrección:** En SW1 G0/1, `switchport trunk allowed vlan 10,20,30` (faltaba la VLAN 30).
 
-   ![Síntoma 3](../../2-network-access/12-router-on-a-stick-inter-vlan-routing/images/fault-3.png)
+   ![Síntoma 3](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/images/fault-3.png)
 
 </details>
 

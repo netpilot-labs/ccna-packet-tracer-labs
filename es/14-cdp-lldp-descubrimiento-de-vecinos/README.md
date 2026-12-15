@@ -1,14 +1,16 @@
 # 14. CDP y LLDP: mapea una red que no ves: laboratorio de Cisco Packet Tracer (.pkt)
 
-[English](../../2-network-access/14-cdp-lldp-neighbor-discovery/) · Español · [Português](../../pt/14-cdp-lldp-descoberta-de-vizinhos/)
+[English](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/) · Español · [Português](../../pt/14-cdp-lldp-descoberta-de-vizinhos/)
 
-![Espacio de trabajo de Packet Tracer del laboratorio: R1, R2, SW1, SW2, PC1](../../2-network-access/14-cdp-lldp-neighbor-discovery/images/topology.png)
+![Espacio de trabajo de Packet Tracer del laboratorio: R1, R2, SW1, SW2, PC1](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/images/topology.png)
 
 Dos routers, dos switches y un PC en una subred, mapeados desde la línea de comandos con CDP y LLDP.
 
-**Sección:** 2. Acceso a la red · **Nivel:** ⭐ · **Tiempo:** unos 20 minutos
+**Sección:** 2. Conmutación y acceso a la red · **Nivel:** ⭐ · **Tiempo:** unos 20 minutos
 
-**CCNA 200-301:** cubre los temas 2.3 (CDP y LLDP).
+**CCNA 200-301 v2.0:** 2.3 (CDP y LLDP frente a la documentación).
+
+**v1.1, último día de examen 2 de febrero de 2027:** 2.3 (CDP y LLDP).
 
 ## Qué aprendes
 
@@ -20,9 +22,9 @@ Dos routers, dos switches y un PC en una subred, mapeados desde la línea de com
 
 | Archivo | Qué es |
 |---|---|
-| [`cdp-lldp-neighbor-discovery-start.pkt`](../../2-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
-| [`cdp-lldp-neighbor-discovery-solution.pkt`](../../2-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-solution.pkt) | El laboratorio terminado |
-| [`cdp-lldp-neighbor-discovery-broken.pkt`](../../2-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
+| [`cdp-lldp-neighbor-discovery-start.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`cdp-lldp-neighbor-discovery-solution.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-solution.pkt) | El laboratorio terminado |
+| [`cdp-lldp-neighbor-discovery-broken.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -50,15 +52,15 @@ Abre el archivo de inicio y:
 
 1. En SW1: `show cdp neighbors`. R1 en Gig 0/1 (puerto Gig 0/0) y SW2 en Gig 0/2 (puerto Gig 0/1).
 
-   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-network-access/14-cdp-lldp-neighbor-discovery/images/check-1.png)
+   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/images/check-1.png)
 
 2. En SW2: `show cdp neighbors detail`. R2 en Fas 0/24 con la dirección IP 192.168.1.2 y su versión de IOS.
 
-   ![En Packet Tracer: Comprueba tu trabajo 2](../../2-network-access/14-cdp-lldp-neighbor-discovery/images/check-2.png)
+   ![En Packet Tracer: Comprueba tu trabajo 2](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/images/check-2.png)
 
 3. En R1: `show lldp neighbors`. SW1 en Gig0/0 con su puerto Gig0/1.
 
-   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-network-access/14-cdp-lldp-neighbor-discovery/images/check-3.png)
+   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/images/check-3.png)
 
 ## Trampas comunes del examen
 
@@ -134,17 +136,17 @@ ip default-gateway 192.168.1.1
 
 1. **Síntoma:** `show cdp neighbors` en SW2 no muestra a R2, aunque R2 responde al ping. **Corrección:** En R2, `cdp run`.
 
-   ![Síntoma 1](../../2-network-access/14-cdp-lldp-neighbor-discovery/images/fault-1.png)
+   ![Síntoma 1](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/images/fault-1.png)
 
 2. **Síntoma:** SW1 y SW2 no se ven en `show cdp neighbors`, aunque PC1 hace ping a SW2. **Corrección:** En SW1 G0/2, `cdp enable`.
 
-   ![Síntoma 2](../../2-network-access/14-cdp-lldp-neighbor-discovery/images/fault-2.png)
+   ![Síntoma 2](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/images/fault-2.png)
 
-   ![Síntoma 2](../../2-network-access/14-cdp-lldp-neighbor-discovery/images/fault-2b.png)
+   ![Síntoma 2](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/images/fault-2b.png)
 
 3. **Síntoma:** `show lldp neighbors` en SW1 muestra SW2 pero no R1. **Corrección:** En R1, `lldp run`.
 
-   ![Síntoma 3](../../2-network-access/14-cdp-lldp-neighbor-discovery/images/fault-3.png)
+   ![Síntoma 3](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/images/fault-3.png)
 
 </details>
 

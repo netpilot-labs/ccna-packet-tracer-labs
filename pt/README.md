@@ -1,20 +1,27 @@
-# Laboratórios CCNA do Packet Tracer: arquivos .pkt grátis para o CCNA 200-301
+# Laboratórios CCNA do Packet Tracer: arquivos .pkt grátis para o CCNA 200-301 v2.0
 
 [English](../) · [Español](../es/) · Português
 
-Laboratórios grátis para cada tópico do exame CCNA 200-301 v1.1 que o Cisco Packet Tracer consegue mostrar, em seis seções. Cada laboratório tem um arquivo inicial (cabeado, sem configuração), a solução e uma versão com falhas para treinar troubleshooting. Cada arquivo é aberto e testado no Packet Tracer de verdade antes de ser publicado. Não precisa de cadastro.
+Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios do novo CCNA 200-301 v2.0 (CCNA 2.0), com provas a partir de 3 de fevereiro de 2027. Cada laboratório tem um arquivo inicial (cabeado, sem configuração), a solução e uma versão com falhas para treinar troubleshooting, que é o que a v2.0 mais pede. Cada arquivo é aberto e testado no Packet Tracer de verdade antes de ser publicado. Não precisa de cadastro. Se você vai fazer a v1.1 (até 2 de fevereiro de 2027), use a coluna v1.1.
 
 
-### 2. Acesso à rede
+### 2. Switching e acesso à rede
 
-| # | Laboratório | Tópicos CCNA |
-|---|---|---|
-| 10 | [VLANs: portas de acesso para dados e voz](10-vlans-portas-de-acesso-dados-e-voz/) | 2.1 |
-| 11 | [Trunks: 802.1Q, VLANs permitidas e a VLAN nativa](11-trunks-802-1q-vlan-nativa/) | 2.1, 2.2 |
-| 12 | [Roteamento entre VLANs com router-on-a-stick](12-roteamento-entre-vlans-router-on-a-stick/) | 1.6, 2.1, 2.2 |
-| 13 | [Roteamento entre VLANs num switch de camada 3 com SVIs](13-roteamento-entre-vlans-switch-camada-3-svi/) | 2.1, 3.1 |
-| 14 | [CDP e LLDP: mapeie uma rede que você não vê](14-cdp-lldp-descoberta-de-vizinhos/) | 2.3 |
-| 18 | [Telefones IP numa VLAN de voz](18-telefones-ip-vlan-de-voz/) | 1.1, 2.1 |
+| # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
+|---|---|---|---|
+| 10 | [VLANs: portas de acesso para dados e voz](10-vlans-portas-de-acesso-dados-e-voz/) | 2.2.a, 2.2.c | 2.1 |
+| 11 | [Trunks: 802.1Q, VLANs permitidas e a VLAN nativa](11-trunks-802-1q-vlan-nativa/) | 2.1.b, 2.4 | 2.1, 2.2 |
+| 12 | [Roteamento entre VLANs com router-on-a-stick](12-roteamento-entre-vlans-router-on-a-stick/) | 1.3, 2.1.b | 1.6, 2.1, 2.2 |
+| 13 | [Roteamento entre VLANs num switch de camada 3 com SVIs](13-roteamento-entre-vlans-switch-camada-3-svi/) | 2.1.a, 2.1.d, 2.4 | 2.1, 3.1 |
+| 14 | [CDP e LLDP: mapeie uma rede que você não vê](14-cdp-lldp-descoberta-de-vizinhos/) | 2.3 | 2.3 |
+| 18 | [Telefones IP numa VLAN de voz](18-telefones-ip-vlan-de-voz/) | 1.7, 2.2.c | 1.1, 2.1 |
+
+
+### 5. IA, operações e gerência de rede
+
+| # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
+|---|---|---|---|
+| Guia | [Prompts de IA para operações de rede: tópicos 5.1 e 5.2 do CCNA v2.0](ai-prompts-for-network-operations/) | 5.1, 5.2 | 6.4 |
 
 ## Mais laboratórios
 

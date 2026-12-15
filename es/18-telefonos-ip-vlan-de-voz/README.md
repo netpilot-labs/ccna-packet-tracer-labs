@@ -1,14 +1,16 @@
 # 18. Teléfonos IP en una VLAN de voz: laboratorio de Cisco Packet Tracer (.pkt)
 
-[English](../../2-network-access/18-ip-phones-voice-vlan/) · Español · [Português](../../pt/18-telefones-ip-vlan-de-voz/)
+[English](../../2-switching-and-network-access/18-ip-phones-voice-vlan/) · Español · [Português](../../pt/18-telefones-ip-vlan-de-voz/)
 
-![Espacio de trabajo de Packet Tracer del laboratorio: R1, SW1, PC1, PHONE1, PHONE2](../../2-network-access/18-ip-phones-voice-vlan/images/topology.png)
+![Espacio de trabajo de Packet Tracer del laboratorio: R1, SW1, PC1, PHONE1, PHONE2](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/topology.png)
 
 Dos teléfonos IP 7960 en un 3560-24PS reciben su dirección y su extensión de un router 2811, en una VLAN de voz junto a la VLAN de datos.
 
-**Sección:** 2. Acceso a la red · **Nivel:** ⭐⭐ · **Tiempo:** unos 40 minutos
+**Sección:** 2. Conmutación y acceso a la red · **Nivel:** ⭐⭐ · **Tiempo:** unos 40 minutos
 
-**CCNA 200-301:** cubre los temas 1.1 (Componentes de red), 2.1 (VLANs).
+**CCNA 200-301 v2.0:** 1.7 (DHCPv4: cliente, servidor y relay), 2.2.c (Puertos para teléfonos IP).
+
+**v1.1, último día de examen 2 de febrero de 2027:** 1.1 (Componentes de red), 2.1 (VLANs).
 
 ## Qué aprendes
 
@@ -20,9 +22,9 @@ Dos teléfonos IP 7960 en un 3560-24PS reciben su dirección y su extensión de 
 
 | Archivo | Qué es |
 |---|---|
-| [`ip-phones-voice-vlan-start.pkt`](../../2-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
-| [`ip-phones-voice-vlan-solution.pkt`](../../2-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-solution.pkt) | El laboratorio terminado |
-| [`ip-phones-voice-vlan-broken.pkt`](../../2-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
+| [`ip-phones-voice-vlan-start.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`ip-phones-voice-vlan-solution.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-solution.pkt) | El laboratorio terminado |
+| [`ip-phones-voice-vlan-broken.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -51,19 +53,19 @@ Abre el archivo de inicio y:
 
 1. Haz clic en PHONE1 y luego en PHONE2, pestaña GUI. Uno muestra la extensión 1001 y el otro la 1002 (el orden sigue el orden en que se registran).
 
-   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-network-access/18-ip-phones-voice-vlan/images/check-1.png)
+   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/check-1.png)
 
-   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-network-access/18-ip-phones-voice-vlan/images/check-1b.png)
+   ![En Packet Tracer: Comprueba tu trabajo 1](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/check-1b.png)
 
 2. En un teléfono, levanta el auricular y marca la extensión del otro. El otro teléfono suena. Contesta y la llamada se conecta.
 
-   ![En Packet Tracer: Comprueba tu trabajo 2](../../2-network-access/18-ip-phones-voice-vlan/images/check-2.png)
+   ![En Packet Tracer: Comprueba tu trabajo 2](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/check-2.png)
 
 3. En SW1: `show interfaces f0/1 switchport`. En PC1, Desktop > Command Prompt: `ipconfig`. Access Mode VLAN: 10, Voice VLAN: 20. PC1 tiene una dirección 10.1.10.x con puerta de enlace 10.1.10.1.
 
-   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-network-access/18-ip-phones-voice-vlan/images/check-3.png)
+   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/check-3.png)
 
-   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-network-access/18-ip-phones-voice-vlan/images/check-3b.png)
+   ![En Packet Tracer: Comprueba tu trabajo 3](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/check-3b.png)
 
 ## Trampas comunes del examen
 
@@ -174,13 +176,13 @@ end
 
 1. **Síntoma:** Ningún teléfono muestra una extensión. PHONE1 se queda en Configuring CM List, aunque `show ip dhcp binding` en R1 tiene una concesión 10.1.20.x. **Corrección:** En el pool VOICE de R1, `option 150 ip 10.1.20.1`.
 
-   ![Síntoma 1](../../2-network-access/18-ip-phones-voice-vlan/images/fault-1.png)
+   ![Síntoma 1](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/fault-1.png)
 
-   ![Síntoma 1](../../2-network-access/18-ip-phones-voice-vlan/images/fault-1b.png)
+   ![Síntoma 1](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/fault-1b.png)
 
 2. **Síntoma:** PHONE2 se queda en Configuring Vlan y no muestra extensión. **Corrección:** En SW1 F0/2, `switchport voice vlan 20`.
 
-   ![Síntoma 2](../../2-network-access/18-ip-phones-voice-vlan/images/fault-2.png)
+   ![Síntoma 2](../../2-switching-and-network-access/18-ip-phones-voice-vlan/images/fault-2.png)
 
 </details>
 
