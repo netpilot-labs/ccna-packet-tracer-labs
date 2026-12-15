@@ -40,6 +40,6 @@ Descreva a rede que você precisa (dispositivos, modelos, VLANs, endereços, pro
 
 Usa o Packet Tracer 8.2? Diga isso no prompt e você recebe um arquivo que abre nele.
 
-Dúvidas ou um laboratório que você quer ver aqui: [abra uma issue](https://github.com/netpilot-labs/packet-tracer-labs/issues).
+Dúvidas ou um laboratório que você quer ver aqui: [abra uma issue](https://github.com/netpilot-labs/ccna-packet-tracer-labs/issues).
 
 Do time do NetPilot. Arquivos sob a [licença BSD 3-Clause](../LICENSE).
