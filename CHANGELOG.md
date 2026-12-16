@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: the labs beyond the CCNA, both exam versions named
+
+No `.pkt` file changed.
+
+- Serial WAN, ASA 5506 inside and outside, and IoT smart home: each page now lists its topics for exam v2.0 and for v1.1.
+- Labs 50 and 51 (the network controller and its REST API) are still to come. They are not built yet.
+
 ## 2026-12-16: the wireless controller labs, with a sign-in
 
 Checked in Packet Tracer 9.0.1, with screenshots from the check. The controller's page was checked up to its login button.

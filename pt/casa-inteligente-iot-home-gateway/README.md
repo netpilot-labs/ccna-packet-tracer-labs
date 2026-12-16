@@ -8,7 +8,9 @@ Um home gateway, um servidor IoT, uma porta, uma lâmpada, um sensor de moviment
 
 **Verificado:** Aberto e testado no Cisco Packet Tracer 9.0.1 em 2026-12-14: todos os testes abaixo passaram lá.
 
-**CCNA 200-301:** cobre os tópicos 1.1 (Componentes de rede), 1.2 (Arquiteturas de topologia de rede), 1.11 (Princípios de redes sem fio).
+**CCNA 200-301 v2.0:** 1.5 (Princípios de wireless).
+
+**CCNA 200-301 v1.1:** 1.1 (Componentes de rede), 1.2 (Arquiteturas de topologia), 1.11 (Princípios de wireless).
 
 ## O que tem no arquivo
 
@@ -51,7 +53,7 @@ O [NetPilot](https://netpilot.io) montou este arquivo a partir deste prompt em i
 
 Mude o prompt (outros endereços, mais dispositivos, outro modelo, um arquivo para o Packet Tracer 8.2) e receba um `.pkt` novo:
 
-- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=Build%20a%20Cisco%20Packet%20Tracer%20IoT%20smart%20home%3A%20a%20home%20gateway%20%28DLC100%29%20with%20SSID%20HOME%2C%20a%20server%20running%20the%20IoT%20service%20with%20user%20admin%20%2F%20admin123%2C%20and%20a%20smart%20door%2C%20smart%20lamp%20%28light%29%2C%20motion%20detector%20and%20webcam%20all%20registered%20to%20the%20IoT%20server%2C%20plus%20a%20smartphone%20on%20the%20same%20wireless%20that%20logs%20in%20and%20controls%20them.%20Do%20not%20ask%20me%20questions.), edite e baixe o arquivo no cartão de exportação.
+- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=Build%20a%20Cisco%20Packet%20Tracer%20IoT%20smart%20home%3A%20a%20home%20gateway%20%28DLC100%29%20with%20SSID%20HOME%2C%20a%20server%20running%20the%20IoT%20service%20with%20user%20admin%20%2F%20admin123%2C%20and%20a%20smart%20door%2C%20smart%20lamp%20%28light%29%2C%20motion%20detector%20and%20webcam%20all%20registered%20to%20the%20IoT%20server%2C%20plus%20a%20smartphone%20on%20the%20same%20wireless%20that%20logs%20in%20and%20controls%20them.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=iot-smart-home-packet-tracer), edite e baixe o arquivo no cartão de exportação.
 - **ChatGPT:** adicione [o plugin do NetPilot](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32) e cole o prompt.
 - **Claude:** adicione [o conector do NetPilot](https://claude.ai/directory/netpilot) e cole o prompt.
 

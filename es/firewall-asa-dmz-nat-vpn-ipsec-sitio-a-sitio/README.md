@@ -62,7 +62,7 @@ Practica en un archivo nuevo de Packet Tracer con dispositivos sin configurar, o
 
 Cambia el prompt (otras direcciones, más dispositivos, otro modelo, un archivo para Packet Tracer 8.2) y recibe un `.pkt` nuevo:
 
-- **App de NetPilot:** [abre este prompt en NetPilot](https://app.netpilot.io/?prompt=Two%20sites%2C%20each%20behind%20an%20ASA%205506-X%2C%20a%20DMZ%20web%20server%20at%20one%2C%20NAT%20to%20an%20ISP%2C%20and%20a%20site-to-site%20IPsec%20VPN%20between%20the%20inside%20LANs.%20As%20a%20Packet%20Tracer%20file.), edítalo y descarga el archivo desde la tarjeta de exportación.
+- **App de NetPilot:** [abre este prompt en NetPilot](https://app.netpilot.io/?prompt=Two%20sites%2C%20each%20behind%20an%20ASA%205506-X%2C%20a%20DMZ%20web%20server%20at%20one%2C%20NAT%20to%20an%20ISP%2C%20and%20a%20site-to-site%20IPsec%20VPN%20between%20the%20inside%20LANs.%20As%20a%20Packet%20Tracer%20file.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=asa-firewall-dmz-site-to-site-vpn), edítalo y descarga el archivo desde la tarjeta de exportación.
 - **ChatGPT:** agrega [el plugin de NetPilot](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32) y pega el prompt.
 - **Claude:** agrega [el conector de NetPilot](https://claude.ai/directory/netpilot) y pega el prompt.
 

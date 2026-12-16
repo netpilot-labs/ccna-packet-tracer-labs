@@ -146,7 +146,7 @@ the lab after the video. The topic columns use the numbers of Cisco's published 
 
 ## CCNA v2.0 exam topic coverage
 
-All 29 topics. A lab marked "coming" in the tables above is built and waits for its check in Packet Tracer, or is next.
+All 29 topics. A lab marked "coming" in the tables above is not published yet.
 
 | Topic | What | Labs |
 |---|---|---|

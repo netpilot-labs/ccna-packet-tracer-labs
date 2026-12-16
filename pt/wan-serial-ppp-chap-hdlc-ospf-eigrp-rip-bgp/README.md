@@ -8,7 +8,9 @@ Quatro roteadores 2911 numa corrente de links seriais (PPP com CHAP, HDLC, PPP) 
 
 **Verificado:** Aberto e testado no Cisco Packet Tracer 9.0.1 em 2026-12-14: todos os testes abaixo passaram lá.
 
-**CCNA 200-301:** cobre os tópicos 1.2 (Arquiteturas de topologia de rede), 3.1 (Tabela de roteamento), 3.2 (Decisão de encaminhamento do roteador), 3.4 (OSPFv2 de área única).
+**CCNA 200-301 v2.0:** 3.1 (Tabela de roteamento).
+
+**CCNA 200-301 v1.1:** 1.2 (Arquiteturas de topologia), 3.1 (Tabela de roteamento), 3.2 (Decisões de encaminhamento), 3.4 (OSPFv2 de área única).
 
 ## O que tem no arquivo
 
@@ -53,7 +55,7 @@ O [NetPilot](https://netpilot.io) montou este arquivo a partir deste prompt em i
 
 Mude o prompt (outros endereços, mais dispositivos, outro modelo, um arquivo para o Packet Tracer 8.2) e receba um `.pkt` novo:
 
-- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=Build%20a%20Cisco%20Packet%20Tracer%20WAN%20lab%20with%20four%202911%20routers%20R1%20to%20R4%20joined%20in%20a%20chain%20by%20serial%20links%20%28add%20the%20HWIC-2T%20modules%29.%20R1-R2%20serial%20uses%20PPP%20with%20CHAP%2C%20R2-R3%20uses%20HDLC%2C%20R3-R4%20uses%20PPP.%20R1%20and%20R2%20run%20OSPF%20with%20R1%20in%20area%201%20and%20R2%20the%20ABR%20to%20area%200%2C%20R3%20runs%20EIGRP%20100%20with%20R2%2C%20and%20R4%20runs%20RIPv2%20with%20R3.%20Redistribute%20so%20every%20LAN%20reaches%20every%20LAN.%20R4%20also%20has%20eBGP%20AS%2065002%20to%20an%20ISP%20router%20in%20AS%2065001%20advertising%20a%20loopback%208.8.8.8%2F32.%20Each%20router%20has%20one%20LAN%20with%20one%20PC.%20Do%20not%20ask%20me%20questions.), edite e baixe o arquivo no cartão de exportação.
+- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=Build%20a%20Cisco%20Packet%20Tracer%20WAN%20lab%20with%20four%202911%20routers%20R1%20to%20R4%20joined%20in%20a%20chain%20by%20serial%20links%20%28add%20the%20HWIC-2T%20modules%29.%20R1-R2%20serial%20uses%20PPP%20with%20CHAP%2C%20R2-R3%20uses%20HDLC%2C%20R3-R4%20uses%20PPP.%20R1%20and%20R2%20run%20OSPF%20with%20R1%20in%20area%201%20and%20R2%20the%20ABR%20to%20area%200%2C%20R3%20runs%20EIGRP%20100%20with%20R2%2C%20and%20R4%20runs%20RIPv2%20with%20R3.%20Redistribute%20so%20every%20LAN%20reaches%20every%20LAN.%20R4%20also%20has%20eBGP%20AS%2065002%20to%20an%20ISP%20router%20in%20AS%2065001%20advertising%20a%20loopback%208.8.8.8%2F32.%20Each%20router%20has%20one%20LAN%20with%20one%20PC.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=serial-wan-ppp-chap-bgp-multi-protocol), edite e baixe o arquivo no cartão de exportação.
 - **ChatGPT:** adicione [o plugin do NetPilot](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32) e cole o prompt.
 - **Claude:** adicione [o conector do NetPilot](https://claude.ai/directory/netpilot) e cole o prompt.
 
