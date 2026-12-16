@@ -35,6 +35,7 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | 16 | [EtherChannel com LACP, camada 2 e camada 3](16-etherchannel-lacp-camada-2-e-camada-3/) | 2.1.c | 2.4 |
 | 18 | [Telefones IP numa VLAN de voz](18-telefones-ip-vlan-de-voz/) | 1.7, 2.2.c | 1.1, 2.1 |
 | 19 | [Uma controladora wireless, APs lightweight e a GUI de WLAN](19-controladora-wireless-aps-lightweight-wlan-gui/) | 1.5, 2.2.b | 2.6, 2.7, 2.9 |
+| 48 | [Uma WLAN com WPA2 PSK na GUI do controlador](48-wlan-wpa2-psk-na-gui/) | 1.5, 1.6, 2.2.b | 2.9, 5.9, 5.10 |
 | 20 | [Projeto: um campus com VLANs, EtherChannel, HSRP e DHCP](20-projeto-campus-vlans-hsrp-etherchannel-dhcp/) | 1.7, 2.1.c, 2.1.d, 3.4 | 2.1, 2.2, 2.4, 3.5, 4.3 |
 
 

@@ -2,6 +2,14 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: the wireless controller labs, with a sign-in
+
+Checked in Packet Tracer 9.0.1, with screenshots from the check. The controller's page was checked up to its login button.
+
+- Added: 48 A WLAN with WPA2-PSK in the controller's web page.
+- Lab 19 Wireless LAN controller: all three files are rebuilt. The controller in the solution and broken files now has an admin account, named on the page, so you can fix faults 1 and 2 there. If you downloaded lab 19 before, get its files again.
+- Lab 19, fault 3: the page now gives every command of the fix. In the check, LAP2 still had its old address three and a half minutes after it.
+
 ## 2026-12-16: lab 54, a new solution file
 
 Checked in Packet Tracer 9.0.1, with new screenshots from the check.
