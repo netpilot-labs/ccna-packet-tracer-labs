@@ -16,6 +16,7 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | 7 | [Direccionamiento IPv6: global, link-local, local única y EUI-64](07-direccionamiento-ipv6-link-local-eui-64/) | 1.4 | 1.8, 1.9 |
 | 8 | [Conceptos básicos de redes inalámbricas: SSID, canales y un router hogareño](08-redes-inalambricas-wifi-ssid-canales/) | 1.5, 1.6 | 1.11 |
 | 9 | [Proyecto: una oficina pequeña con red inalámbrica, DHCP, DNS y servidor web](09-proyecto-oficina-pequena-wifi-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 |
+| 56 | [Diagnóstico de la conectividad de clientes](56-diagnostico-de-conectividad-de-clientes/) | 1.6, 1.7 | 1.10, 4.6 |
 
 
 ### 2. Conmutación y acceso a la red
@@ -28,6 +29,7 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | 13 | [Enrutamiento inter-VLAN en un switch de capa 3 con SVIs](13-enrutamiento-inter-vlan-switch-capa-3-svi/) | 2.1.a, 2.1.d, 2.4 | 2.1, 3.1 |
 | 14 | [CDP y LLDP: mapea una red que no ves](14-cdp-lldp-descubrimiento-de-vecinos/) | 2.3 | 2.3 |
 | 15 | [Rapid PVST+: puente raíz, roles de puerto, PortFast y BPDU guard](15-rapid-pvst-puente-raiz-portfast-bpdu-guard/) | 2.5 | 2.5 |
+| 53 | [Root guard y storm control](53-root-guard-y-storm-control/) | 2.5.d, 4.7.c | 2.5 |
 | 18 | [Teléfonos IP en una VLAN de voz](18-telefonos-ip-vlan-de-voz/) | 1.7, 2.2.c | 1.1, 2.1 |
 | 19 | [Un controlador de LAN inalámbrica, APs ligeros y la GUI de WLAN](19-controlador-inalambrico-aps-ligeros-wlan-gui/) | 1.5, 2.2.b | 2.6, 2.7, 2.9 |
 | 20 | [Proyecto: un campus con VLANs, EtherChannel, HSRP y DHCP](20-proyecto-campus-vlans-hsrp-etherchannel-dhcp/) | 1.7, 2.1.c, 2.1.d, 3.4 | 2.1, 2.2, 2.4, 3.5, 4.3 |

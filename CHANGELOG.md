@@ -2,6 +2,15 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-15: two labs for the v2.0 topics
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 53 Root guard and storm control, 56 Client connectivity troubleshooting.
+- Lab 53 says where Packet Tracer behaves differently from a real switch: a port blocked by root guard still passes pings.
+- In lab 56 the DNS fault was checked on PC1. LAPTOP1 uses the same DHCP pool.
+- Labs 52 (OSPFv3) and 54 (SCP) follow when they pass a second check.
+
 ## 2026-12-15: switching and network access, four more labs
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.

@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 24 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 26 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -25,8 +25,8 @@ at the bottom of the lab's page.
 | 1.1 | Interface and cable issues | 2. [Cables and interfaces: speed, duplex and interface errors](1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/) |
 | 1.3 | IPv4 addressing and subnetting | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>5. [Subnetting with VLSM: one block split across three LANs](1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/)<br>12. [Router-on-a-stick inter-VLAN routing](2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/) |
 | 1.4 | IPv6 addressing and prefixes | 7. [IPv6 addressing: global, link-local, unique local and EUI-64](1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/)<br>24. [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) |
-| 1.6 | Wired and wireless client connectivity | 4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>8. [Wireless basics: SSID, channels and a home router](1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/)<br>9. [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/)<br>56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming)<br>48. A WLAN with WPA2 PSK in the GUI (coming) |
-| 1.7 | DHCPv4 client, server and relay | 18. [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/)<br>33. A DHCP server on a router (coming)<br>34. DHCP relay with ip helper-address (coming)<br>56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming) |
+| 1.6 | Wired and wireless client connectivity | 56. [Client troubleshooting: IP settings, gateway, DNS and Wi-Fi](1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/)<br>4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>8. [Wireless basics: SSID, channels and a home router](1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/)<br>9. [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/)<br>48. A WLAN with WPA2 PSK in the GUI (coming) |
+| 1.7 | DHCPv4 client, server and relay | 18. [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/)<br>56. [Client troubleshooting: IP settings, gateway, DNS and Wi-Fi](1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/)<br>33. A DHCP server on a router (coming)<br>34. DHCP relay with ip helper-address (coming) |
 | 2.4 | Layer 2 and layer 3 connectivity with show, ping and traceroute | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>11. [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-switching-and-network-access/11-trunks-802-1q-native-vlan/)<br>13. [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) |
 | 3.2 | IPv4 and IPv6 static routing | 22. [IPv4 static routes: network, host and default routes](3-ip-routing/22-ipv4-static-default-host-routes/)<br>23. [A floating static route as a backup link](3-ip-routing/23-floating-static-route-backup-link/)<br>24. [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) |
 | 4.4 | DNS record issues | 35. DNS, web and email servers (coming)<br>55. DNS records: A, AAAA and CNAME, and the faults they cause (coming)<br>39. Project: a server farm with DHCP, DNS, web, FTP and email (coming) |
@@ -51,7 +51,7 @@ Every other lab has a broken file too.
 | 9 | [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 | ⭐⭐ | 60 min | - |
 | 33 | A DHCP server on a router (coming) | 1.7 | 4.3, 4.6 | ⭐ | 25 min | 39 |
 | 34 | DHCP relay with ip helper-address (coming) | 1.7 | 4.3, 4.6 | ⭐⭐ | 30 min | 39 |
-| 56 | Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming) | 1.6, 1.7 | 1.10, 4.6 | ⭐⭐ | 40 min | - |
+| 56 | [Client troubleshooting: IP settings, gateway, DNS and Wi-Fi](1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/) | 1.6, 1.7 | 1.10, 4.6 | ⭐⭐ | 40 min | - |
 
 
 ### 2. Switching and Network Access
@@ -66,7 +66,7 @@ Every other lab has a broken file too.
 | 13 | [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) | 2.1.a, 2.1.d, 2.4 | 2.1, 3.1 | ⭐⭐ | 30 min | 18 |
 | 14 | [CDP and LLDP: map a network you cannot see](2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/) | 2.3 | 2.3 | ⭐ | 20 min | 36 |
 | 15 | [Rapid PVST+: root bridge, port roles, PortFast and BPDU guard](2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/) | 2.5 | 2.5 | ⭐⭐ | 40 min | 20, 21, 22 |
-| 53 | Root guard and storm control on switch ports (coming) | 2.5.d, 4.7.c | 2.5 | ⭐⭐ | 30 min | - |
+| 53 | [Root guard and storm control on switch ports](2-switching-and-network-access/53-root-guard-storm-control/) | 2.5.d, 4.7.c | 2.5 | ⭐⭐ | 30 min | - |
 | 16 | EtherChannel with LACP, layer 2 and layer 3 (coming) | 2.1.c | 2.4 | ⭐⭐ | 35 min | 23 |
 | 18 | [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/) | 1.7, 2.2.c | 1.1, 2.1 | ⭐⭐ | 40 min | 46 |
 | 19 | [A wireless LAN controller, lightweight APs and the WLAN GUI](2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/) | 1.5, 2.2.b | 2.6, 2.7, 2.9 | ⭐⭐⭐ | 50 min | 56, 58 |
@@ -182,7 +182,7 @@ All 29 topics. A lab marked "coming" in the tables above is built and waits for 
 | 4.1 | Local usernames and AAA (TACACS+ and RADIUS) | 17, 29, 40, 46, 54 |
 | 4.2 | Secure file transfer (SFTP and SCP) | 54. Packet Tracer has SCP, not SFTP. |
 | 4.3 | NAT and PAT | 29, 30, 31, 49 |
-| 4.4 | DNS record issues | 35, 39, 55. Packet Tracer serves A, AAAA, CNAME and NS records, not MX or PTR. |
+| 4.4 | DNS record issues | 35, 39, 55. Packet Tracer serves A, AAAA, CNAME, NS and SOA records, not MX or PTR. |
 | 4.5 | IPsec VPNs | 47 |
 | 4.6 | IPv4 access control lists | 29, 41, 42, 49 |
 | 4.7 | Layer 2 security | 43, 44, 45, 53. Packet Tracer has no RA guard. |
