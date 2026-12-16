@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: DNS records, the last CCNA v2.0 topic lab
+
+Checked in Packet Tracer 9.0.1. It has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 55 DNS records: A, AAAA and CNAME, and the faults they cause.
+- Labs 52 to 56, written for the v2.0 topics, are now all live.
+
 ## 2026-12-16: DHCP relay and QoS
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.

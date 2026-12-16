@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 45 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 46 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -29,7 +29,7 @@ at the bottom of the lab's page.
 | 1.7 | DHCPv4 client, server and relay | 33. [A DHCP server on a router](1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/)<br>34. [DHCP relay with ip helper-address](1-network-infrastructure-and-connectivity/34-dhcp-relay-ip-helper/)<br>18. [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/)<br>56. [Client troubleshooting: IP settings, gateway, DNS and Wi-Fi](1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/) |
 | 2.4 | Layer 2 and layer 3 connectivity with show, ping and traceroute | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>11. [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-switching-and-network-access/11-trunks-802-1q-native-vlan/)<br>13. [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) |
 | 3.2 | IPv4 and IPv6 static routing | 22. [IPv4 static routes: network, host and default routes](3-ip-routing/22-ipv4-static-default-host-routes/)<br>23. [A floating static route as a backup link](3-ip-routing/23-floating-static-route-backup-link/)<br>24. [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) |
-| 4.4 | DNS record issues | 35. [DNS, web and email servers](4-network-services-and-security/35-dns-web-email-servers/)<br>39. [Project: a server farm with DHCP, DNS, web, FTP and email](4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/)<br>55. DNS records: A, AAAA and CNAME, and the faults they cause (coming) |
+| 4.4 | DNS record issues | 35. [DNS, web and email servers](4-network-services-and-security/35-dns-web-email-servers/)<br>55. [DNS records: A, AAAA and CNAME, and the faults they cause](4-network-services-and-security/55-dns-records-a-aaaa-cname/)<br>39. [Project: a server farm with DHCP, DNS, web, FTP and email](4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/) |
 
 Every other lab has a broken file too.
 
@@ -105,7 +105,7 @@ Every other lab has a broken file too.
 | 30 | [Inside source NAT: static and with a pool](4-network-services-and-security/30-static-nat-and-nat-pool/) | 4.3 | 4.1 | ⭐⭐ | 30 min | 44, 45 |
 | 31 | [PAT (NAT overload) to the internet](4-network-services-and-security/31-pat-overload-static-routing/) | 3.2, 4.3 | 3.3, 4.1 | ⭐ | 30 min | 45 |
 | 35 | [DNS, web and email servers](4-network-services-and-security/35-dns-web-email-servers/) | 4.4 | 4.3 | ⭐ | 30 min | 38 |
-| 55 | DNS records: A, AAAA and CNAME, and the faults they cause (coming) | 4.4 | 4.3 | ⭐⭐ | 30 min | - |
+| 55 | [DNS records: A, AAAA and CNAME, and the faults they cause](4-network-services-and-security/55-dns-records-a-aaaa-cname/) | 4.4 | 4.3 | ⭐⭐ | 30 min | - |
 | 41 | Standard ACLs (coming) | 4.6 | 5.6 | ⭐⭐ | 30 min | 34 |
 | 42 | Extended ACLs (coming) | 4.6 | 5.6 | ⭐⭐ | 35 min | 35 |
 | 43 | [Port security](4-network-services-and-security/43-port-security/) | 4.7.e | 5.7 | ⭐ | 25 min | 49 |
