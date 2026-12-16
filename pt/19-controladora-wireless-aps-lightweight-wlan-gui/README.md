@@ -80,6 +80,7 @@ Abra o arquivo inicial e:
 - A porta da controladora leva as VLANs das WLANs com tag, então a porta do switch é trunk.
 - A chave RADIUS precisa ser igual na controladora e no servidor.
 - No arquivo inicial, o PC-ADMIN pode mostrar um endereço 192.168.1.x: uma controladora sem configuração tem o próprio servidor DHCP. O endereço que você coloca à mão o substitui.
+- O controlador dos arquivos da solução e com falhas pede um login que esses arquivos não trazem, então ali você vê as falhas 1 e 2, mas não consegue corrigir. No arquivo inicial o controlador é novo: abra http://10.0.10.5 e crie a sua própria conta de administrador.
 
 </details>
 

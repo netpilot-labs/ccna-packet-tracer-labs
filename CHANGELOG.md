@@ -2,6 +2,16 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: passwords, access lists, RADIUS and the bank project
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 40 Local passwords and enable secret, 41 Standard ACLs, 42 Extended ACLs, 46 AAA logins checked by a RADIUS server.
+- Rebuilt from the first set: 49 Project: a bank head office and two branches.
+- Labs 40 and 46: the logins were checked up to the password prompt. Logging in is one of your tasks.
+- Lab 19: a new hint. The controller in its solution and broken files asks for a sign-in that the files do not hold. No file changed.
+- Lab 48 (a WLAN with WPA2-PSK) follows when its files hold that sign-in. Lab 47 (IPsec VPN) is rebuilt and waits for its check.
+
 ## 2026-12-16: DNS records, the last CCNA v2.0 topic lab
 
 Checked in Packet Tracer 9.0.1. It has a start file, the solution and a broken file, with screenshots from the check.

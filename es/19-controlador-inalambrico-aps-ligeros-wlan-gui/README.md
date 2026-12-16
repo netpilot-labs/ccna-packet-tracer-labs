@@ -80,6 +80,7 @@ Abre el archivo de inicio y:
 - El puerto del controlador lleva etiquetadas las VLANs de las WLANs, así que el puerto del switch es troncal.
 - La clave RADIUS debe coincidir en el controlador y en el servidor.
 - En el archivo de inicio, PC-ADMIN puede mostrar una dirección 192.168.1.x: un controlador sin configurar tiene su propio servidor DHCP. La dirección que pones a mano la reemplaza.
+- El controlador de los archivos de solución y con fallas pide un inicio de sesión que esos archivos no traen, así que ahí puedes ver las fallas 1 y 2, pero no corregirlas. En el archivo de inicio el controlador es nuevo: abre http://10.0.10.5 y crea tu propia cuenta de administrador.
 
 </details>
 

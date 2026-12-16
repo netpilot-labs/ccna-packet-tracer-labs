@@ -80,6 +80,7 @@ Open the start file and:
 - The controller's port carries the WLAN VLANs tagged, so the switch port is a trunk.
 - The RADIUS key must match on the controller and the server.
 - In the start file PC-ADMIN can show a 192.168.1.x address: a controller with no configuration runs its own DHCP server. The address you set by hand replaces it.
+- The controller in the solution and broken files asks for a sign-in that those files do not hold, so you can see faults 1 and 2 but not fix them there. In the start file the controller is new: open http://10.0.10.5 and create your own admin account.
 
 </details>
 

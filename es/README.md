@@ -59,14 +59,19 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | # | Laboratorio | Temas v2.0 | Temas v1.1 |
 |---|---|---|---|
 | 17 | [Gestión de equipos: consola, Telnet y SSH](17-gestion-de-equipos-consola-telnet-ssh/) | 4.1 | 2.8, 4.8 |
+| 40 | [Acceso al equipo con contraseñas locales y enable secret](40-contrasenas-locales-enable-secret/) | 4.1 | 5.3 |
+| 46 | [AAA: login comprobado por un servidor RADIUS](46-aaa-login-servidor-radius/) | 4.1 | 2.8, 5.8 |
 | 54 | [Respaldo de la configuración con SCP](54-respaldo-de-configuracion-con-scp/) | 4.1, 4.2 | 4.8 |
 | 30 | [NAT de origen interno: estático y con un pool](30-nat-estatico-y-pool-nat/) | 4.3 | 4.1 |
 | 31 | [PAT (NAT overload) hacia internet](31-pat-overload-rutas-estaticas/) | 3.2, 4.3 | 3.3, 4.1 |
 | 35 | [Servidores DNS, web y correo](35-servidores-dns-web-y-correo/) | 4.4 | 4.3 |
 | 55 | [Registros DNS: A, AAAA y CNAME, y las fallas que causan](55-registros-dns-a-aaaa-cname/) | 4.4 | 4.3 |
+| 41 | [ACL estándar](41-acl-estandar/) | 4.6 | 5.6 |
+| 42 | [ACL extendida](42-acl-extendida/) | 4.6 | 5.6 |
 | 43 | [Port security: seguridad de puertos en el switch](43-port-security-seguridad-de-puertos/) | 4.7.e | 5.7 |
 | 44 | [DHCP snooping contra un servidor DHCP intruso](44-dhcp-snooping-servidor-intruso/) | 4.7.a | 5.7 |
 | 39 | [Proyecto: una granja de servidores con DHCP, DNS, web, FTP y correo](39-proyecto-granja-de-servidores-dhcp-dns-web-ftp-correo/) | 1.7, 4.4 | 4.3, 4.6, 4.9 |
+| 49 | [Proyecto: la oficina central de un banco y sus sucursales](49-proyecto-banco-oficina-central-sucursales/) | 3.3, 4.3, 4.6 | 1.6, 2.1, 3.4, 4.1, 5.6 |
 
 
 ### 5. IA, operaciones y gestión de red
@@ -92,7 +97,6 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 - [Casa inteligente IoT con home gateway y servidor IoT: laboratorio de Cisco Packet Tracer (.pkt)](casa-inteligente-iot/)
 - [Firewall ASA 5506-X: inside, outside, PAT e inspección: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-5506-x-inside-outside-pat/)
 - [Firewalls ASA 5506-X con DMZ, NAT y VPN de sitio a sitio: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-dmz-nat-vpn-ipsec-sitio-a-sitio/)
-- [Red bancaria: oficina central y tres sucursales: laboratorio de Cisco Packet Tracer (.pkt)](red-bancaria-oficina-central-y-sucursales/)
 - [WAN serial con PPP CHAP, HDLC, OSPF, EIGRP, RIPv2 y eBGP: laboratorio de Cisco Packet Tracer (.pkt)](wan-serial-ppp-chap-ospf-eigrp-rip-bgp/)
 
 Estos laboratorios no son de Cisco y no tienen calificación: son archivos `.pkt` normales para practicar.

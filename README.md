@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 46 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 51 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -99,20 +99,20 @@ Every other lab has a broken file too.
 | # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
 |---|---|---|---|---|---|---|
 | 17 | [Managing devices: console, Telnet and SSH](4-network-services-and-security/17-device-management-console-telnet-ssh-https/) | 4.1 | 2.8, 4.8 | ⭐ | 30 min | 42 |
-| 40 | Device access with local passwords and enable secret (coming) | 4.1 | 5.3 | ⭐ | 20 min | 4 |
-| 46 | AAA: logins checked by a RADIUS server (coming) | 4.1 | 2.8, 5.8 | ⭐⭐ | 35 min | 48 |
+| 40 | [Device access with local passwords and enable secret](4-network-services-and-security/40-local-passwords-enable-secret/) | 4.1 | 5.3 | ⭐ | 20 min | 4 |
+| 46 | [AAA: logins checked by a RADIUS server](4-network-services-and-security/46-aaa-radius-server-login/) | 4.1 | 2.8, 5.8 | ⭐⭐ | 35 min | 48 |
 | 54 | [SCP: copy a configuration between routers securely](4-network-services-and-security/54-scp-config-backup-ios/) | 4.1, 4.2 | 4.8 | ⭐⭐ | 30 min | - |
 | 30 | [Inside source NAT: static and with a pool](4-network-services-and-security/30-static-nat-and-nat-pool/) | 4.3 | 4.1 | ⭐⭐ | 30 min | 44, 45 |
 | 31 | [PAT (NAT overload) to the internet](4-network-services-and-security/31-pat-overload-static-routing/) | 3.2, 4.3 | 3.3, 4.1 | ⭐ | 30 min | 45 |
 | 35 | [DNS, web and email servers](4-network-services-and-security/35-dns-web-email-servers/) | 4.4 | 4.3 | ⭐ | 30 min | 38 |
 | 55 | [DNS records: A, AAAA and CNAME, and the faults they cause](4-network-services-and-security/55-dns-records-a-aaaa-cname/) | 4.4 | 4.3 | ⭐⭐ | 30 min | - |
-| 41 | Standard ACLs (coming) | 4.6 | 5.6 | ⭐⭐ | 30 min | 34 |
-| 42 | Extended ACLs (coming) | 4.6 | 5.6 | ⭐⭐ | 35 min | 35 |
+| 41 | [Standard ACLs](4-network-services-and-security/41-standard-acl/) | 4.6 | 5.6 | ⭐⭐ | 30 min | 34 |
+| 42 | [Extended ACLs](4-network-services-and-security/42-extended-acl/) | 4.6 | 5.6 | ⭐⭐ | 35 min | 35 |
 | 43 | [Port security](4-network-services-and-security/43-port-security/) | 4.7.e | 5.7 | ⭐ | 25 min | 49 |
 | 44 | [DHCP snooping against a rogue DHCP server](4-network-services-and-security/44-dhcp-snooping/) | 4.7.a | 5.7 | ⭐⭐ | 30 min | 50 |
 | 47 | A site-to-site IPsec VPN between two routers (coming) | 4.5 | 5.5 | ⭐⭐⭐ | 45 min | 53 |
 | 39 | [Project: a server farm with DHCP, DNS, web, FTP and email](4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/) | 1.7, 4.4 | 4.3, 4.6, 4.9 | ⭐⭐ | 60 min | - |
-| 49 | Project: a bank head office and branches (coming) | 3.3, 4.3, 4.6 | 1.6, 2.1, 3.4, 4.1, 5.6 | ⭐⭐⭐ | 120 min | - |
+| 49 | [Project: a bank head office and branches](4-network-services-and-security/49-project-bank-head-office-branches/) | 3.3, 4.3, 4.6 | 1.6, 2.1, 3.4, 4.1, 5.6 | ⭐⭐⭐ | 120 min | - |
 
 
 ### 5. AI, and Network Operations and Management
@@ -143,12 +143,6 @@ The v2.0 topics do not name these, and the labs above still build on them. All a
 the lab after the video. The topic columns use the numbers of Cisco's published exam lists ([v2.0](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf),
 [v1.1](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf)). These labs are not from Cisco and are not graded: they are plain `.pkt` files for practice.
 
-
-## Labs from the first set
-
-Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab when its section lands.
-
-- [Project: a bank head office and branches](bank-network-head-office-branches/) (becomes lab 49)
 
 ## CCNA v2.0 exam topic coverage
 
