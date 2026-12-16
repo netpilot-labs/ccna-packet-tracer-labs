@@ -2,6 +2,15 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-15: switching and network access, four more labs
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 15 Rapid PVST+, root bridge, PortFast and BPDU Guard.
+- Rebuilt from the first set: 17 Managing devices: console, Telnet and SSH, 19 Wireless LAN controller with lightweight APs, 20 Project: campus network with HSRP and EtherChannel.
+- Labs 17 and 19 were checked up to the login prompts, not past them.
+- Lab 16 (EtherChannel) follows when it passes another check.
+
 ## 2026-12-15: IP routing, the first five labs
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.

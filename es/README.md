@@ -27,7 +27,10 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | 12 | [Enrutamiento inter-VLAN con router-on-a-stick](12-enrutamiento-inter-vlan-router-on-a-stick/) | 1.3, 2.1.b | 1.6, 2.1, 2.2 |
 | 13 | [Enrutamiento inter-VLAN en un switch de capa 3 con SVIs](13-enrutamiento-inter-vlan-switch-capa-3-svi/) | 2.1.a, 2.1.d, 2.4 | 2.1, 3.1 |
 | 14 | [CDP y LLDP: mapea una red que no ves](14-cdp-lldp-descubrimiento-de-vecinos/) | 2.3 | 2.3 |
+| 15 | [Rapid PVST+: puente raíz, roles de puerto, PortFast y BPDU guard](15-rapid-pvst-puente-raiz-portfast-bpdu-guard/) | 2.5 | 2.5 |
 | 18 | [Teléfonos IP en una VLAN de voz](18-telefonos-ip-vlan-de-voz/) | 1.7, 2.2.c | 1.1, 2.1 |
+| 19 | [Un controlador de LAN inalámbrica, APs ligeros y la GUI de WLAN](19-controlador-inalambrico-aps-ligeros-wlan-gui/) | 1.5, 2.2.b | 2.6, 2.7, 2.9 |
+| 20 | [Proyecto: un campus con VLANs, EtherChannel, HSRP y DHCP](20-proyecto-campus-vlans-hsrp-etherchannel-dhcp/) | 1.7, 2.1.c, 2.1.d, 3.4 | 2.1, 2.2, 2.4, 3.5, 4.3 |
 
 
 ### 3. Enrutamiento IP
@@ -39,6 +42,13 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | 24 | [Enrutamiento estático IPv6 y SLAAC](24-enrutamiento-estatico-ipv6-slaac/) | 1.4, 3.2 | 1.8, 3.3 |
 | 25 | [OSPF de área única: vecinos en enlaces punto a punto](25-ospf-area-unica-punto-a-punto/) | 3.3 | 3.4 |
 | 26 | [OSPF en una LAN compartida: elección de DR y BDR y el router ID](26-ospf-eleccion-dr-bdr-router-id/) | 3.3 | 3.4 |
+
+
+### 4. Servicios de red y seguridad
+
+| # | Laboratorio | Temas v2.0 | Temas v1.1 |
+|---|---|---|---|
+| 17 | [Gestión de equipos: consola, Telnet y SSH](17-gestion-de-equipos-consola-telnet-ssh/) | 4.1 | 2.8, 4.8 |
 
 
 ### 5. IA, operaciones y gestión de red
@@ -58,13 +68,10 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 ## Más laboratorios
 
 - [Casa inteligente IoT con home gateway y servidor IoT: laboratorio de Cisco Packet Tracer (.pkt)](casa-inteligente-iot/)
-- [SSH en un router y un switch: laboratorio de Cisco Packet Tracer (.pkt)](configurar-ssh-en-router-y-switch/)
-- [Controlador de LAN inalámbrica (WLC) con APs ligeros y WPA2-Enterprise: laboratorio de Cisco Packet Tracer (.pkt)](controlador-wlc-ap-ligeros-wpa2-enterprise-radius/)
 - [Firewall ASA 5506-X: inside, outside, PAT e inspección: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-5506-x-inside-outside-pat/)
 - [IPv6 doble pila (dual stack) con OSPFv3, SLAAC y DHCPv6 sin estado: laboratorio de Cisco Packet Tracer (.pkt)](ipv6-doble-pila-ospfv3-slaac-dhcpv6/)
 - [Laboratorios para principiantes: NAT estático, PAT con ACL y rutas estáticas: laboratorio de Cisco Packet Tracer (.pkt)](nat-estatico-pat-rutas-estaticas-principiantes/)
 - [Red bancaria: oficina central y tres sucursales: laboratorio de Cisco Packet Tracer (.pkt)](red-bancaria-oficina-central-y-sucursales/)
-- [Red de campus con VLANs, HSRP, EtherChannel y DHCP: laboratorio de Cisco Packet Tracer (.pkt)](red-de-campus-vlan-hsrp-etherchannel-dhcp/)
 - [Red empresarial de tres sedes con OSPF, NAT, ACLs y SSH: laboratorio de Cisco Packet Tracer (.pkt)](red-empresarial-tres-sedes-ospf-nat-acl-ssh/)
 - [Servidores de correo, web y DNS: laboratorio de Cisco Packet Tracer (.pkt)](servidor-de-correo-web-y-dns/)
 - [DHCP en un router para VLANs y una LAN remota con ip helper-address: laboratorio de Cisco Packet Tracer (.pkt)](servidor-dhcp-en-router-ip-helper-address/)

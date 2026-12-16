@@ -152,6 +152,6 @@ ip default-gateway 192.168.1.1
 
 ---
 
-[← Previous](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) · [All CCNA labs](../../README.md) · [Next →](../../2-switching-and-network-access/18-ip-phones-voice-vlan/)
+[← Previous](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) · [All CCNA labs](../../README.md) · [Next →](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/)
 
 Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20CDP%20and%20LLDP%20neighbor%20discovery%20lab.%20Two%202911%20routers%20R1%20and%20R2%2C%20two%202960%20switches%20SW1%20and%20SW2%20and%20one%20PC%20PC1%2C%20all%20in%20192.168.1.0%2F24.%20R1%20G0%2F0%20%28192.168.1.1%29%20to%20SW1%20G0%2F1%2C%20SW1%20G0%2F2%20to%20SW2%20G0%2F1%2C%20R2%20G0%2F0%20%28192.168.1.2%29%20to%20SW2%20F0%2F24%2C%20PC1%20%28192.168.1.100%2C%20gateway%20192.168.1.1%29%20on%20SW1%20F0%2F1.%20SW1%20interface%20Vlan1%20192.168.1.11%20and%20SW2%20interface%20Vlan1%20192.168.1.12.%20CDP%20runs%20on%20every%20device%20and%20lldp%20run%20is%20set%20on%20R1%2C%20R2%2C%20SW1%20and%20SW2.%20PC1%20must%20ping%20every%20device.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=14-cdp-lldp-neighbor-discovery).

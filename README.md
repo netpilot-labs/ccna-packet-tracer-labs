@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 20 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 24 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -65,13 +65,13 @@ Every other lab has a broken file too.
 | 12 | [Router-on-a-stick inter-VLAN routing](2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/) | 1.3, 2.1.b | 1.6, 2.1, 2.2 | ⭐⭐ | 35 min | 18 |
 | 13 | [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) | 2.1.a, 2.1.d, 2.4 | 2.1, 3.1 | ⭐⭐ | 30 min | 18 |
 | 14 | [CDP and LLDP: map a network you cannot see](2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/) | 2.3 | 2.3 | ⭐ | 20 min | 36 |
-| 15 | Rapid PVST+: root bridge, port roles, PortFast and BPDU guard (coming) | 2.5 | 2.5 | ⭐⭐ | 40 min | 20, 21, 22 |
+| 15 | [Rapid PVST+: root bridge, port roles, PortFast and BPDU guard](2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/) | 2.5 | 2.5 | ⭐⭐ | 40 min | 20, 21, 22 |
 | 53 | Root guard and storm control on switch ports (coming) | 2.5.d, 4.7.c | 2.5 | ⭐⭐ | 30 min | - |
 | 16 | EtherChannel with LACP, layer 2 and layer 3 (coming) | 2.1.c | 2.4 | ⭐⭐ | 35 min | 23 |
 | 18 | [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/) | 1.7, 2.2.c | 1.1, 2.1 | ⭐⭐ | 40 min | 46 |
-| 19 | A wireless LAN controller, lightweight APs and the WLAN GUI (coming) | 1.5, 2.2.b | 2.6, 2.7, 2.9 | ⭐⭐⭐ | 50 min | 56, 58 |
+| 19 | [A wireless LAN controller, lightweight APs and the WLAN GUI](2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/) | 1.5, 2.2.b | 2.6, 2.7, 2.9 | ⭐⭐⭐ | 50 min | 56, 58 |
 | 48 | A WLAN with WPA2 PSK in the GUI (coming) | 1.5, 1.6, 2.2.b | 2.9, 5.9, 5.10 | ⭐ | 25 min | 57, 58 |
-| 20 | Project: a campus with VLANs, EtherChannel, HSRP and DHCP (coming) | 1.7, 2.1.c, 2.1.d, 3.4 | 2.1, 2.2, 2.4, 3.5, 4.3 | ⭐⭐⭐ | 90 min | - |
+| 20 | [Project: a campus with VLANs, EtherChannel, HSRP and DHCP](2-switching-and-network-access/20-project-campus-vlans-hsrp-etherchannel-dhcp/) | 1.7, 2.1.c, 2.1.d, 3.4 | 2.1, 2.2, 2.4, 3.5, 4.3 | ⭐⭐⭐ | 90 min | - |
 
 
 ### 3. IP Routing
@@ -98,7 +98,7 @@ Every other lab has a broken file too.
 
 | # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
 |---|---|---|---|---|---|---|
-| 17 | Managing devices: console, Telnet and SSH (coming) | 4.1 | 2.8, 4.8 | ⭐ | 30 min | 42 |
+| 17 | [Managing devices: console, Telnet and SSH](4-network-services-and-security/17-device-management-console-telnet-ssh-https/) | 4.1 | 2.8, 4.8 | ⭐ | 30 min | 42 |
 | 40 | Device access with local passwords and enable secret (coming) | 4.1 | 5.3 | ⭐ | 20 min | 4 |
 | 46 | AAA: logins checked by a RADIUS server (coming) | 4.1 | 2.8, 5.8 | ⭐⭐ | 35 min | 48 |
 | 54 | SCP: copy a configuration between routers securely (coming) | 4.1, 4.2 | 4.8 | ⭐⭐ | 30 min | - |
@@ -150,11 +150,8 @@ the lab after the video. The topic columns use the numbers of Cisco's published 
 Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab when its section lands.
 
 - [A DHCP server on a router](dhcp-server-router-packet-tracer/) (becomes lab 33)
-- [A wireless LAN controller, lightweight APs and the WLAN GUI](wireless-lan-controller-lightweight-ap-radius/) (becomes lab 19)
-- [Project: a campus with VLANs, EtherChannel, HSRP and DHCP](campus-vlans-hsrp-etherchannel-dhcp/) (becomes lab 20)
 - [OSPFv3 for IPv6: single area, beside OSPFv2](ipv6-dual-stack-ospfv3-dhcpv6/) (becomes lab 52)
 - [Project: three sites with OSPF, NAT, ACLs and SSH](three-site-ospf-nat-acl-ssh/) (becomes lab 29)
-- [Managing devices: console, Telnet and SSH](ssh-router-switch-configuration/) (becomes lab 17)
 - [PAT (NAT overload) to the internet](static-nat-pat-static-routing-beginner/) (becomes lab 31)
 - [DNS, web and email servers](email-web-dns-server-packet-tracer/) (becomes lab 35)
 - [Project: a server farm with DHCP, DNS, web, FTP and email](server-dhcp-dns-web-ftp-email/) (becomes lab 39)
