@@ -312,7 +312,7 @@ interface FastEthernet0/2
 
    ![Symptom 1](images/fault-1b.png)
 
-2. **Symptom:** `show etherchannel summary` on ACC2 shows G0/2 not bundled in the port-channel to CORE1, while G0/1 is (P). **Fix:** On ACC2 G0/2, `channel-group 1 mode active` (it was mode on).
+2. **Symptom:** `show etherchannel summary` on ACC2 lists only Gig0/1(P) in the port-channel to CORE1. Gig0/2 is missing. **Fix:** On ACC2 G0/2, `channel-group 1 mode active` (it was mode on).
 
    ![Symptom 2](images/fault-2.png)
 

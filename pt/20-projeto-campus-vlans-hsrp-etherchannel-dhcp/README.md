@@ -312,7 +312,7 @@ interface FastEthernet0/2
 
    ![Sintoma 1](../../2-switching-and-network-access/20-project-campus-vlans-hsrp-etherchannel-dhcp/images/fault-1b.png)
 
-2. **Sintoma:** `show etherchannel summary` no ACC2 mostra a G0/2 fora do port-channel para o CORE1, enquanto a G0/1 está (P). **Correção:** No ACC2 G0/2, `channel-group 1 mode active` (estava em mode on).
+2. **Sintoma:** `show etherchannel summary` no ACC2 mostra só a Gig0/1(P) no port-channel para o CORE1. Falta a Gig0/2. **Correção:** No ACC2 G0/2, `channel-group 1 mode active` (estava em mode on).
 
    ![Sintoma 2](../../2-switching-and-network-access/20-project-campus-vlans-hsrp-etherchannel-dhcp/images/fault-2.png)
 

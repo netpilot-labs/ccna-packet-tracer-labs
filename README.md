@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 40 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 41 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -67,7 +67,7 @@ Every other lab has a broken file too.
 | 14 | [CDP and LLDP: map a network you cannot see](2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/) | 2.3 | 2.3 | ⭐ | 20 min | 36 |
 | 15 | [Rapid PVST+: root bridge, port roles, PortFast and BPDU guard](2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/) | 2.5 | 2.5 | ⭐⭐ | 40 min | 20, 21, 22 |
 | 53 | [Root guard and storm control on switch ports](2-switching-and-network-access/53-root-guard-storm-control/) | 2.5.d, 4.7.c | 2.5 | ⭐⭐ | 30 min | - |
-| 16 | EtherChannel with LACP, layer 2 and layer 3 (coming) | 2.1.c | 2.4 | ⭐⭐ | 35 min | 23 |
+| 16 | [EtherChannel with LACP, layer 2 and layer 3](2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/) | 2.1.c | 2.4 | ⭐⭐ | 35 min | 23 |
 | 18 | [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/) | 1.7, 2.2.c | 1.1, 2.1 | ⭐⭐ | 40 min | 46 |
 | 19 | [A wireless LAN controller, lightweight APs and the WLAN GUI](2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/) | 1.5, 2.2.b | 2.6, 2.7, 2.9 | ⭐⭐⭐ | 50 min | 56, 58 |
 | 48 | A WLAN with WPA2 PSK in the GUI (coming) | 1.5, 1.6, 2.2.b | 2.9, 5.9, 5.10 | ⭐ | 25 min | 57, 58 |

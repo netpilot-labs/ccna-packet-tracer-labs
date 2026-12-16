@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: EtherChannel with LACP
+
+Checked in Packet Tracer 9.0.1. It has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 16 EtherChannel with LACP, layer 2 and layer 3.
+- Lab 20, second fault: the page now says what `show etherchannel summary` prints in Packet Tracer, which leaves the faulty port out of the list. No file changed.
+
 ## 2026-12-16: IP routing is complete, the last four labs
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.

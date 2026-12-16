@@ -31,6 +31,7 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | 14 | [CDP e LLDP: mapeie uma rede que você não vê](14-cdp-lldp-descoberta-de-vizinhos/) | 2.3 | 2.3 |
 | 15 | [Rapid PVST+: root bridge, papéis de porta, PortFast e BPDU guard](15-rapid-pvst-root-bridge-portfast-bpdu-guard/) | 2.5 | 2.5 |
 | 53 | [Root guard e storm control](53-root-guard-e-storm-control/) | 2.5.d, 4.7.c | 2.5 |
+| 16 | [EtherChannel com LACP, camada 2 e camada 3](16-etherchannel-lacp-camada-2-e-camada-3/) | 2.1.c | 2.4 |
 | 18 | [Telefones IP numa VLAN de voz](18-telefones-ip-vlan-de-voz/) | 1.7, 2.2.c | 1.1, 2.1 |
 | 19 | [Uma controladora wireless, APs lightweight e a GUI de WLAN](19-controladora-wireless-aps-lightweight-wlan-gui/) | 1.5, 2.2.b | 2.6, 2.7, 2.9 |
 | 20 | [Projeto: um campus com VLANs, EtherChannel, HSRP e DHCP](20-projeto-campus-vlans-hsrp-etherchannel-dhcp/) | 1.7, 2.1.c, 2.1.d, 3.4 | 2.1, 2.2, 2.4, 3.5, 4.3 |
