@@ -28,6 +28,17 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | 18 | [Telefones IP numa VLAN de voz](18-telefones-ip-vlan-de-voz/) | 1.7, 2.2.c | 1.1, 2.1 |
 
 
+### 3. Roteamento IP
+
+| # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
+|---|---|---|---|
+| 22 | [Rotas estáticas IPv4: rotas de rede, de host e padrão](22-rotas-estaticas-ipv4-rede-host-padrao/) | 3.2 | 3.3 |
+| 23 | [Uma rota estática flutuante como enlace de backup](23-rota-estatica-flutuante-enlace-de-backup/) | 3.1, 3.2 | 3.2, 3.3 |
+| 24 | [Roteamento estático IPv6 e SLAAC](24-roteamento-estatico-ipv6-slaac/) | 1.4, 3.2 | 1.8, 3.3 |
+| 25 | [OSPF de área única: vizinhos em enlaces ponto a ponto](25-ospf-area-unica-ponto-a-ponto/) | 3.3 | 3.4 |
+| 26 | [OSPF numa LAN compartilhada: eleição de DR e BDR e o router ID](26-ospf-eleicao-dr-bdr-router-id/) | 3.3 | 3.4 |
+
+
 ### 5. IA, operações e gerência de rede
 
 | # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
@@ -48,7 +59,6 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 - [SSH no roteador e no switch: laboratório do Cisco Packet Tracer (.pkt)](configurar-ssh-roteador-e-switch/)
 - [Controladora WLC com APs lightweight e WPA2-Enterprise: laboratório do Cisco Packet Tracer (.pkt)](controladora-wlc-ap-lightweight-radius-wpa2-enterprise/)
 - [Firewall ASA 5506-X: inside, outside, PAT e inspeção: laboratório do Cisco Packet Tracer (.pkt)](firewall-asa-5506-inside-outside-pat/)
-- [IPv6 básico: SLAAC e rotas estáticas IPv6: laboratório do Cisco Packet Tracer (.pkt)](ipv6-basico-slaac-rota-estatica/)
 - [IPv6 dual stack com OSPFv3, SLAAC e DHCPv6 stateless: laboratório do Cisco Packet Tracer (.pkt)](ipv6-dual-stack-ospfv3-slaac-dhcpv6/)
 - [Laboratórios para iniciantes: NAT estático, PAT com ACL e rotas estáticas: laboratório do Cisco Packet Tracer (.pkt)](nat-estatico-pat-rota-estatica-iniciante/)
 - [Rede de banco: matriz e três agências: laboratório do Cisco Packet Tracer (.pkt)](rede-de-banco-matriz-e-agencias/)

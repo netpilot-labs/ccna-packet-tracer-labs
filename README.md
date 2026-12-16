@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 13 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 18 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -24,11 +24,11 @@ at the bottom of the lab's page.
 |---|---|---|
 | 1.1 | Interface and cable issues | 2. [Cables and interfaces: speed, duplex and interface errors](1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/) |
 | 1.3 | IPv4 addressing and subnetting | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>12. [Router-on-a-stick inter-VLAN routing](2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/)<br>5. Subnetting with VLSM: one block split across three LANs (coming) |
-| 1.4 | IPv6 addressing and prefixes | 7. [IPv6 addressing: global, link-local, unique local and EUI-64](1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/)<br>24. IPv6 static routing and SLAAC (coming) |
+| 1.4 | IPv6 addressing and prefixes | 7. [IPv6 addressing: global, link-local, unique local and EUI-64](1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/)<br>24. [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) |
 | 1.6 | Wired and wireless client connectivity | 4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>9. [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/)<br>56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming)<br>8. Wireless basics: SSID, channels and a home router (coming)<br>48. A WLAN with WPA2 PSK in the GUI (coming) |
 | 1.7 | DHCPv4 client, server and relay | 18. [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/)<br>33. A DHCP server on a router (coming)<br>34. DHCP relay with ip helper-address (coming)<br>56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming) |
 | 2.4 | Layer 2 and layer 3 connectivity with show, ping and traceroute | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>11. [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-switching-and-network-access/11-trunks-802-1q-native-vlan/)<br>13. [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) |
-| 3.2 | IPv4 and IPv6 static routing | 22. IPv4 static routes: network, host and default routes (coming)<br>23. A floating static route as a backup link (coming)<br>24. IPv6 static routing and SLAAC (coming) |
+| 3.2 | IPv4 and IPv6 static routing | 22. [IPv4 static routes: network, host and default routes](3-ip-routing/22-ipv4-static-default-host-routes/)<br>23. [A floating static route as a backup link](3-ip-routing/23-floating-static-route-backup-link/)<br>24. [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) |
 | 4.4 | DNS record issues | 35. DNS, web and email servers (coming)<br>55. DNS records: A, AAAA and CNAME, and the faults they cause (coming)<br>39. Project: a server farm with DHCP, DNS, web, FTP and email (coming) |
 
 Every other lab has a broken file too.
@@ -81,11 +81,11 @@ Every other lab has a broken file too.
 | # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
 |---|---|---|---|---|---|---|
 | 21 | Reading the routing table: codes, AD, metric and longest prefix match (coming) | 3.1 | 3.1, 3.2 | ⭐⭐ | 30 min | 11, 12 |
-| 22 | IPv4 static routes: network, host and default routes (coming) | 3.2 | 3.3 | ⭐ | 30 min | 11 |
-| 23 | A floating static route as a backup link (coming) | 3.1, 3.2 | 3.2, 3.3 | ⭐⭐ | 25 min | 11, 24 |
-| 24 | IPv6 static routing and SLAAC (coming) | 1.4, 3.2 | 1.8, 3.3 | ⭐⭐ | 35 min | 32, 33 |
-| 25 | Single-area OSPF: neighbors on point-to-point links (coming) | 3.3 | 3.4 | ⭐⭐ | 35 min | 26 |
-| 26 | OSPF on a shared LAN: DR and BDR election and the router ID (coming) | 3.3 | 3.4 | ⭐⭐ | 35 min | 27, 28 |
+| 22 | [IPv4 static routes: network, host and default routes](3-ip-routing/22-ipv4-static-default-host-routes/) | 3.2 | 3.3 | ⭐ | 30 min | 11 |
+| 23 | [A floating static route as a backup link](3-ip-routing/23-floating-static-route-backup-link/) | 3.1, 3.2 | 3.2, 3.3 | ⭐⭐ | 25 min | 11, 24 |
+| 24 | [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) | 1.4, 3.2 | 1.8, 3.3 | ⭐⭐ | 35 min | 32, 33 |
+| 25 | [Single-area OSPF: neighbors on point-to-point links](3-ip-routing/25-ospf-single-area-point-to-point/) | 3.3 | 3.4 | ⭐⭐ | 35 min | 26 |
+| 26 | [OSPF on a shared LAN: DR and BDR election and the router ID](3-ip-routing/26-ospf-dr-bdr-election-router-id/) | 3.3 | 3.4 | ⭐⭐ | 35 min | 27, 28 |
 | 27 | OSPF: a default route, passive interfaces and cost (coming) | 3.1, 3.3 | 3.1, 3.4 | ⭐⭐ | 35 min | 28 |
 | 52 | OSPFv3 for IPv6: single area, beside OSPFv2 (coming) | 1.4, 3.3 | 1.8, 3.4 | ⭐⭐ | 40 min | - |
 | 28 | First hop redundancy with HSRP (coming) | 3.4 | 3.5 | ⭐⭐ | 30 min | 29 |
@@ -152,7 +152,6 @@ Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab whe
 - [A DHCP server on a router](dhcp-server-router-packet-tracer/) (becomes lab 33)
 - [A wireless LAN controller, lightweight APs and the WLAN GUI](wireless-lan-controller-lightweight-ap-radius/) (becomes lab 19)
 - [Project: a campus with VLANs, EtherChannel, HSRP and DHCP](campus-vlans-hsrp-etherchannel-dhcp/) (becomes lab 20)
-- [IPv6 static routing and SLAAC](ipv6-slaac-static-routing-packet-tracer/) (becomes lab 24)
 - [OSPFv3 for IPv6: single area, beside OSPFv2](ipv6-dual-stack-ospfv3-dhcpv6/) (becomes lab 52)
 - [Project: three sites with OSPF, NAT, ACLs and SSH](three-site-ospf-nat-acl-ssh/) (becomes lab 29)
 - [Managing devices: console, Telnet and SSH](ssh-router-switch-configuration/) (becomes lab 17)

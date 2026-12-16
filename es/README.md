@@ -28,6 +28,17 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | 18 | [Teléfonos IP en una VLAN de voz](18-telefonos-ip-vlan-de-voz/) | 1.7, 2.2.c | 1.1, 2.1 |
 
 
+### 3. Enrutamiento IP
+
+| # | Laboratorio | Temas v2.0 | Temas v1.1 |
+|---|---|---|---|
+| 22 | [Rutas estáticas IPv4: rutas de red, de host y por defecto](22-rutas-estaticas-ipv4-red-host-por-defecto/) | 3.2 | 3.3 |
+| 23 | [Una ruta estática flotante como enlace de respaldo](23-ruta-estatica-flotante-enlace-de-respaldo/) | 3.1, 3.2 | 3.2, 3.3 |
+| 24 | [Enrutamiento estático IPv6 y SLAAC](24-enrutamiento-estatico-ipv6-slaac/) | 1.4, 3.2 | 1.8, 3.3 |
+| 25 | [OSPF de área única: vecinos en enlaces punto a punto](25-ospf-area-unica-punto-a-punto/) | 3.3 | 3.4 |
+| 26 | [OSPF en una LAN compartida: elección de DR y BDR y el router ID](26-ospf-eleccion-dr-bdr-router-id/) | 3.3 | 3.4 |
+
+
 ### 5. IA, operaciones y gestión de red
 
 | # | Laboratorio | Temas v2.0 | Temas v1.1 |
@@ -49,7 +60,6 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 - [Controlador de LAN inalámbrica (WLC) con APs ligeros y WPA2-Enterprise: laboratorio de Cisco Packet Tracer (.pkt)](controlador-wlc-ap-ligeros-wpa2-enterprise-radius/)
 - [Firewall ASA 5506-X: inside, outside, PAT e inspección: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-5506-x-inside-outside-pat/)
 - [IPv6 doble pila (dual stack) con OSPFv3, SLAAC y DHCPv6 sin estado: laboratorio de Cisco Packet Tracer (.pkt)](ipv6-doble-pila-ospfv3-slaac-dhcpv6/)
-- [IPv6 básico: SLAAC y rutas estáticas IPv6: laboratorio de Cisco Packet Tracer (.pkt)](ipv6-slaac-rutas-estaticas/)
 - [Laboratorios para principiantes: NAT estático, PAT con ACL y rutas estáticas: laboratorio de Cisco Packet Tracer (.pkt)](nat-estatico-pat-rutas-estaticas-principiantes/)
 - [Red bancaria: oficina central y tres sucursales: laboratorio de Cisco Packet Tracer (.pkt)](red-bancaria-oficina-central-y-sucursales/)
 - [Red de campus con VLANs, HSRP, EtherChannel y DHCP: laboratorio de Cisco Packet Tracer (.pkt)](red-de-campus-vlan-hsrp-etherchannel-dhcp/)

@@ -2,6 +2,14 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-15: IP routing, the first five labs
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 22 IPv4 static routes, 23 A floating static route, 25 Single-area OSPF on point-to-point links, 26 DR and BDR election.
+- Rebuilt from the first set: 24 IPv6 static routing and SLAAC.
+- Labs 21, 27, 28 and 29 follow when they pass a second check.
+
 ## 2026-12-15: network infrastructure and foundations, seven labs
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
