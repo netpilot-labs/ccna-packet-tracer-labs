@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 36 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 40 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -80,16 +80,16 @@ Every other lab has a broken file too.
 
 | # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
 |---|---|---|---|---|---|---|
-| 21 | Reading the routing table: codes, AD, metric and longest prefix match (coming) | 3.1 | 3.1, 3.2 | ⭐⭐ | 30 min | 11, 12 |
+| 21 | [Reading the routing table: codes, AD, metric and longest prefix match](3-ip-routing/21-routing-table-longest-prefix-match/) | 3.1 | 3.1, 3.2 | ⭐⭐ | 30 min | 11, 12 |
 | 22 | [IPv4 static routes: network, host and default routes](3-ip-routing/22-ipv4-static-default-host-routes/) | 3.2 | 3.3 | ⭐ | 30 min | 11 |
 | 23 | [A floating static route as a backup link](3-ip-routing/23-floating-static-route-backup-link/) | 3.1, 3.2 | 3.2, 3.3 | ⭐⭐ | 25 min | 11, 24 |
 | 24 | [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) | 1.4, 3.2 | 1.8, 3.3 | ⭐⭐ | 35 min | 32, 33 |
 | 25 | [Single-area OSPF: neighbors on point-to-point links](3-ip-routing/25-ospf-single-area-point-to-point/) | 3.3 | 3.4 | ⭐⭐ | 35 min | 26 |
 | 26 | [OSPF on a shared LAN: DR and BDR election and the router ID](3-ip-routing/26-ospf-dr-bdr-election-router-id/) | 3.3 | 3.4 | ⭐⭐ | 35 min | 27, 28 |
-| 27 | OSPF: a default route, passive interfaces and cost (coming) | 3.1, 3.3 | 3.1, 3.4 | ⭐⭐ | 35 min | 28 |
+| 27 | [OSPF: a default route, passive interfaces and cost](3-ip-routing/27-ospf-default-route-passive-interfaces/) | 3.1, 3.3 | 3.1, 3.4 | ⭐⭐ | 35 min | 28 |
 | 52 | OSPFv3 for IPv6: single area, beside OSPFv2 (coming) | 1.4, 3.3 | 1.8, 3.4 | ⭐⭐ | 40 min | - |
-| 28 | First hop redundancy with HSRP (coming) | 3.4 | 3.5 | ⭐⭐ | 30 min | 29 |
-| 29 | Project: three sites with OSPF, NAT, ACLs and SSH (coming) | 3.3, 4.1, 4.3, 4.6 | 1.6, 3.4, 4.1, 4.2, 4.8, 5.6 | ⭐⭐⭐ | 90 min | - |
+| 28 | [First hop redundancy with HSRP](3-ip-routing/28-hsrp-first-hop-redundancy/) | 3.4 | 3.5 | ⭐⭐ | 30 min | 29 |
+| 29 | [Project: three sites with OSPF, NAT, ACLs and SSH](3-ip-routing/29-project-three-site-ospf-nat-acl-ssh/) | 3.3, 4.1, 4.3, 4.6 | 1.6, 3.4, 4.1, 4.2, 4.8, 5.6 | ⭐⭐⭐ | 90 min | - |
 
 
 ### 4. Network Services and Security
@@ -149,7 +149,6 @@ the lab after the video. The topic columns use the numbers of Cisco's published 
 Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab when its section lands.
 
 - [OSPFv3 for IPv6: single area, beside OSPFv2](ipv6-dual-stack-ospfv3-dhcpv6/) (becomes lab 52)
-- [Project: three sites with OSPF, NAT, ACLs and SSH](three-site-ospf-nat-acl-ssh/) (becomes lab 29)
 - [Project: a bank head office and branches](bank-network-head-office-branches/) (becomes lab 49)
 
 ## CCNA v2.0 exam topic coverage

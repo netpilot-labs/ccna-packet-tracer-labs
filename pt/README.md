@@ -40,11 +40,15 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 
 | # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
 |---|---|---|---|
+| 21 | [Ler a tabela de roteamento: códigos, AD, métrica e correspondência do prefixo mais longo](21-tabela-de-roteamento-prefixo-mais-longo/) | 3.1 | 3.1, 3.2 |
 | 22 | [Rotas estáticas IPv4: rotas de rede, de host e padrão](22-rotas-estaticas-ipv4-rede-host-padrao/) | 3.2 | 3.3 |
 | 23 | [Uma rota estática flutuante como enlace de backup](23-rota-estatica-flutuante-enlace-de-backup/) | 3.1, 3.2 | 3.2, 3.3 |
 | 24 | [Roteamento estático IPv6 e SLAAC](24-roteamento-estatico-ipv6-slaac/) | 1.4, 3.2 | 1.8, 3.3 |
 | 25 | [OSPF de área única: vizinhos em enlaces ponto a ponto](25-ospf-area-unica-ponto-a-ponto/) | 3.3 | 3.4 |
 | 26 | [OSPF numa LAN compartilhada: eleição de DR e BDR e o router ID](26-ospf-eleicao-dr-bdr-router-id/) | 3.3 | 3.4 |
+| 27 | [OSPF: uma rota padrão, interfaces passivas e custo](27-ospf-rota-padrao-interfaces-passivas/) | 3.1, 3.3 | 3.1, 3.4 |
+| 28 | [Redundância de primeiro salto com HSRP](28-hsrp-redundancia-de-primeiro-salto/) | 3.4 | 3.5 |
+| 29 | [Projeto: três sites com OSPF, NAT, ACLs e SSH](29-projeto-tres-sites-ospf-nat-acl-ssh/) | 3.3, 4.1, 4.3, 4.6 | 1.6, 3.4, 4.1, 4.2, 4.8, 5.6 |
 
 
 ### 4. Serviços de rede e segurança
@@ -84,7 +88,6 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 - [Firewalls ASA 5506-X com DMZ, NAT e VPN site-to-site: laboratório do Cisco Packet Tracer (.pkt)](firewall-asa-dmz-nat-vpn-ipsec-site-to-site/)
 - [IPv6 dual stack com OSPFv3, SLAAC e DHCPv6 stateless: laboratório do Cisco Packet Tracer (.pkt)](ipv6-dual-stack-ospfv3-slaac-dhcpv6/)
 - [Rede de banco: matriz e três agências: laboratório do Cisco Packet Tracer (.pkt)](rede-de-banco-matriz-e-agencias/)
-- [Rede de empresa com três sites, OSPF, NAT, ACLs e SSH: laboratório do Cisco Packet Tracer (.pkt)](rede-empresa-tres-filiais-ospf-nat-acl-ssh/)
 - [WAN serial com PPP CHAP, HDLC, OSPF, EIGRP, RIPv2 e eBGP: laboratório do Cisco Packet Tracer (.pkt)](wan-serial-ppp-chap-hdlc-ospf-eigrp-rip-bgp/)
 
 Estes laboratórios não são da Cisco e não têm correção: são arquivos `.pkt` comuns para praticar.

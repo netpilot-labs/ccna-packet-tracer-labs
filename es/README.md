@@ -40,11 +40,15 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 
 | # | Laboratorio | Temas v2.0 | Temas v1.1 |
 |---|---|---|---|
+| 21 | [Leer la tabla de enrutamiento: códigos, AD, métrica y coincidencia del prefijo más largo](21-tabla-de-enrutamiento-prefijo-mas-largo/) | 3.1 | 3.1, 3.2 |
 | 22 | [Rutas estáticas IPv4: rutas de red, de host y por defecto](22-rutas-estaticas-ipv4-red-host-por-defecto/) | 3.2 | 3.3 |
 | 23 | [Una ruta estática flotante como enlace de respaldo](23-ruta-estatica-flotante-enlace-de-respaldo/) | 3.1, 3.2 | 3.2, 3.3 |
 | 24 | [Enrutamiento estático IPv6 y SLAAC](24-enrutamiento-estatico-ipv6-slaac/) | 1.4, 3.2 | 1.8, 3.3 |
 | 25 | [OSPF de área única: vecinos en enlaces punto a punto](25-ospf-area-unica-punto-a-punto/) | 3.3 | 3.4 |
 | 26 | [OSPF en una LAN compartida: elección de DR y BDR y el router ID](26-ospf-eleccion-dr-bdr-router-id/) | 3.3 | 3.4 |
+| 27 | [OSPF: una ruta por defecto, interfaces pasivas y costo](27-ospf-ruta-por-defecto-interfaces-pasivas/) | 3.1, 3.3 | 3.1, 3.4 |
+| 28 | [Redundancia de primer salto con HSRP](28-hsrp-redundancia-de-primer-salto/) | 3.4 | 3.5 |
+| 29 | [Proyecto: tres sedes con OSPF, NAT, ACLs y SSH](29-proyecto-tres-sedes-ospf-nat-acl-ssh/) | 3.3, 4.1, 4.3, 4.6 | 1.6, 3.4, 4.1, 4.2, 4.8, 5.6 |
 
 
 ### 4. Servicios de red y seguridad
@@ -84,7 +88,6 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 - [Firewalls ASA 5506-X con DMZ, NAT y VPN de sitio a sitio: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-dmz-nat-vpn-ipsec-sitio-a-sitio/)
 - [IPv6 doble pila (dual stack) con OSPFv3, SLAAC y DHCPv6 sin estado: laboratorio de Cisco Packet Tracer (.pkt)](ipv6-doble-pila-ospfv3-slaac-dhcpv6/)
 - [Red bancaria: oficina central y tres sucursales: laboratorio de Cisco Packet Tracer (.pkt)](red-bancaria-oficina-central-y-sucursales/)
-- [Red empresarial de tres sedes con OSPF, NAT, ACLs y SSH: laboratorio de Cisco Packet Tracer (.pkt)](red-empresarial-tres-sedes-ospf-nat-acl-ssh/)
 - [WAN serial con PPP CHAP, HDLC, OSPF, EIGRP, RIPv2 y eBGP: laboratorio de Cisco Packet Tracer (.pkt)](wan-serial-ppp-chap-ospf-eigrp-rip-bgp/)
 
 Estos laboratorios no son de Cisco y no tienen calificación: son archivos `.pkt` normales para practicar.

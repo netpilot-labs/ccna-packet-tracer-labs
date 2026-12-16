@@ -2,6 +2,14 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: IP routing is complete, the last four labs
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 21 The routing table and longest prefix match, 27 OSPF default route and passive interfaces, 28 First hop redundancy with HSRP.
+- Rebuilt from the first set: 29 Project: three sites with OSPF, NAT, ACLs and SSH. Its SSH check was run up to the password prompt.
+- All nine IP routing labs, 21 to 29, are now live.
+
 ## 2026-12-16: two ASA firewalls with a DMZ and a site-to-site VPN
 
 Checked in Packet Tracer 9.0.1. One file, under Beyond the CCNA.
