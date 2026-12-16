@@ -2,6 +2,14 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-15: network infrastructure and foundations, seven labs
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 1 First network and CLI basics, 2 Cables, speed and duplex, 3 The MAC address table, 4 IPv4 addressing, 6 TCP and UDP in simulation mode, 7 IPv6 addressing.
+- Rebuilt from the first set: 9 Project: a small office with wireless, DHCP, DNS and a web server.
+- Labs 5 and 8 follow when they pass the same check.
+
 ## 2026-12-15: organised for CCNA 200-301 v2.0
 
 The new exam starts on 3 February 2027. The last day to take v1.1 is 2 February 2027. Lab numbers and lab files are unchanged.

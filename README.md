@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 6 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 13 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -22,12 +22,12 @@ at the bottom of the lab's page.
 
 | v2.0 topic | What you troubleshoot | Labs with a broken file for it |
 |---|---|---|
-| 1.1 | Interface and cable issues | 2. Cables and interfaces: speed, duplex and interface errors (coming) |
-| 1.3 | IPv4 addressing and subnetting | 12. [Router-on-a-stick inter-VLAN routing](2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/)<br>1. Your first network: cabling, CLI basics and ping (coming)<br>4. IPv4 addressing, private ranges and checking a client's IP settings (coming)<br>5. Subnetting with VLSM: one block split across three LANs (coming) |
-| 1.4 | IPv6 addressing and prefixes | 7. IPv6 addressing: global, link-local, unique local and EUI-64 (coming)<br>24. IPv6 static routing and SLAAC (coming) |
-| 1.6 | Wired and wireless client connectivity | 56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming)<br>4. IPv4 addressing, private ranges and checking a client's IP settings (coming)<br>8. Wireless basics: SSID, channels and a home router (coming)<br>9. Project: a small office with wireless, DHCP, DNS and a web server (coming)<br>48. A WLAN with WPA2 PSK in the GUI (coming) |
+| 1.1 | Interface and cable issues | 2. [Cables and interfaces: speed, duplex and interface errors](1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/) |
+| 1.3 | IPv4 addressing and subnetting | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>12. [Router-on-a-stick inter-VLAN routing](2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/)<br>5. Subnetting with VLSM: one block split across three LANs (coming) |
+| 1.4 | IPv6 addressing and prefixes | 7. [IPv6 addressing: global, link-local, unique local and EUI-64](1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/)<br>24. IPv6 static routing and SLAAC (coming) |
+| 1.6 | Wired and wireless client connectivity | 4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>9. [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/)<br>56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming)<br>8. Wireless basics: SSID, channels and a home router (coming)<br>48. A WLAN with WPA2 PSK in the GUI (coming) |
 | 1.7 | DHCPv4 client, server and relay | 18. [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/)<br>33. A DHCP server on a router (coming)<br>34. DHCP relay with ip helper-address (coming)<br>56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming) |
-| 2.4 | Layer 2 and layer 3 connectivity with show, ping and traceroute | 11. [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-switching-and-network-access/11-trunks-802-1q-native-vlan/)<br>13. [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/)<br>1. Your first network: cabling, CLI basics and ping (coming) |
+| 2.4 | Layer 2 and layer 3 connectivity with show, ping and traceroute | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>11. [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-switching-and-network-access/11-trunks-802-1q-native-vlan/)<br>13. [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) |
 | 3.2 | IPv4 and IPv6 static routing | 22. IPv4 static routes: network, host and default routes (coming)<br>23. A floating static route as a backup link (coming)<br>24. IPv6 static routing and SLAAC (coming) |
 | 4.4 | DNS record issues | 35. DNS, web and email servers (coming)<br>55. DNS records: A, AAAA and CNAME, and the faults they cause (coming)<br>39. Project: a server farm with DHCP, DNS, web, FTP and email (coming) |
 
@@ -42,13 +42,13 @@ Every other lab has a broken file too.
 
 | # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
 |---|---|---|---|---|---|---|
-| 1 | Your first network: cabling, CLI basics and ping (coming) | 1.3, 2.4 | 1.1, 1.6 | ⭐ | 20 min | 1, 4 |
-| 2 | Cables and interfaces: speed, duplex and interface errors (coming) | 1.1 | 1.3, 1.4 | ⭐ | 25 min | 2, 9 |
-| 4 | IPv4 addressing, private ranges and checking a client's IP settings (coming) | 1.3, 1.6 | 1.6, 1.7, 1.10 | ⭐ | 25 min | 7, 8 |
+| 1 | [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/) | 1.3, 2.4 | 1.1, 1.6 | ⭐ | 20 min | 1, 4 |
+| 2 | [Cables and interfaces: speed, duplex and interface errors](1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/) | 1.1 | 1.3, 1.4 | ⭐ | 25 min | 2, 9 |
+| 4 | [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/) | 1.3, 1.6 | 1.6, 1.7, 1.10 | ⭐ | 25 min | 7, 8 |
 | 5 | Subnetting with VLSM: one block split across three LANs (coming) | 1.3 | 1.6 | ⭐⭐ | 35 min | 13, 14, 15 |
-| 7 | IPv6 addressing: global, link-local, unique local and EUI-64 (coming) | 1.4 | 1.8, 1.9 | ⭐⭐ | 30 min | 31, 32, 33 |
+| 7 | [IPv6 addressing: global, link-local, unique local and EUI-64](1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/) | 1.4 | 1.8, 1.9 | ⭐⭐ | 30 min | 31, 32, 33 |
 | 8 | Wireless basics: SSID, channels and a home router (coming) | 1.5, 1.6 | 1.11 | ⭐ | 20 min | 55 |
-| 9 | Project: a small office with wireless, DHCP, DNS and a web server (coming) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 | ⭐⭐ | 60 min | - |
+| 9 | [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 | ⭐⭐ | 60 min | - |
 | 33 | A DHCP server on a router (coming) | 1.7 | 4.3, 4.6 | ⭐ | 25 min | 39 |
 | 34 | DHCP relay with ip helper-address (coming) | 1.7 | 4.3, 4.6 | ⭐⭐ | 30 min | 39 |
 | 56 | Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming) | 1.6, 1.7 | 1.10, 4.6 | ⭐⭐ | 40 min | - |
@@ -133,8 +133,8 @@ The v2.0 topics do not name these, and the labs above still build on them. All a
 
 | # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
 |---|---|---|---|---|---|---|
-| 3 | How a switch learns: the MAC address table, flooding and aging (coming) | - | 1.13 | ⭐ | 20 min | 5, 6 |
-| 6 | TCP and UDP in simulation mode: a web page and a DNS lookup (coming) | - | 1.5 | ⭐ | 25 min | 30 |
+| 3 | [How a switch learns: the MAC address table, flooding and aging](foundations/03-switching-mac-address-table/) | - | 1.13 | ⭐ | 20 min | 5, 6 |
+| 6 | [TCP and UDP in simulation mode: a web page and a DNS lookup](foundations/06-tcp-udp-web-dns-simulation/) | - | 1.5 | ⭐ | 25 min | 30 |
 | 32 | NTP: a server, clients and checking the clock (coming) | - | 4.2 | ⭐ | 20 min | 37 |
 | 37 | QoS: classify and mark voice traffic (coming) | - | 4.7 | ⭐⭐⭐ | 40 min | 46, 47 |
 | 38 | TFTP and FTP: back up and restore a configuration (coming) | - | 4.9 | ⭐ | 25 min | 43 |
@@ -149,7 +149,6 @@ the lab after the video. The topic columns use the numbers of Cisco's published 
 
 Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab when its section lands.
 
-- [Project: a small office with wireless, DHCP, DNS and a web server](small-office-wireless-wpa2-dhcp-dns-web/) (becomes lab 9)
 - [A DHCP server on a router](dhcp-server-router-packet-tracer/) (becomes lab 33)
 - [A wireless LAN controller, lightweight APs and the WLAN GUI](wireless-lan-controller-lightweight-ap-radius/) (becomes lab 19)
 - [Project: a campus with VLANs, EtherChannel, HSRP and DHCP](campus-vlans-hsrp-etherchannel-dhcp/) (becomes lab 20)
@@ -276,9 +275,9 @@ The last test day is 2 February 2027. Use the v1.1 column in the tables above, o
 Each lab is built by [NetPilot](https://netpilot.io) from one plain-English prompt that names every device and port,
 three times: the solution, the start file and the broken file. Then each file is opened in real Cisco Packet Tracer,
 the page's checks are run on the solution and each fault's symptom on the broken file, and the screenshots are taken
-there. A file is published only after it passes. For example, lab 10's prompt:
+there. A file is published only after it passes. For example, lab 1's prompt:
 
-> Build me a Cisco Packet Tracer file for a VLAN lab with access ports for data and voice. One 2960 switch SW1 and four PCs. VLAN 10 SALES (192.168.10.0/24), VLAN 20 ENG (192.168.20.0/24) and VLAN 50 VOICE. PC-S1 and PC-S2 on SW1 F0/1 and F0/2 in VLAN 10 at 192.168.10.11 and .12, PC-E1 and PC-E2 on SW1 F0/3 and F0/4 in VLAN 20 at 192.168.20.11 and .12. F0/1 to F0/4 are static access ports with switchport voice vlan 50. Every unused port from F0/5 to F0/24 and G0/1 to G0/2 is shut down. PCs in the same VLAN ping each other, and PCs in different VLANs cannot. Do not ask me questions.
+> Build me a Cisco Packet Tracer file for a first network with CLI basics. One 2911 router R1 and one 2960 switch SW1, with R1 G0/0 cabled to SW1 G0/1. Two PCs, PC1 on SW1 F0/1 and PC2 on SW1 F0/2. The LAN is 192.168.1.0/24: R1 G0/0 is 192.168.1.1 with the description LAN, PC1 is 192.168.1.10 and PC2 is 192.168.1.11, both with the default gateway 192.168.1.1. SW1 has the management address 192.168.1.2 on VLAN 1 and the default gateway 192.168.1.1. Both devices have a hostname, a banner motd that says Authorized access only, and no ip domain-lookup. Every device must ping every other device. Do not ask me questions.
 
 ## Get a Packet Tracer file for your own lab
 

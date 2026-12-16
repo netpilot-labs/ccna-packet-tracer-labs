@@ -5,6 +5,17 @@
 Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios do novo CCNA 200-301 v2.0 (CCNA 2.0), com provas a partir de 3 de fevereiro de 2027. Cada laboratório tem um arquivo inicial (cabeado, sem configuração), a solução e uma versão com falhas para treinar troubleshooting, que é o que a v2.0 mais pede. Cada arquivo é aberto e testado no Packet Tracer de verdade antes de ser publicado. Não precisa de cadastro. Se você vai fazer a v1.1 (até 2 de fevereiro de 2027), use a coluna v1.1.
 
 
+### 1. Infraestrutura de rede e conectividade
+
+| # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
+|---|---|---|---|
+| 1 | [Sua primeira rede: cabeamento, CLI básica e ping](01-primeira-rede-cabeamento-cli-basica-ping/) | 1.3, 2.4 | 1.1, 1.6 |
+| 2 | [Cabos e interfaces: velocidade, duplex e erros de interface](02-cabos-interfaces-velocidade-duplex/) | 1.1 | 1.3, 1.4 |
+| 4 | [Endereçamento IPv4, faixas privadas e a configuração IP de um cliente](04-enderecamento-ipv4-enderecos-privados/) | 1.3, 1.6 | 1.6, 1.7, 1.10 |
+| 7 | [Endereçamento IPv6: global, link-local, local única e EUI-64](07-enderecamento-ipv6-link-local-eui-64/) | 1.4 | 1.8, 1.9 |
+| 9 | [Projeto: um pequeno escritório com rede sem fio, DHCP, DNS e servidor web](09-projeto-pequeno-escritorio-wifi-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 |
+
+
 ### 2. Switching e acesso à rede
 
 | # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
@@ -23,6 +34,14 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 |---|---|---|---|
 | Guia | [Prompts de IA para operações de rede: tópicos 5.1 e 5.2 do CCNA v2.0](ai-prompts-for-network-operations/) | 5.1, 5.2 | 6.4 |
 
+
+### Fundamentos
+
+| # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
+|---|---|---|---|
+| 3 | [Como um switch aprende: a tabela de endereços MAC, a inundação e o aging](03-switch-tabela-de-enderecos-mac/) | - | 1.13 |
+| 6 | [TCP e UDP no modo simulação: uma página web e uma consulta DNS](06-tcp-udp-modo-simulacao-web-dns/) | - | 1.5 |
+
 ## Mais laboratórios
 
 - [Casa inteligente IoT com home gateway e servidor IoT: laboratório do Cisco Packet Tracer (.pkt)](casa-inteligente-iot-home-gateway/)
@@ -35,7 +54,6 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 - [Rede de banco: matriz e três agências: laboratório do Cisco Packet Tracer (.pkt)](rede-de-banco-matriz-e-agencias/)
 - [Rede de campus com VLANs, HSRP, EtherChannel e DHCP: laboratório do Cisco Packet Tracer (.pkt)](rede-de-campus-vlans-hsrp-etherchannel-dhcp/)
 - [Rede de empresa com três sites, OSPF, NAT, ACLs e SSH: laboratório do Cisco Packet Tracer (.pkt)](rede-empresa-tres-filiais-ospf-nat-acl-ssh/)
-- [Rede sem fio de escritório pequeno com WPA2, DHCP, DNS e servidor web: laboratório do Cisco Packet Tracer (.pkt)](rede-sem-fio-escritorio-wpa2-dhcp-dns-web/)
 - [Servidores de e-mail, web e DNS: laboratório do Cisco Packet Tracer (.pkt)](servidor-de-email-web-dns/)
 - [Laboratório de serviços de servidor: DHCP, DNS, web, FTP e e-mail: laboratório do Cisco Packet Tracer (.pkt)](servidor-dhcp-dns-web-ftp-email/)
 - [DHCP no roteador para VLANs e uma LAN remota com ip helper-address: laboratório do Cisco Packet Tracer (.pkt)](servidor-dhcp-no-roteador-ip-helper-address/)
