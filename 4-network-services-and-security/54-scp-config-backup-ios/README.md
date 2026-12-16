@@ -54,7 +54,7 @@ Open the start file and:
 
    ![In Packet Tracer: Check your work 1](images/check-1.png)
 
-2. On R2, in configuration mode: `ip scp server enable`, then `end` and `show running-config | include scp`. The line `ip scp server enable`. In the solution file it shows only after you type it: Packet Tracer 9.0.1 leaves it out of the running config when the file opens.
+2. On R2: `show running-config | include scp`. The line `ip scp server enable`.
 
    ![In Packet Tracer: Check your work 2](images/check-2.png)
 
@@ -106,6 +106,7 @@ hostname R2
 !
 ip domain-name netlab.local
 ip ssh version 2
+ip scp server enable
 !
 aaa new-model
 aaa authentication login default local
@@ -113,8 +114,6 @@ aaa authentication login CONSOLE none
 aaa authorization exec default local
 !
 username backup privilege 15 secret Backup123
-!
-ip scp server enable
 !
 interface GigabitEthernet0/1
  ip address 10.0.12.2 255.255.255.252
@@ -124,6 +123,7 @@ ip route 192.168.1.0 255.255.255.0 10.0.12.1
 !
 line con 0
  login authentication CONSOLE
+!
 line vty 0 4
  transport input ssh
 !

@@ -54,7 +54,7 @@ Abre el archivo de inicio y:
 
    ![En Packet Tracer: Comprueba tu trabajo 1](../../4-network-services-and-security/54-scp-config-backup-ios/images/check-1.png)
 
-2. En R2, en modo de configuración: `ip scp server enable`, después `end` y `show running-config | include scp`. La línea `ip scp server enable`. En el archivo de solución aparece solo después de escribirla: Packet Tracer 9.0.1 la omite de la configuración en ejecución al abrir el archivo.
+2. En R2: `show running-config | include scp`. La línea `ip scp server enable`.
 
    ![En Packet Tracer: Comprueba tu trabajo 2](../../4-network-services-and-security/54-scp-config-backup-ios/images/check-2.png)
 
@@ -106,6 +106,7 @@ hostname R2
 !
 ip domain-name netlab.local
 ip ssh version 2
+ip scp server enable
 !
 aaa new-model
 aaa authentication login default local
@@ -113,8 +114,6 @@ aaa authentication login CONSOLE none
 aaa authorization exec default local
 !
 username backup privilege 15 secret Backup123
-!
-ip scp server enable
 !
 interface GigabitEthernet0/1
  ip address 10.0.12.2 255.255.255.252
@@ -124,6 +123,7 @@ ip route 192.168.1.0 255.255.255.0 10.0.12.1
 !
 line con 0
  login authentication CONSOLE
+!
 line vty 0 4
  transport input ssh
 !

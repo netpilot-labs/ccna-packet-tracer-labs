@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: lab 54, a new solution file
+
+Checked in Packet Tracer 9.0.1, with new screenshots from the check.
+
+- Lab 54 Configuration backup with SCP: the solution file is rebuilt. R2 now shows `ip scp server enable` in its running config as soon as the file opens, so check 2 no longer has you type it first. The copy was checked up to the password prompt.
+- The start and broken files did not change.
+
 ## 2026-12-16: a site-to-site IPsec VPN
 
 Checked in Packet Tracer 9.0.1. It has a start file, the solution and a broken file, with screenshots from the check.
