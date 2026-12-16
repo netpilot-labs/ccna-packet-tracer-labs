@@ -156,7 +156,7 @@ interface FastEthernet0/5
 
    ![Síntoma 2](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/images/fault-2.png)
 
-3. **Síntoma:** LAP2 nunca se une a WLC1 y recibe una dirección 10.0.20.x. **Corrección:** En MLS1 F0/3, escribe `switchport trunk encapsulation dot1q`, `switchport mode trunk` y `switchport trunk native vlan 10`, como en F0/2 (era un puerto de acceso en la VLAN 20). `show interfaces trunk` muestra entonces Fa0/3 con VLAN nativa 10. LAP2 puede conservar su dirección 10.0.20.x anterior varios minutos después de la corrección.
+3. **Síntoma:** LAP2 nunca se une a WLC1 y recibe una dirección 10.0.20.x. **Corrección:** En MLS1 F0/3, escribe `switchport trunk encapsulation dot1q`, `switchport mode trunk` y `switchport trunk native vlan 10`, como en F0/2 (era un puerto de acceso en la VLAN 20). `show interfaces trunk` muestra entonces Fa0/3 con VLAN nativa 10. LAP2 puede conservar su dirección 10.0.20.x anterior, así que reinicia el puerto: `shutdown`, espera 10 segundos, `no shutdown`. En cerca de un minuto LAP2 toma una dirección 10.0.10.x, y se une a WLC1.
 
    ![Síntoma 3](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/images/fault-3.png)
 

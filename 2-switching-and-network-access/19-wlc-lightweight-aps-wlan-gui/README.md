@@ -156,7 +156,7 @@ interface FastEthernet0/5
 
    ![Symptom 2](images/fault-2.png)
 
-3. **Symptom:** LAP2 never joins WLC1 and gets a 10.0.20.x address. **Fix:** On MLS1 F0/3, enter `switchport trunk encapsulation dot1q`, `switchport mode trunk` and `switchport trunk native vlan 10`, as on F0/2 (it was an access port in VLAN 20). `show interfaces trunk` then lists Fa0/3 with native VLAN 10. LAP2 can keep its old 10.0.20.x address for several minutes after the fix.
+3. **Symptom:** LAP2 never joins WLC1 and gets a 10.0.20.x address. **Fix:** On MLS1 F0/3, enter `switchport trunk encapsulation dot1q`, `switchport mode trunk` and `switchport trunk native vlan 10`, as on F0/2 (it was an access port in VLAN 20). `show interfaces trunk` then lists Fa0/3 with native VLAN 10. LAP2 can keep its old 10.0.20.x address, so restart the port: `shutdown`, wait 10 seconds, `no shutdown`. Within about a minute LAP2 takes a 10.0.10.x address, and it joins WLC1.
 
    ![Symptom 3](images/fault-3.png)
 

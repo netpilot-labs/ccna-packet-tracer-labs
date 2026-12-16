@@ -2,6 +2,12 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: lab 19, the step that gives LAP2 its new address
+
+No `.pkt` file changed.
+
+- Lab 19 (a wireless LAN controller with lightweight APs), fault 3: after the trunk fix, restart the port with `shutdown` and `no shutdown`. LAP2 then took a 10.0.10.x address and joined WLC1 in Packet Tracer 9.0.1.
+
 ## 2026-12-16: v1.0, the whole set in one zip
 
 53 of 55 labs are live, each with a start file, the solution and a broken file. No `.pkt` file changed.
