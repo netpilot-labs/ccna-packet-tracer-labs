@@ -2,6 +2,14 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: DHCP relay and QoS
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 34 DHCP relay with ip helper-address, 37 QoS classification and marking.
+- Labs 35 and 39: new topology pictures that show every device whole. No file changed.
+- Labs 30 to 39 are now all live.
+
 ## 2026-12-16: OSPFv3 and SCP, two more CCNA v2.0 topics
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.

@@ -156,6 +156,6 @@ end
 
 ---
 
-[← Previous](../../foundations/06-tcp-udp-web-dns-simulation/) · [All CCNA labs](../../README.md) · [Next →](../../foundations/38-tftp-ftp-config-backup/)
+[← Previous](../../foundations/06-tcp-udp-web-dns-simulation/) · [All CCNA labs](../../README.md) · [Next →](../../foundations/37-qos-classification-marking/)
 
 Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20NTP%20with%20a%20time%20server%20and%20three%20clients.%20Two%202911%20routers%20R1%20and%20R2%2C%20one%202960%20switch%20SW1%2C%20a%20server%20SRV1%20and%20a%20PC%20PC1.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20SRV1%20on%20SW1%20F0%2F1%20and%20PC1%20on%20SW1%20F0%2F2.%20R1%20G0%2F1%20to%20R2%20G0%2F0.%20R1%20G0%2F0%20is%20192.168.1.1%2F24%2C%20SW1%20interface%20Vlan1%20is%20192.168.1.2%2F24%20with%20the%20default%20gateway%20192.168.1.1%2C%20SRV1%20is%20192.168.1.10%20and%20PC1%20is%20192.168.1.11%2C%20both%20with%20the%20gateway%20192.168.1.1.%20R1%20G0%2F1%20is%2010.0.12.1%2F30%20and%20R2%20G0%2F0%20is%2010.0.12.2%2F30.%20R2%20has%20a%20default%20route%20to%2010.0.12.1.%20SRV1%20runs%20the%20NTP%20service.%20R1%20and%20SW1%20use%20SRV1%20%28192.168.1.10%29%20as%20their%20NTP%20server%2C%20and%20R2%20uses%20R1%20%2810.0.12.1%29%20as%20its%20NTP%20server.%20No%20NTP%20authentication.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=32-ntp-client-server).

@@ -17,6 +17,7 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | 8 | [Noções básicas de redes sem fio: SSID, canais e um roteador doméstico](08-redes-sem-fio-wifi-ssid-canais/) | 1.5, 1.6 | 1.11 |
 | 9 | [Projeto: um pequeno escritório com rede sem fio, DHCP, DNS e servidor web](09-projeto-pequeno-escritorio-wifi-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 |
 | 33 | [Um servidor DHCP em um roteador](33-servidor-dhcp-em-um-roteador/) | 1.7 | 4.3, 4.6 |
+| 34 | [Relay DHCP com ip helper-address](34-relay-dhcp-ip-helper-address/) | 1.7 | 4.3, 4.6 |
 | 56 | [Diagnóstico da conectividade de clientes](56-diagnostico-de-conectividade-de-clientes/) | 1.6, 1.7 | 1.10, 4.6 |
 
 
@@ -82,6 +83,7 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | 3 | [Como um switch aprende: a tabela de endereços MAC, a inundação e o aging](03-switch-tabela-de-enderecos-mac/) | - | 1.13 |
 | 6 | [TCP e UDP no modo simulação: uma página web e uma consulta DNS](06-tcp-udp-modo-simulacao-web-dns/) | - | 1.5 |
 | 32 | [NTP: um servidor, clientes e a conferência do relógio](32-ntp-cliente-servidor/) | - | 4.2 |
+| 37 | [QoS: classificar e marcar o tráfego de voz](37-qos-classificacao-e-marcacao/) | - | 4.7 |
 | 38 | [TFTP e FTP: salvar e restaurar uma configuração](38-backup-de-configuracao-tftp-ftp/) | - | 4.9 |
 
 ## Mais laboratórios

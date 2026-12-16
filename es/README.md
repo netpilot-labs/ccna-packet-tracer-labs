@@ -17,6 +17,7 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | 8 | [Conceptos básicos de redes inalámbricas: SSID, canales y un router hogareño](08-redes-inalambricas-wifi-ssid-canales/) | 1.5, 1.6 | 1.11 |
 | 9 | [Proyecto: una oficina pequeña con red inalámbrica, DHCP, DNS y servidor web](09-proyecto-oficina-pequena-wifi-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 |
 | 33 | [Un servidor DHCP en un router](33-servidor-dhcp-en-un-router/) | 1.7 | 4.3, 4.6 |
+| 34 | [Relay DHCP con ip helper-address](34-relay-dhcp-ip-helper-address/) | 1.7 | 4.3, 4.6 |
 | 56 | [Diagnóstico de la conectividad de clientes](56-diagnostico-de-conectividad-de-clientes/) | 1.6, 1.7 | 1.10, 4.6 |
 
 
@@ -82,6 +83,7 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | 3 | [Cómo aprende un switch: la tabla de direcciones MAC, la inundación y el envejecimiento](03-switch-tabla-de-direcciones-mac/) | - | 1.13 |
 | 6 | [TCP y UDP en modo simulación: una página web y una consulta DNS](06-tcp-udp-modo-simulacion-web-dns/) | - | 1.5 |
 | 32 | [NTP: un servidor, clientes y la comprobación del reloj](32-ntp-cliente-servidor/) | - | 4.2 |
+| 37 | [QoS: clasificar y marcar el tráfico de voz](37-qos-clasificacion-y-marcado/) | - | 4.7 |
 | 38 | [TFTP y FTP: guardar y restaurar una configuración](38-copia-de-configuracion-tftp-ftp/) | - | 4.9 |
 
 ## Más laboratorios

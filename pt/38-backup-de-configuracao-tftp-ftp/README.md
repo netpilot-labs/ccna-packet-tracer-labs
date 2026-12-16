@@ -126,6 +126,6 @@ end
 
 ---
 
-[← Anterior](../32-ntp-cliente-servidor/) · [Todos os laboratórios do CCNA](../README.md)
+[← Anterior](../37-qos-classificacao-e-marcacao/) · [Todos os laboratórios do CCNA](../README.md)
 
 Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20backing%20up%20configurations%20with%20TFTP%20and%20FTP.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20a%20server%20SRV1%20and%20a%20PC%20PC1.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20SRV1%20on%20SW1%20F0%2F1%20and%20PC1%20on%20SW1%20F0%2F2.%20R1%20G0%2F0%20is%20192.168.1.1%2F24.%20SW1%20interface%20Vlan1%20is%20192.168.1.2%2F24%2C%20up%2C%20with%20the%20default%20gateway%20192.168.1.1.%20SRV1%20is%20192.168.1.10%20and%20PC1%20is%20192.168.1.11%2C%20both%20with%20the%20gateway%20192.168.1.1.%20SRV1%20runs%20the%20TFTP%20service%20and%20the%20FTP%20service%20with%20the%20FTP%20user%20backup%2C%20password%20Backup123%20and%20all%20permissions.%20R1%20has%20ip%20ftp%20username%20backup%20and%20ip%20ftp%20password%20Backup123.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=38-tftp-ftp-config-backup).
