@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 26 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 34 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -26,10 +26,10 @@ at the bottom of the lab's page.
 | 1.3 | IPv4 addressing and subnetting | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>5. [Subnetting with VLSM: one block split across three LANs](1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/)<br>12. [Router-on-a-stick inter-VLAN routing](2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/) |
 | 1.4 | IPv6 addressing and prefixes | 7. [IPv6 addressing: global, link-local, unique local and EUI-64](1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/)<br>24. [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) |
 | 1.6 | Wired and wireless client connectivity | 56. [Client troubleshooting: IP settings, gateway, DNS and Wi-Fi](1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/)<br>4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>8. [Wireless basics: SSID, channels and a home router](1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/)<br>9. [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/)<br>48. A WLAN with WPA2 PSK in the GUI (coming) |
-| 1.7 | DHCPv4 client, server and relay | 18. [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/)<br>56. [Client troubleshooting: IP settings, gateway, DNS and Wi-Fi](1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/)<br>33. A DHCP server on a router (coming)<br>34. DHCP relay with ip helper-address (coming) |
+| 1.7 | DHCPv4 client, server and relay | 33. [A DHCP server on a router](1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/)<br>18. [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/)<br>56. [Client troubleshooting: IP settings, gateway, DNS and Wi-Fi](1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/)<br>34. DHCP relay with ip helper-address (coming) |
 | 2.4 | Layer 2 and layer 3 connectivity with show, ping and traceroute | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>11. [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-switching-and-network-access/11-trunks-802-1q-native-vlan/)<br>13. [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) |
 | 3.2 | IPv4 and IPv6 static routing | 22. [IPv4 static routes: network, host and default routes](3-ip-routing/22-ipv4-static-default-host-routes/)<br>23. [A floating static route as a backup link](3-ip-routing/23-floating-static-route-backup-link/)<br>24. [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) |
-| 4.4 | DNS record issues | 35. DNS, web and email servers (coming)<br>55. DNS records: A, AAAA and CNAME, and the faults they cause (coming)<br>39. Project: a server farm with DHCP, DNS, web, FTP and email (coming) |
+| 4.4 | DNS record issues | 35. [DNS, web and email servers](4-network-services-and-security/35-dns-web-email-servers/)<br>39. [Project: a server farm with DHCP, DNS, web, FTP and email](4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/)<br>55. DNS records: A, AAAA and CNAME, and the faults they cause (coming) |
 
 Every other lab has a broken file too.
 
@@ -49,7 +49,7 @@ Every other lab has a broken file too.
 | 7 | [IPv6 addressing: global, link-local, unique local and EUI-64](1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/) | 1.4 | 1.8, 1.9 | ⭐⭐ | 30 min | 31, 32, 33 |
 | 8 | [Wireless basics: SSID, channels and a home router](1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/) | 1.5, 1.6 | 1.11 | ⭐ | 20 min | 55 |
 | 9 | [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 | ⭐⭐ | 60 min | - |
-| 33 | A DHCP server on a router (coming) | 1.7 | 4.3, 4.6 | ⭐ | 25 min | 39 |
+| 33 | [A DHCP server on a router](1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/) | 1.7 | 4.3, 4.6 | ⭐ | 25 min | 39 |
 | 34 | DHCP relay with ip helper-address (coming) | 1.7 | 4.3, 4.6 | ⭐⭐ | 30 min | 39 |
 | 56 | [Client troubleshooting: IP settings, gateway, DNS and Wi-Fi](1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/) | 1.6, 1.7 | 1.10, 4.6 | ⭐⭐ | 40 min | - |
 
@@ -102,9 +102,9 @@ Every other lab has a broken file too.
 | 40 | Device access with local passwords and enable secret (coming) | 4.1 | 5.3 | ⭐ | 20 min | 4 |
 | 46 | AAA: logins checked by a RADIUS server (coming) | 4.1 | 2.8, 5.8 | ⭐⭐ | 35 min | 48 |
 | 54 | SCP: copy a configuration between routers securely (coming) | 4.1, 4.2 | 4.8 | ⭐⭐ | 30 min | - |
-| 30 | Inside source NAT: static and with a pool (coming) | 4.3 | 4.1 | ⭐⭐ | 30 min | 44, 45 |
-| 31 | PAT (NAT overload) to the internet (coming) | 3.2, 4.3 | 3.3, 4.1 | ⭐ | 30 min | 45 |
-| 35 | DNS, web and email servers (coming) | 4.4 | 4.3 | ⭐ | 30 min | 38 |
+| 30 | [Inside source NAT: static and with a pool](4-network-services-and-security/30-static-nat-and-nat-pool/) | 4.3 | 4.1 | ⭐⭐ | 30 min | 44, 45 |
+| 31 | [PAT (NAT overload) to the internet](4-network-services-and-security/31-pat-overload-static-routing/) | 3.2, 4.3 | 3.3, 4.1 | ⭐ | 30 min | 45 |
+| 35 | [DNS, web and email servers](4-network-services-and-security/35-dns-web-email-servers/) | 4.4 | 4.3 | ⭐ | 30 min | 38 |
 | 55 | DNS records: A, AAAA and CNAME, and the faults they cause (coming) | 4.4 | 4.3 | ⭐⭐ | 30 min | - |
 | 41 | Standard ACLs (coming) | 4.6 | 5.6 | ⭐⭐ | 30 min | 34 |
 | 42 | Extended ACLs (coming) | 4.6 | 5.6 | ⭐⭐ | 35 min | 35 |
@@ -112,7 +112,7 @@ Every other lab has a broken file too.
 | 44 | DHCP snooping against a rogue DHCP server (coming) | 4.7.a | 5.7 | ⭐⭐ | 30 min | 50 |
 | 45 | Dynamic ARP inspection (coming) | 4.7.b | 5.7 | ⭐⭐ | 30 min | 51 |
 | 47 | A site-to-site IPsec VPN between two routers (coming) | 4.5 | 5.5 | ⭐⭐⭐ | 45 min | 53 |
-| 39 | Project: a server farm with DHCP, DNS, web, FTP and email (coming) | 1.7, 4.4 | 4.3, 4.6, 4.9 | ⭐⭐ | 60 min | - |
+| 39 | [Project: a server farm with DHCP, DNS, web, FTP and email](4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/) | 1.7, 4.4 | 4.3, 4.6, 4.9 | ⭐⭐ | 60 min | - |
 | 49 | Project: a bank head office and branches (coming) | 3.3, 4.3, 4.6 | 1.6, 2.1, 3.4, 4.1, 5.6 | ⭐⭐⭐ | 120 min | - |
 
 
@@ -122,7 +122,7 @@ Every other lab has a broken file too.
 
 | # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
 |---|---|---|---|---|---|---|
-| 36 | SNMP and syslog: what the network tells you (coming) | 5.4, 5.6 | 4.4, 4.5 | ⭐⭐ | 30 min | 40, 41 |
+| 36 | [SNMP and syslog: what the network tells you](5-ai-and-network-operations/36-snmp-and-syslog/) | 5.4, 5.6 | 4.4, 4.5 | ⭐⭐ | 30 min | 40, 41 |
 | 50 | Controller-based networking with the Packet Tracer network controller (coming) | 5.3 | 6.2, 6.3 | ⭐⭐ | 35 min | 62 |
 | Guide | [AI prompts for network operations](5-ai-and-network-operations/ai-prompts-for-network-operations/) | 5.1, 5.2 | 6.4 | - | - | - |
 
@@ -135,9 +135,9 @@ The v2.0 topics do not name these, and the labs above still build on them. All a
 |---|---|---|---|---|---|---|
 | 3 | [How a switch learns: the MAC address table, flooding and aging](foundations/03-switching-mac-address-table/) | - | 1.13 | ⭐ | 20 min | 5, 6 |
 | 6 | [TCP and UDP in simulation mode: a web page and a DNS lookup](foundations/06-tcp-udp-web-dns-simulation/) | - | 1.5 | ⭐ | 25 min | 30 |
-| 32 | NTP: a server, clients and checking the clock (coming) | - | 4.2 | ⭐ | 20 min | 37 |
+| 32 | [NTP: a server, clients and checking the clock](foundations/32-ntp-client-server/) | - | 4.2 | ⭐ | 20 min | 37 |
 | 37 | QoS: classify and mark voice traffic (coming) | - | 4.7 | ⭐⭐⭐ | 40 min | 46, 47 |
-| 38 | TFTP and FTP: back up and restore a configuration (coming) | - | 4.9 | ⭐ | 25 min | 43 |
+| 38 | [TFTP and FTP: back up and restore a configuration](foundations/38-tftp-ftp-config-backup/) | - | 4.9 | ⭐ | 25 min | 43 |
 | 51 | REST API calls and JSON from a PC to the network controller (coming) | - | 6.5, 6.7 | ⭐⭐⭐ | 40 min | 60, 61 |
 
 "Course day" matches each lab to the days of Jeremy's IT Lab free CCNA course ([playlist](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ)), so you can do
@@ -149,12 +149,8 @@ the lab after the video. The topic columns use the numbers of Cisco's published 
 
 Checked in Packet Tracer 9.0.1, one file each. Each becomes a three-file lab when its section lands.
 
-- [A DHCP server on a router](dhcp-server-router-packet-tracer/) (becomes lab 33)
 - [OSPFv3 for IPv6: single area, beside OSPFv2](ipv6-dual-stack-ospfv3-dhcpv6/) (becomes lab 52)
 - [Project: three sites with OSPF, NAT, ACLs and SSH](three-site-ospf-nat-acl-ssh/) (becomes lab 29)
-- [PAT (NAT overload) to the internet](static-nat-pat-static-routing-beginner/) (becomes lab 31)
-- [DNS, web and email servers](email-web-dns-server-packet-tracer/) (becomes lab 35)
-- [Project: a server farm with DHCP, DNS, web, FTP and email](server-dhcp-dns-web-ftp-email/) (becomes lab 39)
 - [Project: a bank head office and branches](bank-network-head-office-branches/) (becomes lab 49)
 
 ## CCNA v2.0 exam topic coverage

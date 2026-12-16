@@ -107,6 +107,6 @@ end
 
 ---
 
-[← Anterior](../03-switch-tabla-de-direcciones-mac/) · [Todos los laboratorios CCNA](../README.md)
+[← Anterior](../03-switch-tabla-de-direcciones-mac/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../32-ntp-cliente-servidor/)
 
 ¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20TCP%20and%20UDP%20with%20a%20web%20page%20and%20a%20DNS%20lookup.%20One%202960%20switch%20SW1.%20PC1%20on%20SW1%20F0%2F1%20at%20192.168.1.10%20and%20server%20SRV1%20on%20SW1%20F0%2F2%20at%20192.168.1.100%2C%20mask%20255.255.255.0.%20SRV1%20runs%20HTTP%20with%20a%20home%20page%20that%20says%20Hello%20from%20SRV1%20and%20DNS%20with%20an%20A%20record%20for%20www.lab.local%20pointing%20to%20192.168.1.100.%20PC1%20uses%20192.168.1.100%20as%20its%20DNS%20server.%20PC1%20must%20open%20www.lab.local%20in%20its%20web%20browser.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=06-tcp-udp-web-dns-simulation).

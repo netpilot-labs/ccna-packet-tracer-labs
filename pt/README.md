@@ -16,6 +16,7 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | 7 | [Endereçamento IPv6: global, link-local, local única e EUI-64](07-enderecamento-ipv6-link-local-eui-64/) | 1.4 | 1.8, 1.9 |
 | 8 | [Noções básicas de redes sem fio: SSID, canais e um roteador doméstico](08-redes-sem-fio-wifi-ssid-canais/) | 1.5, 1.6 | 1.11 |
 | 9 | [Projeto: um pequeno escritório com rede sem fio, DHCP, DNS e servidor web](09-projeto-pequeno-escritorio-wifi-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 |
+| 33 | [Um servidor DHCP em um roteador](33-servidor-dhcp-em-um-roteador/) | 1.7 | 4.3, 4.6 |
 | 56 | [Diagnóstico da conectividade de clientes](56-diagnostico-de-conectividade-de-clientes/) | 1.6, 1.7 | 1.10, 4.6 |
 
 
@@ -51,12 +52,17 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
 |---|---|---|---|
 | 17 | [Gerência de equipamentos: console, Telnet e SSH](17-gerencia-de-equipamentos-console-telnet-ssh/) | 4.1 | 2.8, 4.8 |
+| 30 | [NAT de origem interna: estático e com um pool](30-nat-estatico-e-pool-nat/) | 4.3 | 4.1 |
+| 31 | [PAT (NAT overload) para a internet](31-pat-overload-rotas-estaticas/) | 3.2, 4.3 | 3.3, 4.1 |
+| 35 | [Servidores DNS, web e email](35-servidores-dns-web-e-email/) | 4.4 | 4.3 |
+| 39 | [Projeto: uma farm de servidores com DHCP, DNS, web, FTP e email](39-projeto-farm-de-servidores-dhcp-dns-web-ftp-email/) | 1.7, 4.4 | 4.3, 4.6, 4.9 |
 
 
 ### 5. IA, operações e gerência de rede
 
 | # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
 |---|---|---|---|
+| 36 | [SNMP e syslog: o que a rede conta para você](36-snmp-e-syslog/) | 5.4, 5.6 | 4.4, 4.5 |
 | Guia | [Prompts de IA para operações de rede: tópicos 5.1 e 5.2 do CCNA v2.0](ai-prompts-for-network-operations/) | 5.1, 5.2 | 6.4 |
 
 
@@ -66,18 +72,16 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 |---|---|---|---|
 | 3 | [Como um switch aprende: a tabela de endereços MAC, a inundação e o aging](03-switch-tabela-de-enderecos-mac/) | - | 1.13 |
 | 6 | [TCP e UDP no modo simulação: uma página web e uma consulta DNS](06-tcp-udp-modo-simulacao-web-dns/) | - | 1.5 |
+| 32 | [NTP: um servidor, clientes e a conferência do relógio](32-ntp-cliente-servidor/) | - | 4.2 |
+| 38 | [TFTP e FTP: salvar e restaurar uma configuração](38-backup-de-configuracao-tftp-ftp/) | - | 4.9 |
 
 ## Mais laboratórios
 
 - [Casa inteligente IoT com home gateway e servidor IoT: laboratório do Cisco Packet Tracer (.pkt)](casa-inteligente-iot-home-gateway/)
 - [Firewall ASA 5506-X: inside, outside, PAT e inspeção: laboratório do Cisco Packet Tracer (.pkt)](firewall-asa-5506-inside-outside-pat/)
 - [IPv6 dual stack com OSPFv3, SLAAC e DHCPv6 stateless: laboratório do Cisco Packet Tracer (.pkt)](ipv6-dual-stack-ospfv3-slaac-dhcpv6/)
-- [Laboratórios para iniciantes: NAT estático, PAT com ACL e rotas estáticas: laboratório do Cisco Packet Tracer (.pkt)](nat-estatico-pat-rota-estatica-iniciante/)
 - [Rede de banco: matriz e três agências: laboratório do Cisco Packet Tracer (.pkt)](rede-de-banco-matriz-e-agencias/)
 - [Rede de empresa com três sites, OSPF, NAT, ACLs e SSH: laboratório do Cisco Packet Tracer (.pkt)](rede-empresa-tres-filiais-ospf-nat-acl-ssh/)
-- [Servidores de e-mail, web e DNS: laboratório do Cisco Packet Tracer (.pkt)](servidor-de-email-web-dns/)
-- [Laboratório de serviços de servidor: DHCP, DNS, web, FTP e e-mail: laboratório do Cisco Packet Tracer (.pkt)](servidor-dhcp-dns-web-ftp-email/)
-- [DHCP no roteador para VLANs e uma LAN remota com ip helper-address: laboratório do Cisco Packet Tracer (.pkt)](servidor-dhcp-no-roteador-ip-helper-address/)
 - [WAN serial com PPP CHAP, HDLC, OSPF, EIGRP, RIPv2 e eBGP: laboratório do Cisco Packet Tracer (.pkt)](wan-serial-ppp-chap-hdlc-ospf-eigrp-rip-bgp/)
 
 Estes laboratórios não são da Cisco e não têm correção: são arquivos `.pkt` comuns para praticar.

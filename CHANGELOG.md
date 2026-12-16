@@ -2,6 +2,16 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-15: network services, eight labs
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 30 Static NAT and a NAT pool, 32 NTP, 36 SNMP and syslog, 38 TFTP and FTP backups.
+- Rebuilt from the first set: 31 PAT with static routing, 33 A DHCP server on a router, 35 DNS, web and email servers, 39 Project: a server farm.
+- In lab 36 the MIB Browser read is a task, not one of the checks we ran.
+- Lab 32: R2 takes about 10 minutes of simulated time to synchronize.
+- Labs 34 (DHCP relay) and 37 (QoS) follow when they pass another check with a clearer layout.
+
 ## 2026-12-15: two labs for the v2.0 topics
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
