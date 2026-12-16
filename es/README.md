@@ -48,6 +48,7 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | 25 | [OSPF de área única: vecinos en enlaces punto a punto](25-ospf-area-unica-punto-a-punto/) | 3.3 | 3.4 |
 | 26 | [OSPF en una LAN compartida: elección de DR y BDR y el router ID](26-ospf-eleccion-dr-bdr-router-id/) | 3.3 | 3.4 |
 | 27 | [OSPF: una ruta por defecto, interfaces pasivas y costo](27-ospf-ruta-por-defecto-interfaces-pasivas/) | 3.1, 3.3 | 3.1, 3.4 |
+| 52 | [OSPFv3 en un área con IPv6](52-ospfv3-area-unica-ipv6/) | 1.4, 3.3 | 1.8, 3.4 |
 | 28 | [Redundancia de primer salto con HSRP](28-hsrp-redundancia-de-primer-salto/) | 3.4 | 3.5 |
 | 29 | [Proyecto: tres sedes con OSPF, NAT, ACLs y SSH](29-proyecto-tres-sedes-ospf-nat-acl-ssh/) | 3.3, 4.1, 4.3, 4.6 | 1.6, 3.4, 4.1, 4.2, 4.8, 5.6 |
 
@@ -57,6 +58,7 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | # | Laboratorio | Temas v2.0 | Temas v1.1 |
 |---|---|---|---|
 | 17 | [Gestión de equipos: consola, Telnet y SSH](17-gestion-de-equipos-consola-telnet-ssh/) | 4.1 | 2.8, 4.8 |
+| 54 | [Respaldo de la configuración con SCP](54-respaldo-de-configuracion-con-scp/) | 4.1, 4.2 | 4.8 |
 | 30 | [NAT de origen interno: estático y con un pool](30-nat-estatico-y-pool-nat/) | 4.3 | 4.1 |
 | 31 | [PAT (NAT overload) hacia internet](31-pat-overload-rutas-estaticas/) | 3.2, 4.3 | 3.3, 4.1 |
 | 35 | [Servidores DNS, web y correo](35-servidores-dns-web-y-correo/) | 4.4 | 4.3 |
@@ -87,7 +89,6 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 - [Casa inteligente IoT con home gateway y servidor IoT: laboratorio de Cisco Packet Tracer (.pkt)](casa-inteligente-iot/)
 - [Firewall ASA 5506-X: inside, outside, PAT e inspección: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-5506-x-inside-outside-pat/)
 - [Firewalls ASA 5506-X con DMZ, NAT y VPN de sitio a sitio: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-dmz-nat-vpn-ipsec-sitio-a-sitio/)
-- [IPv6 doble pila (dual stack) con OSPFv3, SLAAC y DHCPv6 sin estado: laboratorio de Cisco Packet Tracer (.pkt)](ipv6-doble-pila-ospfv3-slaac-dhcpv6/)
 - [Red bancaria: oficina central y tres sucursales: laboratorio de Cisco Packet Tracer (.pkt)](red-bancaria-oficina-central-y-sucursales/)
 - [WAN serial con PPP CHAP, HDLC, OSPF, EIGRP, RIPv2 y eBGP: laboratorio de Cisco Packet Tracer (.pkt)](wan-serial-ppp-chap-ospf-eigrp-rip-bgp/)
 

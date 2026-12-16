@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: OSPFv3 and SCP, two more CCNA v2.0 topics
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 52 OSPFv3 in a single area for IPv6, 54 Configuration backup with SCP.
+- Lab 54: Packet Tracer leaves `ip scp server enable` out of R2's running config when the solution file opens, so check 2 has you type it first. The copy was checked up to the password prompt.
+
 ## 2026-12-16: EtherChannel with LACP
 
 Checked in Packet Tracer 9.0.1. It has a start file, the solution and a broken file, with screenshots from the check.
