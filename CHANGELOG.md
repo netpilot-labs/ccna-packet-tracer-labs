@@ -2,6 +2,14 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: port security and DHCP snooping
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 43 Port security, 44 DHCP snooping against a rogue DHCP server.
+- Dropped: 45 Dynamic ARP inspection. Packet Tracer 9.0.1 takes the commands and shows them, but it drops no ARP packet, so there is nothing to see. The set is now 55 labs.
+- Labs 40, 41, 42, 46, 48 and 49 follow when they pass another check. Lab 47 (IPsec VPN) is being rebuilt.
+
 ## 2026-12-15: network services, eight labs
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.

@@ -55,6 +55,8 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | 30 | [NAT de origem interna: estático e com um pool](30-nat-estatico-e-pool-nat/) | 4.3 | 4.1 |
 | 31 | [PAT (NAT overload) para a internet](31-pat-overload-rotas-estaticas/) | 3.2, 4.3 | 3.3, 4.1 |
 | 35 | [Servidores DNS, web e email](35-servidores-dns-web-e-email/) | 4.4 | 4.3 |
+| 43 | [Port security: segurança de portas no switch](43-port-security-seguranca-de-portas/) | 4.7.e | 5.7 |
+| 44 | [DHCP snooping contra um servidor DHCP intruso](44-dhcp-snooping-servidor-intruso/) | 4.7.a | 5.7 |
 | 39 | [Projeto: uma farm de servidores com DHCP, DNS, web, FTP e email](39-projeto-farm-de-servidores-dhcp-dns-web-ftp-email/) | 1.7, 4.4 | 4.3, 4.6, 4.9 |
 
 

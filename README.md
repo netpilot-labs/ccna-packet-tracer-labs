@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 34 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 36 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -108,9 +108,8 @@ Every other lab has a broken file too.
 | 55 | DNS records: A, AAAA and CNAME, and the faults they cause (coming) | 4.4 | 4.3 | ⭐⭐ | 30 min | - |
 | 41 | Standard ACLs (coming) | 4.6 | 5.6 | ⭐⭐ | 30 min | 34 |
 | 42 | Extended ACLs (coming) | 4.6 | 5.6 | ⭐⭐ | 35 min | 35 |
-| 43 | Port security (coming) | 4.7.e | 5.7 | ⭐ | 25 min | 49 |
-| 44 | DHCP snooping against a rogue DHCP server (coming) | 4.7.a | 5.7 | ⭐⭐ | 30 min | 50 |
-| 45 | Dynamic ARP inspection (coming) | 4.7.b | 5.7 | ⭐⭐ | 30 min | 51 |
+| 43 | [Port security](4-network-services-and-security/43-port-security/) | 4.7.e | 5.7 | ⭐ | 25 min | 49 |
+| 44 | [DHCP snooping against a rogue DHCP server](4-network-services-and-security/44-dhcp-snooping/) | 4.7.a | 5.7 | ⭐⭐ | 30 min | 50 |
 | 47 | A site-to-site IPsec VPN between two routers (coming) | 4.5 | 5.5 | ⭐⭐⭐ | 45 min | 53 |
 | 39 | [Project: a server farm with DHCP, DNS, web, FTP and email](4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/) | 1.7, 4.4 | 4.3, 4.6, 4.9 | ⭐⭐ | 60 min | - |
 | 49 | Project: a bank head office and branches (coming) | 3.3, 4.3, 4.6 | 1.6, 2.1, 3.4, 4.1, 5.6 | ⭐⭐⭐ | 120 min | - |
@@ -181,7 +180,7 @@ All 29 topics. A lab marked "coming" in the tables above is built and waits for 
 | 4.4 | DNS record issues | 35, 39, 55. Packet Tracer serves A, AAAA, CNAME, NS and SOA records, not MX or PTR. |
 | 4.5 | IPsec VPNs | 47 |
 | 4.6 | IPv4 access control lists | 29, 41, 42, 49 |
-| 4.7 | Layer 2 security | 43, 44, 45, 53. Packet Tracer has no RA guard. |
+| 4.7 | Layer 2 security | 43, 44, 53. Packet Tracer has no RA guard, and it takes the dynamic ARP inspection commands but drops no packet. |
 | 5.1 | Agentic AI in network operations | [guide](5-ai-and-network-operations/ai-prompts-for-network-operations/) |
 | 5.2 | Prompts for generative AI | [guide](5-ai-and-network-operations/ai-prompts-for-network-operations/) |
 | 5.3 | Network management approaches | 50 |
@@ -240,7 +239,7 @@ The last test day is 2 February 2027. Use the v1.1 column in the tables above, o
 | 5.4 | Password policies | Not in Packet Tracer: Password policy, MFA, certificates and biometrics are policy. Labs 40 and 46 configure the parts a device holds. |
 | 5.5 | IPsec VPNs | 47 |
 | 5.6 | Access control lists | 29, 41, 42, 49 |
-| 5.7 | Layer 2 security | 43, 44, 45 |
+| 5.7 | Layer 2 security | 43, 44 |
 | 5.8 | AAA | 46 |
 | 5.9 | Wireless security protocols | 48 |
 | 5.10 | WLAN with WPA2 PSK | 9, 48 |
