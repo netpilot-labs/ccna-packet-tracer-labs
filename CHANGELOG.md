@@ -2,6 +2,14 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: v1.0, the whole set in one zip
+
+53 of 55 labs are live, each with a start file, the solution and a broken file. No `.pkt` file changed.
+
+- The front page now links one zip with every lab. The link always gives the newest release.
+- The zip also holds the four labs beyond the CCNA.
+- Labs 50 and 51 (the network controller and its REST API) are still to come.
+
 ## 2026-12-16: the labs beyond the CCNA, both exam versions named
 
 No `.pkt` file changed.

@@ -11,6 +11,8 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
+**[Download all 53 labs in one zip](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases/latest/download/ccna-packet-tracer-labs.zip)**, or open one lab below and take its files there.
+
 Live now: 53 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
@@ -276,6 +278,6 @@ Using Packet Tracer 8.2? Say so in the prompt and you get a file that opens ther
 ## Want a lab that is not here?
 
 [Request a lab](https://github.com/netpilot-labs/ccna-packet-tracer-labs/issues/new?template=request-a-lab.yml). Every change is in the [change log](CHANGELOG.md).
-The whole set is one download on the [releases page](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases).
+The whole set is [one zip](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases/latest/download/ccna-packet-tracer-labs.zip), and older versions are on the [releases page](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases).
 
 By the NetPilot team. Lab files under the [BSD 3-Clause license](LICENSE).
