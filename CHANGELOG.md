@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: a site-to-site IPsec VPN
+
+Checked in Packet Tracer 9.0.1. It has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 47 A site-to-site IPsec VPN between two routers.
+- The tunnel starts with the first traffic. In the check, the first six pings from PC1 were lost before PC2 replied.
+
 ## 2026-12-16: passwords, access lists, RADIUS and the bank project
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.

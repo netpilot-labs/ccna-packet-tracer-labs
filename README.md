@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 51 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 52 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -110,7 +110,7 @@ Every other lab has a broken file too.
 | 42 | [Extended ACLs](4-network-services-and-security/42-extended-acl/) | 4.6 | 5.6 | ⭐⭐ | 35 min | 35 |
 | 43 | [Port security](4-network-services-and-security/43-port-security/) | 4.7.e | 5.7 | ⭐ | 25 min | 49 |
 | 44 | [DHCP snooping against a rogue DHCP server](4-network-services-and-security/44-dhcp-snooping/) | 4.7.a | 5.7 | ⭐⭐ | 30 min | 50 |
-| 47 | A site-to-site IPsec VPN between two routers (coming) | 4.5 | 5.5 | ⭐⭐⭐ | 45 min | 53 |
+| 47 | [A site-to-site IPsec VPN between two routers](4-network-services-and-security/47-site-to-site-ipsec-vpn/) | 4.5 | 5.5 | ⭐⭐⭐ | 45 min | 53 |
 | 39 | [Project: a server farm with DHCP, DNS, web, FTP and email](4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/) | 1.7, 4.4 | 4.3, 4.6, 4.9 | ⭐⭐ | 60 min | - |
 | 49 | [Project: a bank head office and branches](4-network-services-and-security/49-project-bank-head-office-branches/) | 3.3, 4.3, 4.6 | 1.6, 2.1, 3.4, 4.1, 5.6 | ⭐⭐⭐ | 120 min | - |
 

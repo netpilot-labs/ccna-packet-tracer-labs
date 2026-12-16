@@ -70,6 +70,7 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | 42 | [ACL extendida](42-acl-extendida/) | 4.6 | 5.6 |
 | 43 | [Port security: seguridad de puertos en el switch](43-port-security-seguridad-de-puertos/) | 4.7.e | 5.7 |
 | 44 | [DHCP snooping contra un servidor DHCP intruso](44-dhcp-snooping-servidor-intruso/) | 4.7.a | 5.7 |
+| 47 | [Una VPN IPsec de sitio a sitio entre dos routers](47-vpn-ipsec-sitio-a-sitio/) | 4.5 | 5.5 |
 | 39 | [Proyecto: una granja de servidores con DHCP, DNS, web, FTP y correo](39-proyecto-granja-de-servidores-dhcp-dns-web-ftp-correo/) | 1.7, 4.4 | 4.3, 4.6, 4.9 |
 | 49 | [Proyecto: la oficina central de un banco y sus sucursales](49-proyecto-banco-oficina-central-sucursales/) | 3.3, 4.3, 4.6 | 1.6, 2.1, 3.4, 4.1, 5.6 |
 
