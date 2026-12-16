@@ -10,6 +10,13 @@ Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken
 - Rebuilt from the first set: 24 IPv6 static routing and SLAAC.
 - Labs 21, 27, 28 and 29 follow when they pass a second check.
 
+## 2026-12-15: network infrastructure, labs 5 and 8
+
+Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
+
+- Added: 5 Subnetting with VLSM for three LANs, 8 Wireless basics: SSID, channels and a home router.
+- In lab 8 the solution file opens on channel 1. You set channel 6 yourself in the first task.
+
 ## 2026-12-15: network infrastructure and foundations, seven labs
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.

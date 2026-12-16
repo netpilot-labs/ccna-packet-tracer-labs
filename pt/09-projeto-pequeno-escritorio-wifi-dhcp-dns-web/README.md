@@ -140,6 +140,6 @@ end
 
 ---
 
-[← Anterior](../07-enderecamento-ipv6-link-local-eui-64/) · [Todos os laboratórios do CCNA](../README.md) · [Próximo →](../10-vlans-portas-de-acesso-dados-e-voz/)
+[← Anterior](../08-redes-sem-fio-wifi-ssid-canais/) · [Todos os laboratórios do CCNA](../README.md) · [Próximo →](../10-vlans-portas-de-acesso-dados-e-voz/)
 
 Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20small%20office%20network.%20One%201941%20router%20R1%20with%20G0%2F0%20192.168.1.1%2F24%20cabled%20to%202960%20switch%20SW1%20G0%2F1.%20Server%20SRV1%20on%20SW1%20F0%2F1%20at%20192.168.1.10%20runs%20DHCP%20for%20192.168.1.100%20to%20192.168.1.150%20with%20gateway%20192.168.1.1%20and%20DNS%20192.168.1.10%2C%20DNS%20with%20an%20A%20record%20for%20www.office.lab%20to%20192.168.1.10%2C%20and%20a%20web%20page.%20An%20AccessPoint-PT%20AP1%20on%20SW1%20F0%2F2%20with%20SSID%20OFFICE%20and%20WPA2-PSK%20key%20Office2026.%20Three%20wireless%20laptops%20LAP1%20to%20LAP3%20and%20one%20smartphone%20PHONE1%20on%20that%20SSID%2C%20and%20two%20wired%20PCs%20PC1%20and%20PC2%20on%20SW1%20F0%2F3%20and%20F0%2F4%2C%20all%20by%20DHCP.%20Every%20client%20gets%20an%20address%20from%20SRV1%20and%20opens%20www.office.lab.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=09-project-small-office-wireless-dhcp-dns-web).

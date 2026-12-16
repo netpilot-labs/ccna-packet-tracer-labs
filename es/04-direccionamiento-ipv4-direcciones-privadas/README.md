@@ -145,6 +145,6 @@ end
 
 ---
 
-[← Anterior](../02-cables-interfaces-velocidad-duplex/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../07-direccionamiento-ipv6-link-local-eui-64/)
+[← Anterior](../02-cables-interfaces-velocidad-duplex/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../05-subneteo-vlsm-tres-lans/)
 
 ¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20IPv4%20addressing%2C%20private%20ranges%20and%20client%20IP%20settings.%20One%202911%20router%20R1.%20R1%20G0%2F0%20to%20switch%20SW1%20G0%2F1%20with%20the%20LAN%2010.1.1.0%2F24%2C%20R1%20at%2010.1.1.1%2C%20PC-A1%20on%20SW1%20F0%2F1%20at%2010.1.1.10%20and%20PC-A2%20on%20SW1%20F0%2F2%20at%2010.1.1.11.%20R1%20G0%2F1%20to%20switch%20SW2%20G0%2F1%20with%20the%20LAN%20172.16.1.0%2F24%2C%20R1%20at%20172.16.1.1%2C%20PC-B1%20on%20SW2%20F0%2F1%20at%20172.16.1.10%20and%20Laptop-B2%20on%20SW2%20F0%2F2%20at%20172.16.1.11.%20SW1%20and%20SW2%20are%202960%20switches.%20Every%20host%20uses%20its%20LAN%27s%20.1%20as%20the%20default%20gateway%20and%2010.1.1.1%20as%20the%20DNS%20server.%20Every%20host%20must%20ping%20every%20other%20host.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=04-ipv4-addressing-private-ranges-client-ip).

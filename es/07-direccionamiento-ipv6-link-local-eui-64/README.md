@@ -148,6 +148,6 @@ end
 
 ---
 
-[← Anterior](../04-direccionamiento-ipv4-direcciones-privadas/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../09-proyecto-oficina-pequena-wifi-dhcp-dns-web/)
+[← Anterior](../05-subneteo-vlsm-tres-lans/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../08-redes-inalambricas-wifi-ssid-canales/)
 
 ¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20IPv6%20addressing%20lab.%20One%202911%20router%20R1%20with%20ipv6%20unicast-routing.%20R1%20G0%2F0%20to%202960%20switch%20SW1%20G0%2F1%3A%20global%202001%3Adb8%3Aacad%3A1%3A%3A1%2F64%2C%20unique%20local%20fd00%3Aacad%3A1%3A%3A1%2F64%20and%20link-local%20fe80%3A%3A1.%20R1%20G0%2F1%20to%202960%20switch%20SW2%20G0%2F1%3A%20global%20from%202001%3Adb8%3Aacad%3A2%3A%3A%2F64%20with%20eui-64%20and%20link-local%20fe80%3A%3A1.%20PC1%20on%20SW1%20F0%2F1%20has%20the%20static%20address%202001%3Adb8%3Aacad%3A1%3A%3A10%2F64%20and%20PC2%20on%20SW2%20F0%2F1%20has%202001%3Adb8%3Aacad%3A2%3A%3A10%2F64%2C%20both%20with%20the%20gateway%20fe80%3A%3A1.%20PC1%20must%20ping%20PC2%20over%20IPv6.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=07-ipv6-addressing-link-local-eui64).

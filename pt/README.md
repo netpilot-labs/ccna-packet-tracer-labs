@@ -12,7 +12,9 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | 1 | [Sua primeira rede: cabeamento, CLI básica e ping](01-primeira-rede-cabeamento-cli-basica-ping/) | 1.3, 2.4 | 1.1, 1.6 |
 | 2 | [Cabos e interfaces: velocidade, duplex e erros de interface](02-cabos-interfaces-velocidade-duplex/) | 1.1 | 1.3, 1.4 |
 | 4 | [Endereçamento IPv4, faixas privadas e a configuração IP de um cliente](04-enderecamento-ipv4-enderecos-privados/) | 1.3, 1.6 | 1.6, 1.7, 1.10 |
+| 5 | [Sub-redes com VLSM: um bloco dividido em três LANs](05-sub-redes-vlsm-tres-lans/) | 1.3 | 1.6 |
 | 7 | [Endereçamento IPv6: global, link-local, local única e EUI-64](07-enderecamento-ipv6-link-local-eui-64/) | 1.4 | 1.8, 1.9 |
+| 8 | [Noções básicas de redes sem fio: SSID, canais e um roteador doméstico](08-redes-sem-fio-wifi-ssid-canais/) | 1.5, 1.6 | 1.11 |
 | 9 | [Projeto: um pequeno escritório com rede sem fio, DHCP, DNS e servidor web](09-projeto-pequeno-escritorio-wifi-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 |
 
 

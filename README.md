@@ -11,7 +11,7 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-Live now: 18 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
+Live now: 20 of 56 labs. The rest are published as they pass. Watch or star the repository to hear
 when new ones land.
 
 ## CCNA v2.0 troubleshooting labs
@@ -23,9 +23,9 @@ at the bottom of the lab's page.
 | v2.0 topic | What you troubleshoot | Labs with a broken file for it |
 |---|---|---|
 | 1.1 | Interface and cable issues | 2. [Cables and interfaces: speed, duplex and interface errors](1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/) |
-| 1.3 | IPv4 addressing and subnetting | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>12. [Router-on-a-stick inter-VLAN routing](2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/)<br>5. Subnetting with VLSM: one block split across three LANs (coming) |
+| 1.3 | IPv4 addressing and subnetting | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>5. [Subnetting with VLSM: one block split across three LANs](1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/)<br>12. [Router-on-a-stick inter-VLAN routing](2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/) |
 | 1.4 | IPv6 addressing and prefixes | 7. [IPv6 addressing: global, link-local, unique local and EUI-64](1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/)<br>24. [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) |
-| 1.6 | Wired and wireless client connectivity | 4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>9. [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/)<br>56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming)<br>8. Wireless basics: SSID, channels and a home router (coming)<br>48. A WLAN with WPA2 PSK in the GUI (coming) |
+| 1.6 | Wired and wireless client connectivity | 4. [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/)<br>8. [Wireless basics: SSID, channels and a home router](1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/)<br>9. [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/)<br>56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming)<br>48. A WLAN with WPA2 PSK in the GUI (coming) |
 | 1.7 | DHCPv4 client, server and relay | 18. [IP phones on a voice VLAN](2-switching-and-network-access/18-ip-phones-voice-vlan/)<br>33. A DHCP server on a router (coming)<br>34. DHCP relay with ip helper-address (coming)<br>56. Client troubleshooting: IP settings, gateway, DNS and Wi-Fi (coming) |
 | 2.4 | Layer 2 and layer 3 connectivity with show, ping and traceroute | 1. [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/)<br>11. [Trunks: 802.1Q, allowed VLANs and the native VLAN](2-switching-and-network-access/11-trunks-802-1q-native-vlan/)<br>13. [Inter-VLAN routing on a layer 3 switch with SVIs](2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) |
 | 3.2 | IPv4 and IPv6 static routing | 22. [IPv4 static routes: network, host and default routes](3-ip-routing/22-ipv4-static-default-host-routes/)<br>23. [A floating static route as a backup link](3-ip-routing/23-floating-static-route-backup-link/)<br>24. [IPv6 static routing and SLAAC](3-ip-routing/24-ipv6-static-routing-slaac/) |
@@ -45,9 +45,9 @@ Every other lab has a broken file too.
 | 1 | [Your first network: cabling, CLI basics and ping](1-network-infrastructure-and-connectivity/01-first-network-cli-basics/) | 1.3, 2.4 | 1.1, 1.6 | ⭐ | 20 min | 1, 4 |
 | 2 | [Cables and interfaces: speed, duplex and interface errors](1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/) | 1.1 | 1.3, 1.4 | ⭐ | 25 min | 2, 9 |
 | 4 | [IPv4 addressing, private ranges and checking a client's IP settings](1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/) | 1.3, 1.6 | 1.6, 1.7, 1.10 | ⭐ | 25 min | 7, 8 |
-| 5 | Subnetting with VLSM: one block split across three LANs (coming) | 1.3 | 1.6 | ⭐⭐ | 35 min | 13, 14, 15 |
+| 5 | [Subnetting with VLSM: one block split across three LANs](1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/) | 1.3 | 1.6 | ⭐⭐ | 35 min | 13, 14, 15 |
 | 7 | [IPv6 addressing: global, link-local, unique local and EUI-64](1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/) | 1.4 | 1.8, 1.9 | ⭐⭐ | 30 min | 31, 32, 33 |
-| 8 | Wireless basics: SSID, channels and a home router (coming) | 1.5, 1.6 | 1.11 | ⭐ | 20 min | 55 |
+| 8 | [Wireless basics: SSID, channels and a home router](1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/) | 1.5, 1.6 | 1.11 | ⭐ | 20 min | 55 |
 | 9 | [Project: a small office with wireless, DHCP, DNS and a web server](1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 | ⭐⭐ | 60 min | - |
 | 33 | A DHCP server on a router (coming) | 1.7 | 4.3, 4.6 | ⭐ | 25 min | 39 |
 | 34 | DHCP relay with ip helper-address (coming) | 1.7 | 4.3, 4.6 | ⭐⭐ | 30 min | 39 |

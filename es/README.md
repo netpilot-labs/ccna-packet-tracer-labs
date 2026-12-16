@@ -12,7 +12,9 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 | 1 | [Tu primera red: cableado, CLI básica y ping](01-primera-red-cableado-cli-basica-ping/) | 1.3, 2.4 | 1.1, 1.6 |
 | 2 | [Cables e interfaces: velocidad, dúplex y errores de interfaz](02-cables-interfaces-velocidad-duplex/) | 1.1 | 1.3, 1.4 |
 | 4 | [Direccionamiento IPv4, rangos privados y la configuración IP de un cliente](04-direccionamiento-ipv4-direcciones-privadas/) | 1.3, 1.6 | 1.6, 1.7, 1.10 |
+| 5 | [Subneteo con VLSM: un bloque dividido en tres LANs](05-subneteo-vlsm-tres-lans/) | 1.3 | 1.6 |
 | 7 | [Direccionamiento IPv6: global, link-local, local única y EUI-64](07-direccionamiento-ipv6-link-local-eui-64/) | 1.4 | 1.8, 1.9 |
+| 8 | [Conceptos básicos de redes inalámbricas: SSID, canales y un router hogareño](08-redes-inalambricas-wifi-ssid-canales/) | 1.5, 1.6 | 1.11 |
 | 9 | [Proyecto: una oficina pequeña con red inalámbrica, DHCP, DNS y servidor web](09-proyecto-oficina-pequena-wifi-dhcp-dns-web/) | 1.5, 1.6 | 1.1, 1.2, 1.11, 4.3, 5.10 |
 
 
