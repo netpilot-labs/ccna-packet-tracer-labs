@@ -81,6 +81,7 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 
 - [Casa inteligente IoT con home gateway y servidor IoT: laboratorio de Cisco Packet Tracer (.pkt)](casa-inteligente-iot/)
 - [Firewall ASA 5506-X: inside, outside, PAT e inspección: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-5506-x-inside-outside-pat/)
+- [Firewalls ASA 5506-X con DMZ, NAT y VPN de sitio a sitio: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-dmz-nat-vpn-ipsec-sitio-a-sitio/)
 - [IPv6 doble pila (dual stack) con OSPFv3, SLAAC y DHCPv6 sin estado: laboratorio de Cisco Packet Tracer (.pkt)](ipv6-doble-pila-ospfv3-slaac-dhcpv6/)
 - [Red bancaria: oficina central y tres sucursales: laboratorio de Cisco Packet Tracer (.pkt)](red-bancaria-oficina-central-y-sucursales/)
 - [Red empresarial de tres sedes con OSPF, NAT, ACLs y SSH: laboratorio de Cisco Packet Tracer (.pkt)](red-empresarial-tres-sedes-ospf-nat-acl-ssh/)

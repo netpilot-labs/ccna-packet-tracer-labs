@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-16: two ASA firewalls with a DMZ and a site-to-site VPN
+
+Checked in Packet Tracer 9.0.1. One file, under Beyond the CCNA.
+
+- Added: [ASA 5506-X firewalls with a DMZ, NAT and a site-to-site VPN](asa-firewall-dmz-site-to-site-vpn/), with its tasks and checks in English, Spanish and Portuguese.
+- Start the VPN from PC-B2. If PC-A2 pings first, the tunnel stays down in Packet Tracer.
+
 ## 2026-12-16: port security and DHCP snooping
 
 Checked in Packet Tracer 9.0.1. Each has a start file, the solution and a broken file, with screenshots from the check.
