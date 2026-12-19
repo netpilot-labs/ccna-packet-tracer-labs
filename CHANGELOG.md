@@ -2,6 +2,12 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-18: v1.2, 16 labs laid out again
+
+All 55 labs are live. The configs did not change, so no check or fault was run again.
+
+- Labs 05, 15, 19, 20, 21, 27, 28, 29, 34, 37, 42, 48, 49, 50, 51 and 56: the devices are placed again so each cable keeps clear of the model and name under every device, with new files and a new topology picture. All 16 were opened in Packet Tracer 9.0.1, and no wired cable touches a label.
+
 ## 2026-12-18: v1.1, labs 50 and 51, and 14 labs laid out again
 
 All 55 labs are live, each with a start file, the solution and a broken file, checked in Packet Tracer 9.0.1.
