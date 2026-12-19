@@ -4,7 +4,7 @@
 
 Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios do novo CCNA 200-301 v2.0 (CCNA 2.0), com provas a partir de 3 de fevereiro de 2027. Cada laboratório tem um arquivo inicial (cabeado, sem configuração), a solução e uma versão com falhas para treinar troubleshooting, que é o que a v2.0 mais pede. Cada arquivo é aberto e testado no Packet Tracer de verdade antes de ser publicado. Não precisa de cadastro. Se você vai fazer a v1.1 (até 2 de fevereiro de 2027), use a coluna v1.1.
 
-**[Baixe os 53 laboratórios em um único zip](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases/latest/download/ccna-packet-tracer-labs.zip)**
+**[Baixe os 55 laboratórios em um único zip](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases/latest/download/ccna-packet-tracer-labs.zip)**
 
 
 ### 1. Infraestrutura de rede e conectividade
@@ -83,6 +83,7 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | # | Laboratório | Tópicos v2.0 | Tópicos v1.1 |
 |---|---|---|---|
 | 36 | [SNMP e syslog: o que a rede conta para você](36-snmp-e-syslog/) | 5.4, 5.6 | 4.4, 4.5 |
+| 50 | [Redes baseadas em controladora com o Network Controller do Packet Tracer](50-redes-baseadas-em-controladora-network-controller/) | 5.3 | 6.2, 6.3 |
 | Guia | [Prompts de IA para operações de rede: tópicos 5.1 e 5.2 do CCNA v2.0](ai-prompts-for-network-operations/) | 5.1, 5.2 | 6.4 |
 
 
@@ -95,6 +96,7 @@ Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios d
 | 32 | [NTP: um servidor, clientes e a conferência do relógio](32-ntp-cliente-servidor/) | - | 4.2 |
 | 37 | [QoS: classificar e marcar o tráfego de voz](37-qos-classificacao-e-marcacao/) | - | 4.7 |
 | 38 | [TFTP e FTP: salvar e restaurar uma configuração](38-backup-de-configuracao-tftp-ftp/) | - | 4.9 |
+| 51 | [Chamadas a uma API REST e JSON de um PC para o Network Controller](51-api-rest-e-json-com-network-controller/) | - | 6.5, 6.7 |
 
 ## Mais laboratórios
 

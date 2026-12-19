@@ -26,7 +26,7 @@ One DHCP server two routers away serves two LANs, because R1 forwards each PC's 
 | [`dhcp-relay-ip-helper-solution.pkt`](dhcp-relay-ip-helper-solution.pkt) | The finished lab |
 | [`dhcp-relay-ip-helper-broken.pkt`](dhcp-relay-ip-helper-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 
-Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-16: every check below passed there, and every planted fault showed its symptom.
+Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-18: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
 

@@ -26,7 +26,7 @@ A matriz de um banco e duas agências a partir de um só /24: VLSM, router-on-a-
 | [`project-bank-head-office-branches-solution.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-solution.pkt) | O laboratório pronto |
 | [`project-bank-head-office-branches-broken.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-broken.pkt) | O laboratório pronto com 4 falhas plantadas para achar e corrigir |
 
-Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-16: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
+Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-18: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
 ## Dispositivos
 

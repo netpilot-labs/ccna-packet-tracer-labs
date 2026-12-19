@@ -107,6 +107,6 @@ mac address-table aging-time 600
 
 ---
 
-[← Anterior](../36-snmp-e-syslog/) · [Todos os laboratórios do CCNA](../README.md) · [Próximo →](../06-tcp-udp-modo-simulacao-web-dns/)
+[← Anterior](../50-redes-baseadas-em-controladora-network-controller/) · [Todos os laboratórios do CCNA](../README.md) · [Próximo →](../06-tcp-udp-modo-simulacao-web-dns/)
 
 Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20how%20a%20switch%20learns%20MAC%20addresses.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20PC1%20and%20PC2%20on%20SW1%20F0%2F1%20and%20F0%2F2%2C%20PC3%20and%20PC4%20on%20SW2%20F0%2F1%20and%20F0%2F2%2C%20addresses%20192.168.1.11%20to%20192.168.1.14%20in%20192.168.1.0%2F24.%20Both%20switches%20have%20mac%20address-table%20aging-time%20600.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=03-switching-mac-address-table).

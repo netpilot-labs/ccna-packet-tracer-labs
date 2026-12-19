@@ -26,7 +26,7 @@ Un WLC-2504 maneja dos puntos de acceso ligeros con una WLAN de personal en WPA2
 | [`wlc-lightweight-aps-wlan-gui-solution.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-solution.pkt) | El laboratorio terminado |
 | [`wlc-lightweight-aps-wlan-gui-broken.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 
-Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-16: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
+Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-18: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
 ## Dispositivos
 

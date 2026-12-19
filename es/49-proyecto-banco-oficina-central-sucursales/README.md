@@ -26,7 +26,7 @@ La oficina central de un banco y dos sucursales desde un solo /24: VLSM, router-
 | [`project-bank-head-office-branches-solution.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-solution.pkt) | El laboratorio terminado |
 | [`project-bank-head-office-branches-broken.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-broken.pkt) | El laboratorio terminado con 4 fallas plantadas para encontrar y corregir |
 
-Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-16: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
+Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-18: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
 ## Dispositivos
 

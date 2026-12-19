@@ -2,6 +2,14 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-18: v1.1, labs 50 and 51, and 14 labs laid out again
+
+All 55 labs are live, each with a start file, the solution and a broken file, checked in Packet Tracer 9.0.1.
+
+- Lab 50, controller-based networking with the Packet Tracer Network Controller: two saved Python scripts on PC-ADMIN add the device login, start a CDP discovery and list R1, SW1 and SW2 as Managed. The broken file has the controller on the wrong address and SW2's management interface shut.
+- Lab 51, REST API calls and JSON from a PC to the controller: four saved Python scripts get a ticket, start a discovery, list the devices and read one value from the JSON. The broken file has three one-word faults in the scripts.
+- Labs 05, 15, 19, 20, 21, 27, 28, 29, 34, 37, 42, 48, 49 and 56: the devices are placed again so the cables run clear of the names, with new files and a new topology picture. The configs did not change. Lab 29 now fits one window.
+
 ## 2026-12-16: lab 19, the step that gives LAP2 its new address
 
 No `.pkt` file changed.

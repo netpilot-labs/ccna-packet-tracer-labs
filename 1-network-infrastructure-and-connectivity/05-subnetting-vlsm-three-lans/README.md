@@ -26,7 +26,7 @@ One /24 split three ways with VLSM, biggest LAN first: 100, 50 and 20 hosts on o
 | [`subnetting-vlsm-three-lans-solution.pkt`](subnetting-vlsm-three-lans-solution.pkt) | The finished lab |
 | [`subnetting-vlsm-three-lans-broken.pkt`](subnetting-vlsm-three-lans-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 
-Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
+Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-18: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
 

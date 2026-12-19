@@ -26,7 +26,7 @@ R1 sorts traffic into voice and web, marks each with its own DSCP value and give
 | [`qos-classification-marking-solution.pkt`](qos-classification-marking-solution.pkt) | The finished lab |
 | [`qos-classification-marking-broken.pkt`](qos-classification-marking-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 
-Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-16: every check below passed there, and every planted fault showed its symptom.
+Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-18: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
 

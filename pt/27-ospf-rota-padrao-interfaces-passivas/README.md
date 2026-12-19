@@ -26,7 +26,7 @@ Um roteador de borda passa para o OSPF a sua rota padrão para o ISP, as interfa
 | [`ospf-default-route-passive-interfaces-solution.pkt`](../../3-ip-routing/27-ospf-default-route-passive-interfaces/ospf-default-route-passive-interfaces-solution.pkt) | O laboratório pronto |
 | [`ospf-default-route-passive-interfaces-broken.pkt`](../../3-ip-routing/27-ospf-default-route-passive-interfaces/ospf-default-route-passive-interfaces-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 
-Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-16: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
+Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-18: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
 ## Dispositivos
 

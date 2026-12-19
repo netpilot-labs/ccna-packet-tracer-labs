@@ -4,8 +4,6 @@
 
 ![Área de trabalho do Packet Tracer do laboratório: ISP, HQ, BR1, BR2, SW-HQ, SW-BR1, SW-BR2, SRV-HQ, PC-HQ1, PC-HQ2, PC-BR1A, PC-BR1B, PC-BR2A, PC-BR2B](../../3-ip-routing/29-project-three-site-ospf-nat-acl-ssh/images/topology.png)
 
-![Área de trabalho do Packet Tracer do laboratório: ISP, HQ, BR1, BR2, SW-HQ, SW-BR1, SW-BR2, SRV-HQ, PC-HQ1, PC-HQ2, PC-BR1A, PC-BR1B, PC-BR2A, PC-BR2B](../../3-ip-routing/29-project-three-site-ospf-nat-acl-ssh/images/topology-b.png)
-
 Três sites com ISR 4331 num triângulo OSPF com um plano VLSM, PAT para um ISP por um enlace serial, uma ACL padrão e uma estendida, e gerência só por SSH com syslog e NTP.
 
 **Seção:** 3. Roteamento IP · **Nível:** ⭐⭐⭐ · **Tempo:** uns 90 minutos
@@ -28,7 +26,7 @@ Três sites com ISR 4331 num triângulo OSPF com um plano VLSM, PAT para um ISP 
 | [`project-three-site-ospf-nat-acl-ssh-solution.pkt`](../../3-ip-routing/29-project-three-site-ospf-nat-acl-ssh/project-three-site-ospf-nat-acl-ssh-solution.pkt) | O laboratório pronto |
 | [`project-three-site-ospf-nat-acl-ssh-broken.pkt`](../../3-ip-routing/29-project-three-site-ospf-nat-acl-ssh/project-three-site-ospf-nat-acl-ssh-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 
-Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-16: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
+Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-18: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
 ## Dispositivos
 

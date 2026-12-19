@@ -26,7 +26,7 @@ Uma WLC-2504 controla dois access points lightweight com uma WLAN de funcionári
 | [`wlc-lightweight-aps-wlan-gui-solution.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-solution.pkt) | O laboratório pronto |
 | [`wlc-lightweight-aps-wlan-gui-broken.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 
-Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-16: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
+Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-18: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
 ## Dispositivos
 

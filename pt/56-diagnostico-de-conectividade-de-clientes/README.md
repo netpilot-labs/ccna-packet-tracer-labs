@@ -26,7 +26,7 @@ Três clientes que devem abrir a mesma página web pelo nome: um PC com DHCP, um
 | [`client-connectivity-troubleshooting-solution.pkt`](../../1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/client-connectivity-troubleshooting-solution.pkt) | O laboratório pronto |
 | [`client-connectivity-troubleshooting-broken.pkt`](../../1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/client-connectivity-troubleshooting-broken.pkt) | O laboratório pronto com 4 falhas plantadas para achar e corrigir |
 
-Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-15: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
+Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-18: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
 ## Dispositivos
 

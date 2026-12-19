@@ -26,7 +26,7 @@ In the web GUI of a WLC-2504 you create one WLAN with WPA2-PSK, tie it to the st
 | [`wlan-wpa2-psk-gui-solution.pkt`](wlan-wpa2-psk-gui-solution.pkt) | The finished lab |
 | [`wlan-wpa2-psk-gui-broken.pkt`](wlan-wpa2-psk-gui-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 
-Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-16: every check below passed there, and every planted fault showed its symptom.
+Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-18: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
 

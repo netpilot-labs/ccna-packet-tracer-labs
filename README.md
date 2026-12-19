@@ -11,10 +11,9 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-**[Download all 53 labs in one zip](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases/latest/download/ccna-packet-tracer-labs.zip)**, or open one lab below and take its files there.
+**[Download all 55 labs in one zip](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases/latest/download/ccna-packet-tracer-labs.zip)**, or open one lab below and take its files there.
 
-Live now: 53 of 55 labs. The rest are published as they pass. Watch or star the repository to hear
-when new ones land.
+All 55 labs are live. Watch or star the repository to hear when one changes.
 
 ## CCNA v2.0 troubleshooting labs
 
@@ -124,7 +123,7 @@ Every other lab has a broken file too.
 | # | Lab | v2.0 topics | v1.1 topics | Level | Time | Course day |
 |---|---|---|---|---|---|---|
 | 36 | [SNMP and syslog: what the network tells you](5-ai-and-network-operations/36-snmp-and-syslog/) | 5.4, 5.6 | 4.4, 4.5 | ⭐⭐ | 30 min | 40, 41 |
-| 50 | Controller-based networking with the Packet Tracer network controller (coming) | 5.3 | 6.2, 6.3 | ⭐⭐ | 35 min | 62 |
+| 50 | [Controller-based networking with the Packet Tracer network controller](5-ai-and-network-operations/50-network-controller-sdn/) | 5.3 | 6.2, 6.3 | ⭐⭐ | 35 min | 62 |
 | Guide | [AI prompts for network operations](5-ai-and-network-operations/ai-prompts-for-network-operations/) | 5.1, 5.2 | 6.4 | - | - | - |
 
 
@@ -139,7 +138,7 @@ The v2.0 topics do not name these, and the labs above still build on them. All a
 | 32 | [NTP: a server, clients and checking the clock](foundations/32-ntp-client-server/) | - | 4.2 | ⭐ | 20 min | 37 |
 | 37 | [QoS: classify and mark voice traffic](foundations/37-qos-classification-marking/) | - | 4.7 | ⭐⭐⭐ | 40 min | 46, 47 |
 | 38 | [TFTP and FTP: back up and restore a configuration](foundations/38-tftp-ftp-config-backup/) | - | 4.9 | ⭐ | 25 min | 43 |
-| 51 | REST API calls and JSON from a PC to the network controller (coming) | - | 6.5, 6.7 | ⭐⭐⭐ | 40 min | 60, 61 |
+| 51 | [REST API calls and JSON from a PC to the network controller](foundations/51-rest-api-json-network-controller/) | - | 6.5, 6.7 | ⭐⭐⭐ | 40 min | 60, 61 |
 
 "Course day" matches each lab to the days of Jeremy's IT Lab free CCNA course ([playlist](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ)), so you can do
 the lab after the video. The topic columns use the numbers of Cisco's published exam lists ([v2.0](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf),

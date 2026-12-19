@@ -26,7 +26,7 @@ Tres switches 2960 en bucle usan Rapid PVST+ con un puente raíz distinto por VL
 | [`rapid-pvst-root-bridge-portfast-bpdu-guard-solution.pkt`](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/rapid-pvst-root-bridge-portfast-bpdu-guard-solution.pkt) | El laboratorio terminado |
 | [`rapid-pvst-root-bridge-portfast-bpdu-guard-broken.pkt`](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/rapid-pvst-root-bridge-portfast-bpdu-guard-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 
-Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
+Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-18: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
 ## Dispositivos
 
