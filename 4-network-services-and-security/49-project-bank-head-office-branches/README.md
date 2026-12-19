@@ -26,7 +26,7 @@ A bank head office and two branches from one /24: VLSM, router-on-a-stick, OSPF 
 | [`project-bank-head-office-branches-solution.pkt`](project-bank-head-office-branches-solution.pkt) | The finished lab |
 | [`project-bank-head-office-branches-broken.pkt`](project-bank-head-office-branches-broken.pkt) | The finished lab with 4 planted faults to find and fix |
 
-Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-16: every check below passed there, and every planted fault showed its symptom.
+Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-18: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
 

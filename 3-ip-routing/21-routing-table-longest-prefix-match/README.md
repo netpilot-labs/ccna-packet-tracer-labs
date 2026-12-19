@@ -26,7 +26,7 @@ Three 2911 routers where one destination matches two routes: an OSPF /24 through
 | [`routing-table-longest-prefix-match-solution.pkt`](routing-table-longest-prefix-match-solution.pkt) | The finished lab |
 | [`routing-table-longest-prefix-match-broken.pkt`](routing-table-longest-prefix-match-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 
-Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-16: every check below passed there, and every planted fault showed its symptom.
+Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-18: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
 

@@ -4,8 +4,6 @@ English · [Español](../../es/29-proyecto-tres-sedes-ospf-nat-acl-ssh/) · [Por
 
 ![Packet Tracer workspace of the lab: ISP, HQ, BR1, BR2, SW-HQ, SW-BR1, SW-BR2, SRV-HQ, PC-HQ1, PC-HQ2, PC-BR1A, PC-BR1B, PC-BR2A, PC-BR2B](images/topology.png)
 
-![Packet Tracer workspace of the lab: ISP, HQ, BR1, BR2, SW-HQ, SW-BR1, SW-BR2, SRV-HQ, PC-HQ1, PC-HQ2, PC-BR1A, PC-BR1B, PC-BR2A, PC-BR2B](images/topology-b.png)
-
 Three ISR 4331 sites in an OSPF triangle with a VLSM plan, PAT to an ISP over a serial link, a standard and an extended ACL, and SSH-only management with syslog and NTP.
 
 **Section:** 3. IP Routing · **Level:** ⭐⭐⭐ · **Time:** about 90 minutes
@@ -28,7 +26,7 @@ Three ISR 4331 sites in an OSPF triangle with a VLSM plan, PAT to an ISP over a 
 | [`project-three-site-ospf-nat-acl-ssh-solution.pkt`](project-three-site-ospf-nat-acl-ssh-solution.pkt) | The finished lab |
 | [`project-three-site-ospf-nat-acl-ssh-broken.pkt`](project-three-site-ospf-nat-acl-ssh-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 
-Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-16: every check below passed there, and every planted fault showed its symptom.
+Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-18: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
 

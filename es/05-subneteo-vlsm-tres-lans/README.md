@@ -26,7 +26,7 @@ Una /24 dividida en tres con VLSM, empezando por la LAN más grande: 100, 50 y 2
 | [`subnetting-vlsm-three-lans-solution.pkt`](../../1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/subnetting-vlsm-three-lans-solution.pkt) | El laboratorio terminado |
 | [`subnetting-vlsm-three-lans-broken.pkt`](../../1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/subnetting-vlsm-three-lans-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 
-Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
+Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-18: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
 ## Dispositivos
 

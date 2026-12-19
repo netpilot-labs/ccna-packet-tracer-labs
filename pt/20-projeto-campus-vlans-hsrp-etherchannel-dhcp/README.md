@@ -26,7 +26,7 @@ Um campus com dois cores: trunks EtherChannel LACP para cada switch de acesso, g
 | [`project-campus-vlans-hsrp-etherchannel-dhcp-solution.pkt`](../../2-switching-and-network-access/20-project-campus-vlans-hsrp-etherchannel-dhcp/project-campus-vlans-hsrp-etherchannel-dhcp-solution.pkt) | O laboratório pronto |
 | [`project-campus-vlans-hsrp-etherchannel-dhcp-broken.pkt`](../../2-switching-and-network-access/20-project-campus-vlans-hsrp-etherchannel-dhcp/project-campus-vlans-hsrp-etherchannel-dhcp-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 
-Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-15: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
+Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-18: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
 ## Dispositivos
 

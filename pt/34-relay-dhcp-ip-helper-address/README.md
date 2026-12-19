@@ -26,7 +26,7 @@ Um servidor DHCP a dois roteadores de distância atende duas LANs, porque o R1 e
 | [`dhcp-relay-ip-helper-solution.pkt`](../../1-network-infrastructure-and-connectivity/34-dhcp-relay-ip-helper/dhcp-relay-ip-helper-solution.pkt) | O laboratório pronto |
 | [`dhcp-relay-ip-helper-broken.pkt`](../../1-network-infrastructure-and-connectivity/34-dhcp-relay-ip-helper/dhcp-relay-ip-helper-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 
-Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-16: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
+Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-18: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
 ## Dispositivos
 

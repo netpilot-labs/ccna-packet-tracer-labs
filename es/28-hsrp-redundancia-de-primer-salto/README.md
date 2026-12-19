@@ -26,7 +26,7 @@ Dos routers 2911 comparten la dirección de la puerta de enlace de la LAN con HS
 | [`hsrp-first-hop-redundancy-solution.pkt`](../../3-ip-routing/28-hsrp-first-hop-redundancy/hsrp-first-hop-redundancy-solution.pkt) | El laboratorio terminado |
 | [`hsrp-first-hop-redundancy-broken.pkt`](../../3-ip-routing/28-hsrp-first-hop-redundancy/hsrp-first-hop-redundancy-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 
-Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-16: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
+Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-18: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
 ## Dispositivos
 

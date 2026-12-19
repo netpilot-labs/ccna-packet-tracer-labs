@@ -26,7 +26,7 @@ Two 2911 routers share the LAN's gateway address with HSRP, so the PCs keep reac
 | [`hsrp-first-hop-redundancy-solution.pkt`](hsrp-first-hop-redundancy-solution.pkt) | The finished lab |
 | [`hsrp-first-hop-redundancy-broken.pkt`](hsrp-first-hop-redundancy-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 
-Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-16: every check below passed there, and every planted fault showed its symptom.
+Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-18: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
 

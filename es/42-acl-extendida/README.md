@@ -26,7 +26,7 @@ Dos ACL extendidas con nombre en un router: el personal pierde solo el FTP a un 
 | [`extended-acl-solution.pkt`](../../4-network-services-and-security/42-extended-acl/extended-acl-solution.pkt) | El laboratorio terminado |
 | [`extended-acl-broken.pkt`](../../4-network-services-and-security/42-extended-acl/extended-acl-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 
-Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-16: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
+Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-18: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
 ## Dispositivos
 

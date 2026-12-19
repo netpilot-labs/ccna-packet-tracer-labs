@@ -26,7 +26,7 @@ Três roteadores 2911 em que um destino casa com duas rotas: uma /24 do OSPF pel
 | [`routing-table-longest-prefix-match-solution.pkt`](../../3-ip-routing/21-routing-table-longest-prefix-match/routing-table-longest-prefix-match-solution.pkt) | O laboratório pronto |
 | [`routing-table-longest-prefix-match-broken.pkt`](../../3-ip-routing/21-routing-table-longest-prefix-match/routing-table-longest-prefix-match-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 
-Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-16: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
+Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-18: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
 ## Dispositivos
 
