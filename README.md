@@ -2,6 +2,22 @@
 
 English · [Español](es/) · [Português](pt/)
 
+## Free CCNA course: watch, lab, quiz
+
+These labs are the home of a **[free CCNA 200-301 v2.0 course](course/README.md)**: 45 lessons in the order of the
+five exam domains, each with a video on the [NetPilot YouTube channel](https://www.youtube.com/@NetPilotio), the
+Packet Tracer lab to do yourself, a broken copy to troubleshoot and a five-question quiz. For anyone starting the CCNA,
+from zero to exam day.
+
+1. **Watch** the lesson video, linked on each [lesson page](course/README.md).
+2. **Open the lab**: do the start file, then fix the broken file.
+3. **Take the quiz** on the lesson page.
+4. **Tick it off** in your copy of the [progress checklist](PROGRESS.md), and keep your work in a [portfolio](PORTFOLIO.md).
+
+Questions and study partners: the [study group](https://github.com/netpilot-labs/ccna-packet-tracer-labs/discussions).
+
+## The labs at a glance
+
 Free Cisco Packet Tracer labs for the new CCNA exam, 200-301 v2.0 (CCNA 2.0), grouped by its five domains. Each lab has
 three files: a **start** file (cabled, nothing configured), the **solution**, and a **broken** version with planted
 faults to troubleshoot. Every file is opened and checked in real Packet Tracer before it is published, and each lab
