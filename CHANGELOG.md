@@ -6,8 +6,14 @@ Newest first. Each entry names the labs added or changed and the Packet Tracer v
 
 All 55 labs are live. Solutions and broken files did not change.
 
-- Labs 01, 04, 05, 07, 09, 12, 14, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36, 39, 40, 41, 42, 44, 46, 47, 49, 50, 52, 54 and 56: new start files. Every router port now starts administratively down, as on a real router with no config, so `no shutdown` is the step that brings it up. Before, a router port came up as soon as the file opened.
+- Labs 01, 04, 05, 07, 09, 12, 14, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36, 39, 40, 41, 42, 44, 46, 47, 49, 50, 51, 52, 54 and 56: new start files. Every router port now starts administratively down, as on a real router with no config, so `no shutdown` is the step that brings it up. Before, a router port came up as soon as the file opened.
 - Labs 01 and 51, whose tasks set the hostname: the start file has no hostnames, so R1 opens at `Router>`. Every other start file keeps its device names, and its page now says "placed, named and cabled, nothing else configured".
+
+## 2026-12-20: labs 05, 29, 34, 35, 42 and 49 laid out to fit one window
+
+All 55 labs are live. No config changed, so no check or fault was run again.
+
+- Labs 05, 29, 34, 35, 42 and 49: the devices are placed again so every device and its name fit a Packet Tracer window 1360 points wide at the default zoom. Some devices used to sit off the right edge until you scrolled. Where a switch has a PC or server cabled straight beside it, they now sit side by side on one row. Same places in the start, solution and broken files, each cable still clear of every name, and lab 35's shaded areas are dropped, as in the other relaid labs. New files and new topology pictures.
 
 ## 2026-12-20: lab 12 laid out again, and the same areas in every lab's three files
 
