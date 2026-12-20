@@ -22,7 +22,7 @@ Dois roteadores 2911 ligados por dois enlaces: as rotas estáticas usam o princi
 
 | Arquivo | O que é |
 |---|---|
-| [`floating-static-route-backup-link-start.pkt`](../../3-ip-routing/23-floating-static-route-backup-link/floating-static-route-backup-link-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`floating-static-route-backup-link-start.pkt`](../../3-ip-routing/23-floating-static-route-backup-link/floating-static-route-backup-link-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`floating-static-route-backup-link-solution.pkt`](../../3-ip-routing/23-floating-static-route-backup-link/floating-static-route-backup-link-solution.pkt) | O laboratório pronto |
 | [`floating-static-route-backup-link-broken.pkt`](../../3-ip-routing/23-floating-static-route-backup-link/floating-static-route-backup-link-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

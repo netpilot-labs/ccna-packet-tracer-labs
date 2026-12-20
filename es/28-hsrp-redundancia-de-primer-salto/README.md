@@ -22,7 +22,7 @@ Dos routers 2911 comparten la dirección de la puerta de enlace de la LAN con HS
 
 | Archivo | Qué es |
 |---|---|
-| [`hsrp-first-hop-redundancy-start.pkt`](../../3-ip-routing/28-hsrp-first-hop-redundancy/hsrp-first-hop-redundancy-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`hsrp-first-hop-redundancy-start.pkt`](../../3-ip-routing/28-hsrp-first-hop-redundancy/hsrp-first-hop-redundancy-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`hsrp-first-hop-redundancy-solution.pkt`](../../3-ip-routing/28-hsrp-first-hop-redundancy/hsrp-first-hop-redundancy-solution.pkt) | El laboratorio terminado |
 | [`hsrp-first-hop-redundancy-broken.pkt`](../../3-ip-routing/28-hsrp-first-hop-redundancy/hsrp-first-hop-redundancy-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

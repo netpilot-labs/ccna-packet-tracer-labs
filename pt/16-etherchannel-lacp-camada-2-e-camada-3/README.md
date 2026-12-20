@@ -22,7 +22,7 @@ Um EtherChannel LACP de camada 2 em trunk liga um 2960 a um 3560, e um EtherChan
 
 | Arquivo | O que é |
 |---|---|
-| [`etherchannel-lacp-layer-2-layer-3-start.pkt`](../../2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/etherchannel-lacp-layer-2-layer-3-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`etherchannel-lacp-layer-2-layer-3-start.pkt`](../../2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/etherchannel-lacp-layer-2-layer-3-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`etherchannel-lacp-layer-2-layer-3-solution.pkt`](../../2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/etherchannel-lacp-layer-2-layer-3-solution.pkt) | O laboratório pronto |
 | [`etherchannel-lacp-layer-2-layer-3-broken.pkt`](../../2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/etherchannel-lacp-layer-2-layer-3-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

@@ -22,7 +22,7 @@ Two named extended ACLs on one router: staff lose only FTP to one server, guests
 
 | File | What it is |
 |---|---|
-| [`extended-acl-start.pkt`](extended-acl-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`extended-acl-start.pkt`](extended-acl-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`extended-acl-solution.pkt`](extended-acl-solution.pkt) | The finished lab |
 | [`extended-acl-broken.pkt`](extended-acl-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

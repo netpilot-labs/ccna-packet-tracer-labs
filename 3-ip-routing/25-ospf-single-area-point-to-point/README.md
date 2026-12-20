@@ -22,7 +22,7 @@ Three 2911 routers in a line run single-area OSPF with point-to-point links betw
 
 | File | What it is |
 |---|---|
-| [`ospf-single-area-point-to-point-start.pkt`](ospf-single-area-point-to-point-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`ospf-single-area-point-to-point-start.pkt`](ospf-single-area-point-to-point-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`ospf-single-area-point-to-point-solution.pkt`](ospf-single-area-point-to-point-solution.pkt) | The finished lab |
 | [`ospf-single-area-point-to-point-broken.pkt`](ospf-single-area-point-to-point-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

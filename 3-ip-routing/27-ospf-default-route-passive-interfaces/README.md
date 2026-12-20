@@ -22,7 +22,7 @@ An edge router hands its default route to the ISP into OSPF, the LAN interfaces 
 
 | File | What it is |
 |---|---|
-| [`ospf-default-route-passive-interfaces-start.pkt`](ospf-default-route-passive-interfaces-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`ospf-default-route-passive-interfaces-start.pkt`](ospf-default-route-passive-interfaces-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`ospf-default-route-passive-interfaces-solution.pkt`](ospf-default-route-passive-interfaces-solution.pkt) | The finished lab |
 | [`ospf-default-route-passive-interfaces-broken.pkt`](ospf-default-route-passive-interfaces-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

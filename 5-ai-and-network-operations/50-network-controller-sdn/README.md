@@ -22,7 +22,7 @@ A router and two switches, managed from one place. You give them a login, point 
 
 | File | What it is |
 |---|---|
-| [`network-controller-sdn-start.pkt`](network-controller-sdn-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`network-controller-sdn-start.pkt`](network-controller-sdn-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`network-controller-sdn-solution.pkt`](network-controller-sdn-solution.pkt) | The finished lab |
 | [`network-controller-sdn-broken.pkt`](network-controller-sdn-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

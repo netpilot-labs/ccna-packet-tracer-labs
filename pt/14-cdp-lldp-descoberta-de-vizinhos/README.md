@@ -22,7 +22,7 @@ Dois roteadores, dois switches e um PC numa sub-rede, mapeados pela linha de com
 
 | Arquivo | O que é |
 |---|---|
-| [`cdp-lldp-neighbor-discovery-start.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`cdp-lldp-neighbor-discovery-start.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`cdp-lldp-neighbor-discovery-solution.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-solution.pkt) | O laboratório pronto |
 | [`cdp-lldp-neighbor-discovery-broken.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 

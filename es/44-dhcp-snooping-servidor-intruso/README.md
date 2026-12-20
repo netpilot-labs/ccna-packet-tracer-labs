@@ -22,7 +22,7 @@ Un servidor intruso en la LAN se ofrece como puerta de enlace. DHCP snooping en 
 
 | Archivo | Qué es |
 |---|---|
-| [`dhcp-snooping-start.pkt`](../../4-network-services-and-security/44-dhcp-snooping/dhcp-snooping-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`dhcp-snooping-start.pkt`](../../4-network-services-and-security/44-dhcp-snooping/dhcp-snooping-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`dhcp-snooping-solution.pkt`](../../4-network-services-and-security/44-dhcp-snooping/dhcp-snooping-solution.pkt) | El laboratorio terminado |
 | [`dhcp-snooping-broken.pkt`](../../4-network-services-and-security/44-dhcp-snooping/dhcp-snooping-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

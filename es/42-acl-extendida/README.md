@@ -22,7 +22,7 @@ Dos ACL extendidas con nombre en un router: el personal pierde solo el FTP a un 
 
 | Archivo | Qué es |
 |---|---|
-| [`extended-acl-start.pkt`](../../4-network-services-and-security/42-extended-acl/extended-acl-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`extended-acl-start.pkt`](../../4-network-services-and-security/42-extended-acl/extended-acl-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`extended-acl-solution.pkt`](../../4-network-services-and-security/42-extended-acl/extended-acl-solution.pkt) | El laboratorio terminado |
 | [`extended-acl-broken.pkt`](../../4-network-services-and-security/42-extended-acl/extended-acl-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 

@@ -22,7 +22,7 @@ La oficina central de un banco y dos sucursales desde un solo /24: VLSM, router-
 
 | Archivo | Qué es |
 |---|---|
-| [`project-bank-head-office-branches-start.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`project-bank-head-office-branches-start.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`project-bank-head-office-branches-solution.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-solution.pkt) | El laboratorio terminado |
 | [`project-bank-head-office-branches-broken.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-broken.pkt) | El laboratorio terminado con 4 fallas plantadas para encontrar y corregir |
 

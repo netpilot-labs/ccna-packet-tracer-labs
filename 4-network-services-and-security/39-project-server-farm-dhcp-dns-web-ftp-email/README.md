@@ -22,7 +22,7 @@ Two user LANs get everything from a third: five servers for DHCP, DNS, web, FTP 
 
 | File | What it is |
 |---|---|
-| [`project-server-farm-dhcp-dns-web-ftp-email-start.pkt`](project-server-farm-dhcp-dns-web-ftp-email-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`project-server-farm-dhcp-dns-web-ftp-email-start.pkt`](project-server-farm-dhcp-dns-web-ftp-email-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`project-server-farm-dhcp-dns-web-ftp-email-solution.pkt`](project-server-farm-dhcp-dns-web-ftp-email-solution.pkt) | The finished lab |
 | [`project-server-farm-dhcp-dns-web-ftp-email-broken.pkt`](project-server-farm-dhcp-dns-web-ftp-email-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

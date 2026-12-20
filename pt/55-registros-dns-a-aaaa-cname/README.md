@@ -22,7 +22,7 @@ Um servidor web responde por IPv4, por IPv6 e com um segundo nome, e três regis
 
 | Arquivo | O que é |
 |---|---|
-| [`dns-records-a-aaaa-cname-start.pkt`](../../4-network-services-and-security/55-dns-records-a-aaaa-cname/dns-records-a-aaaa-cname-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`dns-records-a-aaaa-cname-start.pkt`](../../4-network-services-and-security/55-dns-records-a-aaaa-cname/dns-records-a-aaaa-cname-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`dns-records-a-aaaa-cname-solution.pkt`](../../4-network-services-and-security/55-dns-records-a-aaaa-cname/dns-records-a-aaaa-cname-solution.pkt) | O laboratório pronto |
 | [`dns-records-a-aaaa-cname-broken.pkt`](../../4-network-services-and-security/55-dns-records-a-aaaa-cname/dns-records-a-aaaa-cname-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 

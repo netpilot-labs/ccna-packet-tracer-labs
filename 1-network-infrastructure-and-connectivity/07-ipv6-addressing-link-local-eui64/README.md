@@ -22,7 +22,7 @@ One router, two IPv6 LANs: a global, a unique local and a link-local address on 
 
 | File | What it is |
 |---|---|
-| [`ipv6-addressing-link-local-eui64-start.pkt`](ipv6-addressing-link-local-eui64-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`ipv6-addressing-link-local-eui64-start.pkt`](ipv6-addressing-link-local-eui64-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`ipv6-addressing-link-local-eui64-solution.pkt`](ipv6-addressing-link-local-eui64-solution.pkt) | The finished lab |
 | [`ipv6-addressing-link-local-eui64-broken.pkt`](ipv6-addressing-link-local-eui64-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

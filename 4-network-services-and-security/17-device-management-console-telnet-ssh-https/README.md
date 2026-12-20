@@ -22,7 +22,7 @@ A 1941 router and a 2960 switch managed from an admin PC: a console password, SS
 
 | File | What it is |
 |---|---|
-| [`device-management-console-telnet-ssh-https-start.pkt`](device-management-console-telnet-ssh-https-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`device-management-console-telnet-ssh-https-start.pkt`](device-management-console-telnet-ssh-https-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`device-management-console-telnet-ssh-https-solution.pkt`](device-management-console-telnet-ssh-https-solution.pkt) | The finished lab |
 | [`device-management-console-telnet-ssh-https-broken.pkt`](device-management-console-telnet-ssh-https-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

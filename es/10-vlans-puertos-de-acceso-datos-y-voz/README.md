@@ -22,7 +22,7 @@ Un switch 2960 separa cuatro PCs en dos VLANs, con una VLAN de voz en cada puert
 
 | Archivo | Qué es |
 |---|---|
-| [`vlans-access-ports-data-voice-start.pkt`](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/vlans-access-ports-data-voice-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`vlans-access-ports-data-voice-start.pkt`](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/vlans-access-ports-data-voice-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`vlans-access-ports-data-voice-solution.pkt`](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/vlans-access-ports-data-voice-solution.pkt) | El laboratorio terminado |
 | [`vlans-access-ports-data-voice-broken.pkt`](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/vlans-access-ports-data-voice-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 

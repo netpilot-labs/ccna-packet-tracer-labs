@@ -22,7 +22,7 @@ Dois roteadores 2911 montam um túnel IPsec por um ISP que não conhece nenhuma 
 
 | Arquivo | O que é |
 |---|---|
-| [`site-to-site-ipsec-vpn-start.pkt`](../../4-network-services-and-security/47-site-to-site-ipsec-vpn/site-to-site-ipsec-vpn-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`site-to-site-ipsec-vpn-start.pkt`](../../4-network-services-and-security/47-site-to-site-ipsec-vpn/site-to-site-ipsec-vpn-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`site-to-site-ipsec-vpn-solution.pkt`](../../4-network-services-and-security/47-site-to-site-ipsec-vpn/site-to-site-ipsec-vpn-solution.pkt) | O laboratório pronto |
 | [`site-to-site-ipsec-vpn-broken.pkt`](../../4-network-services-and-security/47-site-to-site-ipsec-vpn/site-to-site-ipsec-vpn-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

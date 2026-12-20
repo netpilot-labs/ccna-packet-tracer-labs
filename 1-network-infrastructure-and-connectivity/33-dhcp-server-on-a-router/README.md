@@ -22,7 +22,7 @@ One router hands out addresses, gateways and DNS to the PCs of two LANs, with th
 
 | File | What it is |
 |---|---|
-| [`dhcp-server-on-a-router-start.pkt`](dhcp-server-on-a-router-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`dhcp-server-on-a-router-start.pkt`](dhcp-server-on-a-router-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`dhcp-server-on-a-router-solution.pkt`](dhcp-server-on-a-router-solution.pkt) | The finished lab |
 | [`dhcp-server-on-a-router-broken.pkt`](dhcp-server-on-a-router-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

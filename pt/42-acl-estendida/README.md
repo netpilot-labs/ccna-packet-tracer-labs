@@ -22,7 +22,7 @@ Duas ACLs estendidas nomeadas em um roteador: a equipe perde só o FTP para um s
 
 | Arquivo | O que é |
 |---|---|
-| [`extended-acl-start.pkt`](../../4-network-services-and-security/42-extended-acl/extended-acl-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`extended-acl-start.pkt`](../../4-network-services-and-security/42-extended-acl/extended-acl-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`extended-acl-solution.pkt`](../../4-network-services-and-security/42-extended-acl/extended-acl-solution.pkt) | O laboratório pronto |
 | [`extended-acl-broken.pkt`](../../4-network-services-and-security/42-extended-acl/extended-acl-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 

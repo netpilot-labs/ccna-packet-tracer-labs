@@ -22,7 +22,7 @@ A bank head office and two branches from one /24: VLSM, router-on-a-stick, OSPF 
 
 | File | What it is |
 |---|---|
-| [`project-bank-head-office-branches-start.pkt`](project-bank-head-office-branches-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`project-bank-head-office-branches-start.pkt`](project-bank-head-office-branches-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`project-bank-head-office-branches-solution.pkt`](project-bank-head-office-branches-solution.pkt) | The finished lab |
 | [`project-bank-head-office-branches-broken.pkt`](project-bank-head-office-branches-broken.pkt) | The finished lab with 4 planted faults to find and fix |
 

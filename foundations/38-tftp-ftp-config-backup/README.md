@@ -22,7 +22,7 @@ Copy a router's and a switch's configuration to a server with TFTP and FTP, then
 
 | File | What it is |
 |---|---|
-| [`tftp-ftp-config-backup-start.pkt`](tftp-ftp-config-backup-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`tftp-ftp-config-backup-start.pkt`](tftp-ftp-config-backup-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`tftp-ftp-config-backup-solution.pkt`](tftp-ftp-config-backup-solution.pkt) | The finished lab |
 | [`tftp-ftp-config-backup-broken.pkt`](tftp-ftp-config-backup-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

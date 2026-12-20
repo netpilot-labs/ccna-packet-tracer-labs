@@ -22,7 +22,7 @@ Un EtherChannel LACP de capa 2 en troncal une un 2960 con un 3560, y un EtherCha
 
 | Archivo | Qué es |
 |---|---|
-| [`etherchannel-lacp-layer-2-layer-3-start.pkt`](../../2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/etherchannel-lacp-layer-2-layer-3-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`etherchannel-lacp-layer-2-layer-3-start.pkt`](../../2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/etherchannel-lacp-layer-2-layer-3-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`etherchannel-lacp-layer-2-layer-3-solution.pkt`](../../2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/etherchannel-lacp-layer-2-layer-3-solution.pkt) | El laboratorio terminado |
 | [`etherchannel-lacp-layer-2-layer-3-broken.pkt`](../../2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/etherchannel-lacp-layer-2-layer-3-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

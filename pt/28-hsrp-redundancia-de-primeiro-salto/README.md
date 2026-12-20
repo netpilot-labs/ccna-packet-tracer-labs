@@ -22,7 +22,7 @@ Dois roteadores 2911 compartilham o endereço do gateway da LAN com HSRP, então
 
 | Arquivo | O que é |
 |---|---|
-| [`hsrp-first-hop-redundancy-start.pkt`](../../3-ip-routing/28-hsrp-first-hop-redundancy/hsrp-first-hop-redundancy-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`hsrp-first-hop-redundancy-start.pkt`](../../3-ip-routing/28-hsrp-first-hop-redundancy/hsrp-first-hop-redundancy-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`hsrp-first-hop-redundancy-solution.pkt`](../../3-ip-routing/28-hsrp-first-hop-redundancy/hsrp-first-hop-redundancy-solution.pkt) | O laboratório pronto |
 | [`hsrp-first-hop-redundancy-broken.pkt`](../../3-ip-routing/28-hsrp-first-hop-redundancy/hsrp-first-hop-redundancy-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

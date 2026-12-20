@@ -22,7 +22,7 @@ Quatro PCs em dois switches: veja a tabela de endereços MAC se encher conforme 
 
 | Arquivo | O que é |
 |---|---|
-| [`switching-mac-address-table-start.pkt`](../../foundations/03-switching-mac-address-table/switching-mac-address-table-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`switching-mac-address-table-start.pkt`](../../foundations/03-switching-mac-address-table/switching-mac-address-table-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`switching-mac-address-table-solution.pkt`](../../foundations/03-switching-mac-address-table/switching-mac-address-table-solution.pkt) | O laboratório pronto |
 | [`switching-mac-address-table-broken.pkt`](../../foundations/03-switching-mac-address-table/switching-mac-address-table-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-20: start files with every router port shut
+
+All 55 labs are live. Solutions and broken files did not change.
+
+- Labs 01, 04, 05, 07, 09, 12, 14, 17, 18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36, 39, 40, 41, 42, 44, 46, 47, 49, 50, 51, 52, 54 and 56: new start files. Every router port now starts administratively down, as on a real router with no config, so `no shutdown` is the step that brings it up. Before, a router port came up as soon as the file opened.
+- Labs 01 and 51, whose tasks set the hostname: the start file has no hostnames, so R1 opens at `Router>`. Every other start file keeps its device names, and its page now says "placed, named and cabled, nothing else configured".
+
 ## 2026-12-20: lab 12 laid out again, and the same areas in every lab's three files
 
 All 55 labs are live. No config changed, so no check or fault was run again.

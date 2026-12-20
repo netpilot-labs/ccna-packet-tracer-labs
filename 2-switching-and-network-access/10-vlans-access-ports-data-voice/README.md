@@ -22,7 +22,7 @@ One 2960 switch splits four PCs into two VLANs, with a voice VLAN on every PC po
 
 | File | What it is |
 |---|---|
-| [`vlans-access-ports-data-voice-start.pkt`](vlans-access-ports-data-voice-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`vlans-access-ports-data-voice-start.pkt`](vlans-access-ports-data-voice-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`vlans-access-ports-data-voice-solution.pkt`](vlans-access-ports-data-voice-solution.pkt) | The finished lab |
 | [`vlans-access-ports-data-voice-broken.pkt`](vlans-access-ports-data-voice-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

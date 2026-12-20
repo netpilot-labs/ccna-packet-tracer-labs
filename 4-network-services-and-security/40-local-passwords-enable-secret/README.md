@@ -22,7 +22,7 @@ A 2911 router and a 2960 switch get the passwords a device can hold by itself: t
 
 | File | What it is |
 |---|---|
-| [`local-passwords-enable-secret-start.pkt`](local-passwords-enable-secret-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`local-passwords-enable-secret-start.pkt`](local-passwords-enable-secret-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`local-passwords-enable-secret-solution.pkt`](local-passwords-enable-secret-solution.pkt) | The finished lab |
 | [`local-passwords-enable-secret-broken.pkt`](local-passwords-enable-secret-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

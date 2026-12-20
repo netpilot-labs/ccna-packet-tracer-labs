@@ -22,7 +22,7 @@ A rogue server on the LAN offers itself as the gateway. DHCP snooping on two 296
 
 | File | What it is |
 |---|---|
-| [`dhcp-snooping-start.pkt`](dhcp-snooping-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`dhcp-snooping-start.pkt`](dhcp-snooping-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`dhcp-snooping-solution.pkt`](dhcp-snooping-solution.pkt) | The finished lab |
 | [`dhcp-snooping-broken.pkt`](dhcp-snooping-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

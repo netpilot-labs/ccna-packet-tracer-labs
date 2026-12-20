@@ -22,7 +22,7 @@ Três sites com ISR 4331 num triângulo OSPF com um plano VLSM, PAT para um ISP 
 
 | Arquivo | O que é |
 |---|---|
-| [`project-three-site-ospf-nat-acl-ssh-start.pkt`](../../3-ip-routing/29-project-three-site-ospf-nat-acl-ssh/project-three-site-ospf-nat-acl-ssh-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`project-three-site-ospf-nat-acl-ssh-start.pkt`](../../3-ip-routing/29-project-three-site-ospf-nat-acl-ssh/project-three-site-ospf-nat-acl-ssh-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`project-three-site-ospf-nat-acl-ssh-solution.pkt`](../../3-ip-routing/29-project-three-site-ospf-nat-acl-ssh/project-three-site-ospf-nat-acl-ssh-solution.pkt) | O laboratório pronto |
 | [`project-three-site-ospf-nat-acl-ssh-broken.pkt`](../../3-ip-routing/29-project-three-site-ospf-nat-acl-ssh/project-three-site-ospf-nat-acl-ssh-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 

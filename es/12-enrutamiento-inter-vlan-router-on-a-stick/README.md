@@ -22,7 +22,7 @@ Un router 2911 enruta entre tres VLANs de un switch 2960 por un solo troncal 802
 
 | Archivo | Qué es |
 |---|---|
-| [`router-on-a-stick-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`router-on-a-stick-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`router-on-a-stick-inter-vlan-routing-solution.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-solution.pkt) | El laboratorio terminado |
 | [`router-on-a-stick-inter-vlan-routing-broken.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 

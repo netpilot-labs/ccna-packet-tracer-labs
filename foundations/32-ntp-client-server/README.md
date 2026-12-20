@@ -22,7 +22,7 @@ A server gives the time to R1 and SW1, and R1 passes it on to R2, one stratum fu
 
 | File | What it is |
 |---|---|
-| [`ntp-client-server-start.pkt`](ntp-client-server-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`ntp-client-server-start.pkt`](ntp-client-server-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`ntp-client-server-solution.pkt`](ntp-client-server-solution.pkt) | The finished lab |
 | [`ntp-client-server-broken.pkt`](ntp-client-server-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

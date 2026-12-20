@@ -22,7 +22,7 @@ Um PC e um servidor em um switch: abra uma página web pelo nome e veja no modo 
 
 | Arquivo | O que é |
 |---|---|
-| [`tcp-udp-web-dns-simulation-start.pkt`](../../foundations/06-tcp-udp-web-dns-simulation/tcp-udp-web-dns-simulation-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`tcp-udp-web-dns-simulation-start.pkt`](../../foundations/06-tcp-udp-web-dns-simulation/tcp-udp-web-dns-simulation-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`tcp-udp-web-dns-simulation-solution.pkt`](../../foundations/06-tcp-udp-web-dns-simulation/tcp-udp-web-dns-simulation-solution.pkt) | O laboratório pronto |
 | [`tcp-udp-web-dns-simulation-broken.pkt`](../../foundations/06-tcp-udp-web-dns-simulation/tcp-udp-web-dns-simulation-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

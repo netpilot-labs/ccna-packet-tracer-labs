@@ -22,7 +22,7 @@ Uma /24 dividida em três com VLSM, começando pela maior LAN: 100, 50 e 20 host
 
 | Arquivo | O que é |
 |---|---|
-| [`subnetting-vlsm-three-lans-start.pkt`](../../1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/subnetting-vlsm-three-lans-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`subnetting-vlsm-three-lans-start.pkt`](../../1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/subnetting-vlsm-three-lans-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`subnetting-vlsm-three-lans-solution.pkt`](../../1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/subnetting-vlsm-three-lans-solution.pkt) | O laboratório pronto |
 | [`subnetting-vlsm-three-lans-broken.pkt`](../../1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/subnetting-vlsm-three-lans-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

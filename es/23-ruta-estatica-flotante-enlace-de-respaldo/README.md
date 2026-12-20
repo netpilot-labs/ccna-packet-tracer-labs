@@ -22,7 +22,7 @@ Dos routers 2911 unidos por dos enlaces: las rutas estáticas usan el principal,
 
 | Archivo | Qué es |
 |---|---|
-| [`floating-static-route-backup-link-start.pkt`](../../3-ip-routing/23-floating-static-route-backup-link/floating-static-route-backup-link-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`floating-static-route-backup-link-start.pkt`](../../3-ip-routing/23-floating-static-route-backup-link/floating-static-route-backup-link-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`floating-static-route-backup-link-solution.pkt`](../../3-ip-routing/23-floating-static-route-backup-link/floating-static-route-backup-link-solution.pkt) | El laboratorio terminado |
 | [`floating-static-route-backup-link-broken.pkt`](../../3-ip-routing/23-floating-static-route-backup-link/floating-static-route-backup-link-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

@@ -22,7 +22,7 @@ Um roteador de borda passa para o OSPF a sua rota padrão para o ISP, as interfa
 
 | Arquivo | O que é |
 |---|---|
-| [`ospf-default-route-passive-interfaces-start.pkt`](../../3-ip-routing/27-ospf-default-route-passive-interfaces/ospf-default-route-passive-interfaces-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`ospf-default-route-passive-interfaces-start.pkt`](../../3-ip-routing/27-ospf-default-route-passive-interfaces/ospf-default-route-passive-interfaces-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`ospf-default-route-passive-interfaces-solution.pkt`](../../3-ip-routing/27-ospf-default-route-passive-interfaces/ospf-default-route-passive-interfaces-solution.pkt) | O laboratório pronto |
 | [`ospf-default-route-passive-interfaces-broken.pkt`](../../3-ip-routing/27-ospf-default-route-passive-interfaces/ospf-default-route-passive-interfaces-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

@@ -22,7 +22,7 @@ Dos routers 2911 crean un túnel IPsec a través de un ISP que no conoce ninguna
 
 | Archivo | Qué es |
 |---|---|
-| [`site-to-site-ipsec-vpn-start.pkt`](../../4-network-services-and-security/47-site-to-site-ipsec-vpn/site-to-site-ipsec-vpn-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`site-to-site-ipsec-vpn-start.pkt`](../../4-network-services-and-security/47-site-to-site-ipsec-vpn/site-to-site-ipsec-vpn-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`site-to-site-ipsec-vpn-solution.pkt`](../../4-network-services-and-security/47-site-to-site-ipsec-vpn/site-to-site-ipsec-vpn-solution.pkt) | El laboratorio terminado |
 | [`site-to-site-ipsec-vpn-broken.pkt`](../../4-network-services-and-security/47-site-to-site-ipsec-vpn/site-to-site-ipsec-vpn-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

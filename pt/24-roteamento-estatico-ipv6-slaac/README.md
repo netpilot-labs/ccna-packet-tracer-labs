@@ -22,7 +22,7 @@ Dois roteadores 1941 roteiam IPv6 entre duas LANs com rotas estáticas, e cada P
 
 | Arquivo | O que é |
 |---|---|
-| [`ipv6-static-routing-slaac-start.pkt`](../../3-ip-routing/24-ipv6-static-routing-slaac/ipv6-static-routing-slaac-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`ipv6-static-routing-slaac-start.pkt`](../../3-ip-routing/24-ipv6-static-routing-slaac/ipv6-static-routing-slaac-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`ipv6-static-routing-slaac-solution.pkt`](../../3-ip-routing/24-ipv6-static-routing-slaac/ipv6-static-routing-slaac-solution.pkt) | O laboratório pronto |
 | [`ipv6-static-routing-slaac-broken.pkt`](../../3-ip-routing/24-ipv6-static-routing-slaac/ipv6-static-routing-slaac-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

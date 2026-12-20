@@ -22,7 +22,7 @@ Un switch multicapa 3560 enruta entre tres VLANs con SVIs, una en sus propios pu
 
 | Archivo | Qué es |
 |---|---|
-| [`layer-3-switch-svi-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`layer-3-switch-svi-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`layer-3-switch-svi-inter-vlan-routing-solution.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-solution.pkt) | El laboratorio terminado |
 | [`layer-3-switch-svi-inter-vlan-routing-broken.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

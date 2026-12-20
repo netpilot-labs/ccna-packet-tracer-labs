@@ -19,7 +19,7 @@ Questions and study partners: the [study group](https://github.com/netpilot-labs
 ## The labs at a glance
 
 Free Cisco Packet Tracer labs for the new CCNA exam, 200-301 v2.0 (CCNA 2.0), grouped by its five domains. Each lab has
-three files: a **start** file (cabled, nothing configured), the **solution**, and a **broken** version with planted
+three files: a **start** file (cabled and named, nothing else configured), the **solution**, and a **broken** version with planted
 faults to troubleshoot. Every file is opened and checked in real Packet Tracer before it is published, and each lab
 page shows the screenshots from that check. No sign-up needed.
 

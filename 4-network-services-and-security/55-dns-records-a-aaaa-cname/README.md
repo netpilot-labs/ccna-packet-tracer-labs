@@ -22,7 +22,7 @@ One web server answers on IPv4, on IPv6 and under a second name, and three DNS r
 
 | File | What it is |
 |---|---|
-| [`dns-records-a-aaaa-cname-start.pkt`](dns-records-a-aaaa-cname-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`dns-records-a-aaaa-cname-start.pkt`](dns-records-a-aaaa-cname-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`dns-records-a-aaaa-cname-solution.pkt`](dns-records-a-aaaa-cname-solution.pkt) | The finished lab |
 | [`dns-records-a-aaaa-cname-broken.pkt`](dns-records-a-aaaa-cname-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

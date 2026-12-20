@@ -22,7 +22,7 @@ Three 2911 routers where one destination matches two routes: an OSPF /24 through
 
 | File | What it is |
 |---|---|
-| [`routing-table-longest-prefix-match-start.pkt`](routing-table-longest-prefix-match-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`routing-table-longest-prefix-match-start.pkt`](routing-table-longest-prefix-match-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`routing-table-longest-prefix-match-solution.pkt`](routing-table-longest-prefix-match-solution.pkt) | The finished lab |
 | [`routing-table-longest-prefix-match-broken.pkt`](routing-table-longest-prefix-match-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

@@ -22,7 +22,7 @@ R1 y SW1 informan de cada evento a un servidor syslog, y un PC lee sus datos por
 
 | Archivo | Qué es |
 |---|---|
-| [`snmp-and-syslog-start.pkt`](../../5-ai-and-network-operations/36-snmp-and-syslog/snmp-and-syslog-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`snmp-and-syslog-start.pkt`](../../5-ai-and-network-operations/36-snmp-and-syslog/snmp-and-syslog-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`snmp-and-syslog-solution.pkt`](../../5-ai-and-network-operations/36-snmp-and-syslog/snmp-and-syslog-solution.pkt) | El laboratorio terminado |
 | [`snmp-and-syslog-broken.pkt`](../../5-ai-and-network-operations/36-snmp-and-syslog/snmp-and-syslog-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

@@ -22,7 +22,7 @@ One 2911 router routes between three VLANs on a 2960 switch over a single 802.1Q
 
 | File | What it is |
 |---|---|
-| [`router-on-a-stick-inter-vlan-routing-start.pkt`](router-on-a-stick-inter-vlan-routing-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`router-on-a-stick-inter-vlan-routing-start.pkt`](router-on-a-stick-inter-vlan-routing-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`router-on-a-stick-inter-vlan-routing-solution.pkt`](router-on-a-stick-inter-vlan-routing-solution.pkt) | The finished lab |
 | [`router-on-a-stick-inter-vlan-routing-broken.pkt`](router-on-a-stick-inter-vlan-routing-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

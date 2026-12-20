@@ -22,7 +22,7 @@ Um roteador e dois switches, gerenciados de um só lugar. Você dá um usuário 
 
 | Arquivo | O que é |
 |---|---|
-| [`network-controller-sdn-start.pkt`](../../5-ai-and-network-operations/50-network-controller-sdn/network-controller-sdn-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`network-controller-sdn-start.pkt`](../../5-ai-and-network-operations/50-network-controller-sdn/network-controller-sdn-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`network-controller-sdn-solution.pkt`](../../5-ai-and-network-operations/50-network-controller-sdn/network-controller-sdn-solution.pkt) | O laboratório pronto |
 | [`network-controller-sdn-broken.pkt`](../../5-ai-and-network-operations/50-network-controller-sdn/network-controller-sdn-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

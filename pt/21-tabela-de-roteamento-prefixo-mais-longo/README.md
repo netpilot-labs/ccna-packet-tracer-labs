@@ -22,7 +22,7 @@ Três roteadores 2911 em que um destino casa com duas rotas: uma /24 do OSPF pel
 
 | Arquivo | O que é |
 |---|---|
-| [`routing-table-longest-prefix-match-start.pkt`](../../3-ip-routing/21-routing-table-longest-prefix-match/routing-table-longest-prefix-match-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`routing-table-longest-prefix-match-start.pkt`](../../3-ip-routing/21-routing-table-longest-prefix-match/routing-table-longest-prefix-match-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`routing-table-longest-prefix-match-solution.pkt`](../../3-ip-routing/21-routing-table-longest-prefix-match/routing-table-longest-prefix-match-solution.pkt) | O laboratório pronto |
 | [`routing-table-longest-prefix-match-broken.pkt`](../../3-ip-routing/21-routing-table-longest-prefix-match/routing-table-longest-prefix-match-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

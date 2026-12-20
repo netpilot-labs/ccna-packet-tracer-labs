@@ -22,7 +22,7 @@ Uma WLC-2504 controla dois access points lightweight com uma WLAN de funcionári
 
 | Arquivo | O que é |
 |---|---|
-| [`wlc-lightweight-aps-wlan-gui-start.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`wlc-lightweight-aps-wlan-gui-start.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`wlc-lightweight-aps-wlan-gui-solution.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-solution.pkt) | O laboratório pronto |
 | [`wlc-lightweight-aps-wlan-gui-broken.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 

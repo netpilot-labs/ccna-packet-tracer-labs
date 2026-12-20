@@ -22,7 +22,7 @@ Um servidor DHCP a dois roteadores de distância atende duas LANs, porque o R1 e
 
 | Arquivo | O que é |
 |---|---|
-| [`dhcp-relay-ip-helper-start.pkt`](../../1-network-infrastructure-and-connectivity/34-dhcp-relay-ip-helper/dhcp-relay-ip-helper-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`dhcp-relay-ip-helper-start.pkt`](../../1-network-infrastructure-and-connectivity/34-dhcp-relay-ip-helper/dhcp-relay-ip-helper-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`dhcp-relay-ip-helper-solution.pkt`](../../1-network-infrastructure-and-connectivity/34-dhcp-relay-ip-helper/dhcp-relay-ip-helper-solution.pkt) | O laboratório pronto |
 | [`dhcp-relay-ip-helper-broken.pkt`](../../1-network-infrastructure-and-connectivity/34-dhcp-relay-ip-helper/dhcp-relay-ip-helper-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

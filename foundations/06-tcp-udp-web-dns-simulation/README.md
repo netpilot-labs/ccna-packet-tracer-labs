@@ -22,7 +22,7 @@ A PC and a server on one switch: open a web page by name and watch the DNS query
 
 | File | What it is |
 |---|---|
-| [`tcp-udp-web-dns-simulation-start.pkt`](tcp-udp-web-dns-simulation-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`tcp-udp-web-dns-simulation-start.pkt`](tcp-udp-web-dns-simulation-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`tcp-udp-web-dns-simulation-solution.pkt`](tcp-udp-web-dns-simulation-solution.pkt) | The finished lab |
 | [`tcp-udp-web-dns-simulation-broken.pkt`](tcp-udp-web-dns-simulation-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

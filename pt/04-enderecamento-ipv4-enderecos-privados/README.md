@@ -22,7 +22,7 @@ Um roteador liga duas redes privadas, 10.1.1.0/24 e 172.16.1.0/24: configure o e
 
 | Arquivo | O que é |
 |---|---|
-| [`ipv4-addressing-private-ranges-client-ip-start.pkt`](../../1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/ipv4-addressing-private-ranges-client-ip-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`ipv4-addressing-private-ranges-client-ip-start.pkt`](../../1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/ipv4-addressing-private-ranges-client-ip-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`ipv4-addressing-private-ranges-client-ip-solution.pkt`](../../1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/ipv4-addressing-private-ranges-client-ip-solution.pkt) | O laboratório pronto |
 | [`ipv4-addressing-private-ranges-client-ip-broken.pkt`](../../1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/ipv4-addressing-private-ranges-client-ip-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

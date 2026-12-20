@@ -22,7 +22,7 @@ Dos routers 1941 enrutan IPv6 entre dos LANs con rutas estáticas, y cada PC tom
 
 | Archivo | Qué es |
 |---|---|
-| [`ipv6-static-routing-slaac-start.pkt`](../../3-ip-routing/24-ipv6-static-routing-slaac/ipv6-static-routing-slaac-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`ipv6-static-routing-slaac-start.pkt`](../../3-ip-routing/24-ipv6-static-routing-slaac/ipv6-static-routing-slaac-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`ipv6-static-routing-slaac-solution.pkt`](../../3-ip-routing/24-ipv6-static-routing-slaac/ipv6-static-routing-slaac-solution.pkt) | El laboratorio terminado |
 | [`ipv6-static-routing-slaac-broken.pkt`](../../3-ip-routing/24-ipv6-static-routing-slaac/ipv6-static-routing-slaac-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

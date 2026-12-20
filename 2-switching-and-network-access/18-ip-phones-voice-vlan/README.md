@@ -22,7 +22,7 @@ Two 7960 IP phones on a 3560-24PS get their addresses and extensions from a 2811
 
 | File | What it is |
 |---|---|
-| [`ip-phones-voice-vlan-start.pkt`](ip-phones-voice-vlan-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`ip-phones-voice-vlan-start.pkt`](ip-phones-voice-vlan-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`ip-phones-voice-vlan-solution.pkt`](ip-phones-voice-vlan-solution.pkt) | The finished lab |
 | [`ip-phones-voice-vlan-broken.pkt`](ip-phones-voice-vlan-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

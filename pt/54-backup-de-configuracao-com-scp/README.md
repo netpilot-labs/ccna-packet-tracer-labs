@@ -22,7 +22,7 @@ Um roteador guarda uma cópia da configuração de outro por SCP, o substituto c
 
 | Arquivo | O que é |
 |---|---|
-| [`scp-config-backup-ios-start.pkt`](../../4-network-services-and-security/54-scp-config-backup-ios/scp-config-backup-ios-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`scp-config-backup-ios-start.pkt`](../../4-network-services-and-security/54-scp-config-backup-ios/scp-config-backup-ios-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`scp-config-backup-ios-solution.pkt`](../../4-network-services-and-security/54-scp-config-backup-ios/scp-config-backup-ios-solution.pkt) | O laboratório pronto |
 | [`scp-config-backup-ios-broken.pkt`](../../4-network-services-and-security/54-scp-config-backup-ios/scp-config-backup-ios-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

@@ -22,7 +22,7 @@ Três roteadores 2911 em linha sem protocolo de roteamento: um roteador stub só
 
 | Arquivo | O que é |
 |---|---|
-| [`ipv4-static-default-host-routes-start.pkt`](../../3-ip-routing/22-ipv4-static-default-host-routes/ipv4-static-default-host-routes-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`ipv4-static-default-host-routes-start.pkt`](../../3-ip-routing/22-ipv4-static-default-host-routes/ipv4-static-default-host-routes-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`ipv4-static-default-host-routes-solution.pkt`](../../3-ip-routing/22-ipv4-static-default-host-routes/ipv4-static-default-host-routes-solution.pkt) | O laboratório pronto |
 | [`ipv4-static-default-host-routes-broken.pkt`](../../3-ip-routing/22-ipv4-static-default-host-routes/ipv4-static-default-host-routes-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

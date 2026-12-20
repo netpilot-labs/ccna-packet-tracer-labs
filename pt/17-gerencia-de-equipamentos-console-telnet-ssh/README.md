@@ -22,7 +22,7 @@ Um roteador 1941 e um switch 2960 gerenciados a partir de um PC de administraç�
 
 | Arquivo | O que é |
 |---|---|
-| [`device-management-console-telnet-ssh-https-start.pkt`](../../4-network-services-and-security/17-device-management-console-telnet-ssh-https/device-management-console-telnet-ssh-https-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`device-management-console-telnet-ssh-https-start.pkt`](../../4-network-services-and-security/17-device-management-console-telnet-ssh-https/device-management-console-telnet-ssh-https-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`device-management-console-telnet-ssh-https-solution.pkt`](../../4-network-services-and-security/17-device-management-console-telnet-ssh-https/device-management-console-telnet-ssh-https-solution.pkt) | O laboratório pronto |
 | [`device-management-console-telnet-ssh-https-broken.pkt`](../../4-network-services-and-security/17-device-management-console-telnet-ssh-https/device-management-console-telnet-ssh-https-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

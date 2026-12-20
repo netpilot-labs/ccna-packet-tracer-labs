@@ -22,7 +22,7 @@ Un router hogareño con un SSID y WPA2-PSK, una laptop y un teléfono por Wi-Fi,
 
 | Archivo | Qué es |
 |---|---|
-| [`wireless-basics-ssid-channels-start.pkt`](../../1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/wireless-basics-ssid-channels-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`wireless-basics-ssid-channels-start.pkt`](../../1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/wireless-basics-ssid-channels-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`wireless-basics-ssid-channels-solution.pkt`](../../1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/wireless-basics-ssid-channels-solution.pkt) | El laboratorio terminado |
 | [`wireless-basics-ssid-channels-broken.pkt`](../../1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/wireless-basics-ssid-channels-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

@@ -22,7 +22,7 @@ Um servidor dá a hora ao R1 e ao SW1, e o R1 a repassa ao R2, um estrato mais l
 
 | Arquivo | O que é |
 |---|---|
-| [`ntp-client-server-start.pkt`](../../foundations/32-ntp-client-server/ntp-client-server-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`ntp-client-server-start.pkt`](../../foundations/32-ntp-client-server/ntp-client-server-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`ntp-client-server-solution.pkt`](../../foundations/32-ntp-client-server/ntp-client-server-solution.pkt) | O laboratório pronto |
 | [`ntp-client-server-broken.pkt`](../../foundations/32-ntp-client-server/ntp-client-server-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

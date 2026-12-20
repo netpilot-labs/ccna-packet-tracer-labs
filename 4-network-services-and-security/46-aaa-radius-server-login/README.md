@@ -22,7 +22,7 @@ Two 2911 routers ask one RADIUS server who may log in, and fall back to a local 
 
 | File | What it is |
 |---|---|
-| [`aaa-radius-server-login-start.pkt`](aaa-radius-server-login-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`aaa-radius-server-login-start.pkt`](aaa-radius-server-login-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`aaa-radius-server-login-solution.pkt`](aaa-radius-server-login-solution.pkt) | The finished lab |
 | [`aaa-radius-server-login-broken.pkt`](aaa-radius-server-login-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

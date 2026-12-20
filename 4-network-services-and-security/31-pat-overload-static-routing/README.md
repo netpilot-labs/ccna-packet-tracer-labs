@@ -22,7 +22,7 @@ Two LANs, one of them behind a second router, share R1's single public address t
 
 | File | What it is |
 |---|---|
-| [`pat-overload-static-routing-start.pkt`](pat-overload-static-routing-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`pat-overload-static-routing-start.pkt`](pat-overload-static-routing-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`pat-overload-static-routing-solution.pkt`](pat-overload-static-routing-solution.pkt) | The finished lab |
 | [`pat-overload-static-routing-broken.pkt`](pat-overload-static-routing-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

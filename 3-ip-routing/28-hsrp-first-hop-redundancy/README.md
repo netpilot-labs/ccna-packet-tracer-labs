@@ -22,7 +22,7 @@ Two 2911 routers share the LAN's gateway address with HSRP, so the PCs keep reac
 
 | File | What it is |
 |---|---|
-| [`hsrp-first-hop-redundancy-start.pkt`](hsrp-first-hop-redundancy-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`hsrp-first-hop-redundancy-start.pkt`](hsrp-first-hop-redundancy-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`hsrp-first-hop-redundancy-solution.pkt`](hsrp-first-hop-redundancy-solution.pkt) | The finished lab |
 | [`hsrp-first-hop-redundancy-broken.pkt`](hsrp-first-hop-redundancy-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

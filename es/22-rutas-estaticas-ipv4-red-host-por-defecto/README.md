@@ -22,7 +22,7 @@ Tres routers 2911 en línea sin protocolo de enrutamiento: un router stub con so
 
 | Archivo | Qué es |
 |---|---|
-| [`ipv4-static-default-host-routes-start.pkt`](../../3-ip-routing/22-ipv4-static-default-host-routes/ipv4-static-default-host-routes-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`ipv4-static-default-host-routes-start.pkt`](../../3-ip-routing/22-ipv4-static-default-host-routes/ipv4-static-default-host-routes-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`ipv4-static-default-host-routes-solution.pkt`](../../3-ip-routing/22-ipv4-static-default-host-routes/ipv4-static-default-host-routes-solution.pkt) | El laboratorio terminado |
 | [`ipv4-static-default-host-routes-broken.pkt`](../../3-ip-routing/22-ipv4-static-default-host-routes/ipv4-static-default-host-routes-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

@@ -22,7 +22,7 @@ Dos routers, dos switches y un PC en una subred, mapeados desde la línea de com
 
 | Archivo | Qué es |
 |---|---|
-| [`cdp-lldp-neighbor-discovery-start.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`cdp-lldp-neighbor-discovery-start.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`cdp-lldp-neighbor-discovery-solution.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-solution.pkt) | El laboratorio terminado |
 | [`cdp-lldp-neighbor-discovery-broken.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 

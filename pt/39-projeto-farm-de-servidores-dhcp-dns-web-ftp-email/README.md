@@ -22,7 +22,7 @@ Duas LANs de usuários recebem tudo de uma terceira: cinco servidores para DHCP,
 
 | Arquivo | O que é |
 |---|---|
-| [`project-server-farm-dhcp-dns-web-ftp-email-start.pkt`](../../4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/project-server-farm-dhcp-dns-web-ftp-email-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`project-server-farm-dhcp-dns-web-ftp-email-start.pkt`](../../4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/project-server-farm-dhcp-dns-web-ftp-email-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`project-server-farm-dhcp-dns-web-ftp-email-solution.pkt`](../../4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/project-server-farm-dhcp-dns-web-ftp-email-solution.pkt) | O laboratório pronto |
 | [`project-server-farm-dhcp-dns-web-ftp-email-broken.pkt`](../../4-network-services-and-security/39-project-server-farm-dhcp-dns-web-ftp-email/project-server-farm-dhcp-dns-web-ftp-email-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 

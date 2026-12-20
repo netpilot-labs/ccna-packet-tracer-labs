@@ -22,7 +22,7 @@ A matriz de um banco e duas agências a partir de um só /24: VLSM, router-on-a-
 
 | Arquivo | O que é |
 |---|---|
-| [`project-bank-head-office-branches-start.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`project-bank-head-office-branches-start.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`project-bank-head-office-branches-solution.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-solution.pkt) | O laboratório pronto |
 | [`project-bank-head-office-branches-broken.pkt`](../../4-network-services-and-security/49-project-bank-head-office-branches/project-bank-head-office-branches-broken.pkt) | O laboratório pronto com 4 falhas plantadas para achar e corrigir |
 

@@ -22,7 +22,7 @@ One 2960 switch limits who can plug in: sticky MAC addresses on three ports, eac
 
 | File | What it is |
 |---|---|
-| [`port-security-start.pkt`](port-security-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`port-security-start.pkt`](port-security-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`port-security-solution.pkt`](port-security-solution.pkt) | The finished lab |
 | [`port-security-broken.pkt`](port-security-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

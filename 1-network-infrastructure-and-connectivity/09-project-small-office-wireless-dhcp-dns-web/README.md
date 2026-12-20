@@ -22,7 +22,7 @@ The section 1 project: a router, a switch, a server for DHCP, DNS and the web, a
 
 | File | What it is |
 |---|---|
-| [`project-small-office-wireless-dhcp-dns-web-start.pkt`](project-small-office-wireless-dhcp-dns-web-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`project-small-office-wireless-dhcp-dns-web-start.pkt`](project-small-office-wireless-dhcp-dns-web-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`project-small-office-wireless-dhcp-dns-web-solution.pkt`](project-small-office-wireless-dhcp-dns-web-solution.pkt) | The finished lab |
 | [`project-small-office-wireless-dhcp-dns-web-broken.pkt`](project-small-office-wireless-dhcp-dns-web-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

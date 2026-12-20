@@ -22,7 +22,7 @@ O R1 dá a um servidor interno um endereço público fixo e empresta aos PCs end
 
 | Arquivo | O que é |
 |---|---|
-| [`static-nat-and-nat-pool-start.pkt`](../../4-network-services-and-security/30-static-nat-and-nat-pool/static-nat-and-nat-pool-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`static-nat-and-nat-pool-start.pkt`](../../4-network-services-and-security/30-static-nat-and-nat-pool/static-nat-and-nat-pool-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`static-nat-and-nat-pool-solution.pkt`](../../4-network-services-and-security/30-static-nat-and-nat-pool/static-nat-and-nat-pool-solution.pkt) | O laboratório pronto |
 | [`static-nat-and-nat-pool-broken.pkt`](../../4-network-services-and-security/30-static-nat-and-nat-pool/static-nat-and-nat-pool-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

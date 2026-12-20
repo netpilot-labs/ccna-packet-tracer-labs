@@ -22,7 +22,7 @@ Two 2960 switches carry two VLANs over one static 802.1Q trunk with native VLAN 
 
 | File | What it is |
 |---|---|
-| [`trunks-802-1q-native-vlan-start.pkt`](trunks-802-1q-native-vlan-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`trunks-802-1q-native-vlan-start.pkt`](trunks-802-1q-native-vlan-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`trunks-802-1q-native-vlan-solution.pkt`](trunks-802-1q-native-vlan-solution.pkt) | The finished lab |
 | [`trunks-802-1q-native-vlan-broken.pkt`](trunks-802-1q-native-vlan-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

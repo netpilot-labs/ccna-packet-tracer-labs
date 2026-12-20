@@ -22,7 +22,7 @@ Un router reparte direcciones, puertas de enlace y DNS a los PCs de dos LANs, y 
 
 | Archivo | Qué es |
 |---|---|
-| [`dhcp-server-on-a-router-start.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`dhcp-server-on-a-router-start.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`dhcp-server-on-a-router-solution.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-solution.pkt) | El laboratorio terminado |
 | [`dhcp-server-on-a-router-broken.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

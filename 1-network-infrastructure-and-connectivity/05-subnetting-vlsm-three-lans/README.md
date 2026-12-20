@@ -22,7 +22,7 @@ One /24 split three ways with VLSM, biggest LAN first: 100, 50 and 20 hosts on o
 
 | File | What it is |
 |---|---|
-| [`subnetting-vlsm-three-lans-start.pkt`](subnetting-vlsm-three-lans-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`subnetting-vlsm-three-lans-start.pkt`](subnetting-vlsm-three-lans-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`subnetting-vlsm-three-lans-solution.pkt`](subnetting-vlsm-three-lans-solution.pkt) | The finished lab |
 | [`subnetting-vlsm-three-lans-broken.pkt`](subnetting-vlsm-three-lans-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

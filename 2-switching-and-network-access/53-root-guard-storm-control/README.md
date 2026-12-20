@@ -22,7 +22,7 @@ Three switches in a line: root guard stops the last one from taking over as span
 
 | File | What it is |
 |---|---|
-| [`root-guard-storm-control-start.pkt`](root-guard-storm-control-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`root-guard-storm-control-start.pkt`](root-guard-storm-control-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`root-guard-storm-control-solution.pkt`](root-guard-storm-control-solution.pkt) | The finished lab |
 | [`root-guard-storm-control-broken.pkt`](root-guard-storm-control-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

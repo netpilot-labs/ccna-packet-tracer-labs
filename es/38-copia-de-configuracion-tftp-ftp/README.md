@@ -22,7 +22,7 @@ Copia la configuración de un router y de un switch a un servidor con TFTP y FTP
 
 | Archivo | Qué es |
 |---|---|
-| [`tftp-ftp-config-backup-start.pkt`](../../foundations/38-tftp-ftp-config-backup/tftp-ftp-config-backup-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`tftp-ftp-config-backup-start.pkt`](../../foundations/38-tftp-ftp-config-backup/tftp-ftp-config-backup-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`tftp-ftp-config-backup-solution.pkt`](../../foundations/38-tftp-ftp-config-backup/tftp-ftp-config-backup-solution.pkt) | El laboratorio terminado |
 | [`tftp-ftp-config-backup-broken.pkt`](../../foundations/38-tftp-ftp-config-backup/tftp-ftp-config-backup-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

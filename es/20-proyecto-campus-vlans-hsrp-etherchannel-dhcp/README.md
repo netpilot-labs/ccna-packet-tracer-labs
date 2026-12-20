@@ -22,7 +22,7 @@ Un campus con dos núcleos: troncales EtherChannel LACP a cada switch de acceso,
 
 | Archivo | Qué es |
 |---|---|
-| [`project-campus-vlans-hsrp-etherchannel-dhcp-start.pkt`](../../2-switching-and-network-access/20-project-campus-vlans-hsrp-etherchannel-dhcp/project-campus-vlans-hsrp-etherchannel-dhcp-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`project-campus-vlans-hsrp-etherchannel-dhcp-start.pkt`](../../2-switching-and-network-access/20-project-campus-vlans-hsrp-etherchannel-dhcp/project-campus-vlans-hsrp-etherchannel-dhcp-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`project-campus-vlans-hsrp-etherchannel-dhcp-solution.pkt`](../../2-switching-and-network-access/20-project-campus-vlans-hsrp-etherchannel-dhcp/project-campus-vlans-hsrp-etherchannel-dhcp-solution.pkt) | El laboratorio terminado |
 | [`project-campus-vlans-hsrp-etherchannel-dhcp-broken.pkt`](../../2-switching-and-network-access/20-project-campus-vlans-hsrp-etherchannel-dhcp/project-campus-vlans-hsrp-etherchannel-dhcp-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 

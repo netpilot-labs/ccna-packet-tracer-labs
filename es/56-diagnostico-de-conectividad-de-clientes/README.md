@@ -22,7 +22,7 @@ Tres clientes que deben abrir la misma página web por nombre: un PC con DHCP, u
 
 | Archivo | Qué es |
 |---|---|
-| [`client-connectivity-troubleshooting-start.pkt`](../../1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/client-connectivity-troubleshooting-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`client-connectivity-troubleshooting-start.pkt`](../../1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/client-connectivity-troubleshooting-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`client-connectivity-troubleshooting-solution.pkt`](../../1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/client-connectivity-troubleshooting-solution.pkt) | El laboratorio terminado |
 | [`client-connectivity-troubleshooting-broken.pkt`](../../1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/client-connectivity-troubleshooting-broken.pkt) | El laboratorio terminado con 4 fallas plantadas para encontrar y corregir |
 

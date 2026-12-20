@@ -22,7 +22,7 @@ Two 2911 routers build an IPsec tunnel across an ISP that knows neither LAN, so 
 
 | File | What it is |
 |---|---|
-| [`site-to-site-ipsec-vpn-start.pkt`](site-to-site-ipsec-vpn-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`site-to-site-ipsec-vpn-start.pkt`](site-to-site-ipsec-vpn-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`site-to-site-ipsec-vpn-solution.pkt`](site-to-site-ipsec-vpn-solution.pkt) | The finished lab |
 | [`site-to-site-ipsec-vpn-broken.pkt`](site-to-site-ipsec-vpn-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

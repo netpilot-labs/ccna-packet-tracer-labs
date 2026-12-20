@@ -22,7 +22,7 @@ Um switch multicamada 3560 roteia entre três VLANs com SVIs, uma nas suas próp
 
 | Arquivo | O que é |
 |---|---|
-| [`layer-3-switch-svi-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`layer-3-switch-svi-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`layer-3-switch-svi-inter-vlan-routing-solution.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-solution.pkt) | O laboratório pronto |
 | [`layer-3-switch-svi-inter-vlan-routing-broken.pkt`](../../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/layer-3-switch-svi-inter-vlan-routing-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

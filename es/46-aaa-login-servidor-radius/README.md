@@ -22,7 +22,7 @@ Dos routers 2911 preguntan a un servidor RADIUS quién puede entrar, y usan un u
 
 | Archivo | Qué es |
 |---|---|
-| [`aaa-radius-server-login-start.pkt`](../../4-network-services-and-security/46-aaa-radius-server-login/aaa-radius-server-login-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`aaa-radius-server-login-start.pkt`](../../4-network-services-and-security/46-aaa-radius-server-login/aaa-radius-server-login-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`aaa-radius-server-login-solution.pkt`](../../4-network-services-and-security/46-aaa-radius-server-login/aaa-radius-server-login-solution.pkt) | El laboratorio terminado |
 | [`aaa-radius-server-login-broken.pkt`](../../4-network-services-and-security/46-aaa-radius-server-login/aaa-radius-server-login-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

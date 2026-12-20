@@ -22,7 +22,7 @@ Três servidores na sua própria LAN dão a três PCs resolução de nomes, uma 
 
 | Arquivo | O que é |
 |---|---|
-| [`dns-web-email-servers-start.pkt`](../../4-network-services-and-security/35-dns-web-email-servers/dns-web-email-servers-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`dns-web-email-servers-start.pkt`](../../4-network-services-and-security/35-dns-web-email-servers/dns-web-email-servers-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`dns-web-email-servers-solution.pkt`](../../4-network-services-and-security/35-dns-web-email-servers/dns-web-email-servers-solution.pkt) | O laboratório pronto |
 | [`dns-web-email-servers-broken.pkt`](../../4-network-services-and-security/35-dns-web-email-servers/dns-web-email-servers-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 

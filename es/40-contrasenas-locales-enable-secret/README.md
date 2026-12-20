@@ -22,7 +22,7 @@ Un router 2911 y un switch 2960 reciben las contraseñas que un equipo guarda po
 
 | Archivo | Qué es |
 |---|---|
-| [`local-passwords-enable-secret-start.pkt`](../../4-network-services-and-security/40-local-passwords-enable-secret/local-passwords-enable-secret-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`local-passwords-enable-secret-start.pkt`](../../4-network-services-and-security/40-local-passwords-enable-secret/local-passwords-enable-secret-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`local-passwords-enable-secret-solution.pkt`](../../4-network-services-and-security/40-local-passwords-enable-secret/local-passwords-enable-secret-solution.pkt) | El laboratorio terminado |
 | [`local-passwords-enable-secret-broken.pkt`](../../4-network-services-and-security/40-local-passwords-enable-secret/local-passwords-enable-secret-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 

@@ -22,7 +22,7 @@ Um roteador, duas LANs IPv6: um endereço global, um local único e um link-loca
 
 | Arquivo | O que é |
 |---|---|
-| [`ipv6-addressing-link-local-eui64-start.pkt`](../../1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/ipv6-addressing-link-local-eui64-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`ipv6-addressing-link-local-eui64-start.pkt`](../../1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/ipv6-addressing-link-local-eui64-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`ipv6-addressing-link-local-eui64-solution.pkt`](../../1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/ipv6-addressing-link-local-eui64-solution.pkt) | O laboratório pronto |
 | [`ipv6-addressing-link-local-eui64-broken.pkt`](../../1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/ipv6-addressing-link-local-eui64-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

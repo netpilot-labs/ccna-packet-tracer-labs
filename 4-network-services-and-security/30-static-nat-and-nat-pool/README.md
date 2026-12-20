@@ -22,7 +22,7 @@ R1 gives an inside server one fixed public address and lends the PCs public addr
 
 | File | What it is |
 |---|---|
-| [`static-nat-and-nat-pool-start.pkt`](static-nat-and-nat-pool-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`static-nat-and-nat-pool-start.pkt`](static-nat-and-nat-pool-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`static-nat-and-nat-pool-solution.pkt`](static-nat-and-nat-pool-solution.pkt) | The finished lab |
 | [`static-nat-and-nat-pool-broken.pkt`](static-nat-and-nat-pool-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

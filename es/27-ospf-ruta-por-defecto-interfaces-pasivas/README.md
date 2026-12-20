@@ -22,7 +22,7 @@ Un router de borde pasa a OSPF su ruta por defecto hacia el ISP, las interfaces 
 
 | Archivo | Qué es |
 |---|---|
-| [`ospf-default-route-passive-interfaces-start.pkt`](../../3-ip-routing/27-ospf-default-route-passive-interfaces/ospf-default-route-passive-interfaces-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`ospf-default-route-passive-interfaces-start.pkt`](../../3-ip-routing/27-ospf-default-route-passive-interfaces/ospf-default-route-passive-interfaces-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`ospf-default-route-passive-interfaces-solution.pkt`](../../3-ip-routing/27-ospf-default-route-passive-interfaces/ospf-default-route-passive-interfaces-solution.pkt) | El laboratorio terminado |
 | [`ospf-default-route-passive-interfaces-broken.pkt`](../../3-ip-routing/27-ospf-default-route-passive-interfaces/ospf-default-route-passive-interfaces-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

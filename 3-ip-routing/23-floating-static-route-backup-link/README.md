@@ -22,7 +22,7 @@ Two 2911 routers joined by two links: static routes use the primary, and floatin
 
 | File | What it is |
 |---|---|
-| [`floating-static-route-backup-link-start.pkt`](floating-static-route-backup-link-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`floating-static-route-backup-link-start.pkt`](floating-static-route-backup-link-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`floating-static-route-backup-link-solution.pkt`](floating-static-route-backup-link-solution.pkt) | The finished lab |
 | [`floating-static-route-backup-link-broken.pkt`](floating-static-route-backup-link-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

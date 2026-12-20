@@ -22,7 +22,7 @@ In the web GUI of a WLC-2504 you create one WLAN with WPA2-PSK, tie it to the st
 
 | File | What it is |
 |---|---|
-| [`wlan-wpa2-psk-gui-start.pkt`](wlan-wpa2-psk-gui-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`wlan-wpa2-psk-gui-start.pkt`](wlan-wpa2-psk-gui-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`wlan-wpa2-psk-gui-solution.pkt`](wlan-wpa2-psk-gui-solution.pkt) | The finished lab |
 | [`wlan-wpa2-psk-gui-broken.pkt`](wlan-wpa2-psk-gui-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

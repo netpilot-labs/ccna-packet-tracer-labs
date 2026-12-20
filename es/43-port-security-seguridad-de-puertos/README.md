@@ -22,7 +22,7 @@ Un switch 2960 limita quién puede conectarse: direcciones MAC sticky en tres pu
 
 | Archivo | Qué es |
 |---|---|
-| [`port-security-start.pkt`](../../4-network-services-and-security/43-port-security/port-security-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`port-security-start.pkt`](../../4-network-services-and-security/43-port-security/port-security-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`port-security-solution.pkt`](../../4-network-services-and-security/43-port-security/port-security-solution.pkt) | El laboratorio terminado |
 | [`port-security-broken.pkt`](../../4-network-services-and-security/43-port-security/port-security-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 

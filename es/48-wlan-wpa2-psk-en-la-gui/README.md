@@ -22,7 +22,7 @@ En la GUI web de un WLC-2504 creas una WLAN con WPA2-PSK, la unes a la VLAN del 
 
 | Archivo | Qué es |
 |---|---|
-| [`wlan-wpa2-psk-gui-start.pkt`](../../2-switching-and-network-access/48-wlan-wpa2-psk-gui/wlan-wpa2-psk-gui-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`wlan-wpa2-psk-gui-start.pkt`](../../2-switching-and-network-access/48-wlan-wpa2-psk-gui/wlan-wpa2-psk-gui-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`wlan-wpa2-psk-gui-solution.pkt`](../../2-switching-and-network-access/48-wlan-wpa2-psk-gui/wlan-wpa2-psk-gui-solution.pkt) | El laboratorio terminado |
 | [`wlan-wpa2-psk-gui-broken.pkt`](../../2-switching-and-network-access/48-wlan-wpa2-psk-gui/wlan-wpa2-psk-gui-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

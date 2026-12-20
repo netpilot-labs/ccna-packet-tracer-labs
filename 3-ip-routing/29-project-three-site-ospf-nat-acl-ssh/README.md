@@ -22,7 +22,7 @@ Three ISR 4331 sites in an OSPF triangle with a VLSM plan, PAT to an ISP over a 
 
 | File | What it is |
 |---|---|
-| [`project-three-site-ospf-nat-acl-ssh-start.pkt`](project-three-site-ospf-nat-acl-ssh-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`project-three-site-ospf-nat-acl-ssh-start.pkt`](project-three-site-ospf-nat-acl-ssh-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`project-three-site-ospf-nat-acl-ssh-solution.pkt`](project-three-site-ospf-nat-acl-ssh-solution.pkt) | The finished lab |
 | [`project-three-site-ospf-nat-acl-ssh-broken.pkt`](project-three-site-ospf-nat-acl-ssh-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

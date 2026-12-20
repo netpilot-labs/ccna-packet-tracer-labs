@@ -22,7 +22,7 @@ Un router 1941 y un switch 2960 gestionados desde un PC de administración: cont
 
 | Archivo | Qué es |
 |---|---|
-| [`device-management-console-telnet-ssh-https-start.pkt`](../../4-network-services-and-security/17-device-management-console-telnet-ssh-https/device-management-console-telnet-ssh-https-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`device-management-console-telnet-ssh-https-start.pkt`](../../4-network-services-and-security/17-device-management-console-telnet-ssh-https/device-management-console-telnet-ssh-https-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`device-management-console-telnet-ssh-https-solution.pkt`](../../4-network-services-and-security/17-device-management-console-telnet-ssh-https/device-management-console-telnet-ssh-https-solution.pkt) | El laboratorio terminado |
 | [`device-management-console-telnet-ssh-https-broken.pkt`](../../4-network-services-and-security/17-device-management-console-telnet-ssh-https/device-management-console-telnet-ssh-https-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

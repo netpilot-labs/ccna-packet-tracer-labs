@@ -22,7 +22,7 @@ A WLC-2504 runs two lightweight access points with a staff WLAN on WPA2-Enterpri
 
 | File | What it is |
 |---|---|
-| [`wlc-lightweight-aps-wlan-gui-start.pkt`](wlc-lightweight-aps-wlan-gui-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`wlc-lightweight-aps-wlan-gui-start.pkt`](wlc-lightweight-aps-wlan-gui-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`wlc-lightweight-aps-wlan-gui-solution.pkt`](wlc-lightweight-aps-wlan-gui-solution.pkt) | The finished lab |
 | [`wlc-lightweight-aps-wlan-gui-broken.pkt`](wlc-lightweight-aps-wlan-gui-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

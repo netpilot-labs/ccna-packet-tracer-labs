@@ -22,7 +22,7 @@ El proyecto de la sección 1: un router, un switch, un servidor de DHCP, DNS y w
 
 | Archivo | Qué es |
 |---|---|
-| [`project-small-office-wireless-dhcp-dns-web-start.pkt`](../../1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/project-small-office-wireless-dhcp-dns-web-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`project-small-office-wireless-dhcp-dns-web-start.pkt`](../../1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/project-small-office-wireless-dhcp-dns-web-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`project-small-office-wireless-dhcp-dns-web-solution.pkt`](../../1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/project-small-office-wireless-dhcp-dns-web-solution.pkt) | El laboratorio terminado |
 | [`project-small-office-wireless-dhcp-dns-web-broken.pkt`](../../1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/project-small-office-wireless-dhcp-dns-web-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 

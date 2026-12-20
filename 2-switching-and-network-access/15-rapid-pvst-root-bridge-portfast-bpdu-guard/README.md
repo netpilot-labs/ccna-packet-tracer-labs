@@ -22,7 +22,7 @@ Three 2960 switches in a loop run Rapid PVST+ with a different root bridge per V
 
 | File | What it is |
 |---|---|
-| [`rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt`](rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt`](rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`rapid-pvst-root-bridge-portfast-bpdu-guard-solution.pkt`](rapid-pvst-root-bridge-portfast-bpdu-guard-solution.pkt) | The finished lab |
 | [`rapid-pvst-root-bridge-portfast-bpdu-guard-broken.pkt`](rapid-pvst-root-bridge-portfast-bpdu-guard-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

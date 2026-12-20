@@ -22,7 +22,7 @@ Dos teléfonos IP 7960 en un 3560-24PS reciben su dirección y su extensión de 
 
 | Archivo | Qué es |
 |---|---|
-| [`ip-phones-voice-vlan-start.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`ip-phones-voice-vlan-start.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`ip-phones-voice-vlan-solution.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-solution.pkt) | El laboratorio terminado |
 | [`ip-phones-voice-vlan-broken.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

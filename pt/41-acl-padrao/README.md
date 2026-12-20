@@ -22,7 +22,7 @@ Uma ACL padrão nomeada no R2 decide quais hosts chegam à LAN do servidor: o PC
 
 | Arquivo | O que é |
 |---|---|
-| [`standard-acl-start.pkt`](../../4-network-services-and-security/41-standard-acl/standard-acl-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`standard-acl-start.pkt`](../../4-network-services-and-security/41-standard-acl/standard-acl-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`standard-acl-solution.pkt`](../../4-network-services-and-security/41-standard-acl/standard-acl-solution.pkt) | O laboratório pronto |
 | [`standard-acl-broken.pkt`](../../4-network-services-and-security/41-standard-acl/standard-acl-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

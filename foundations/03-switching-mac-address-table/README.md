@@ -22,7 +22,7 @@ Four PCs on two switches: watch the MAC address table fill as frames arrive, flo
 
 | File | What it is |
 |---|---|
-| [`switching-mac-address-table-start.pkt`](switching-mac-address-table-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`switching-mac-address-table-start.pkt`](switching-mac-address-table-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`switching-mac-address-table-solution.pkt`](switching-mac-address-table-solution.pkt) | The finished lab |
 | [`switching-mac-address-table-broken.pkt`](switching-mac-address-table-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

@@ -22,7 +22,7 @@ Dois switches ligados por um cabo cruzado e dois PCs: configure velocidade e dup
 
 | Arquivo | O que é |
 |---|---|
-| [`cables-interfaces-speed-duplex-start.pkt`](../../1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/cables-interfaces-speed-duplex-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`cables-interfaces-speed-duplex-start.pkt`](../../1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/cables-interfaces-speed-duplex-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`cables-interfaces-speed-duplex-solution.pkt`](../../1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/cables-interfaces-speed-duplex-solution.pkt) | O laboratório pronto |
 | [`cables-interfaces-speed-duplex-broken.pkt`](../../1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/cables-interfaces-speed-duplex-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

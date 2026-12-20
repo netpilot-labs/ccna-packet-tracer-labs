@@ -22,7 +22,7 @@ O R1 separa o tráfego em voz e web, marca cada um com o seu próprio valor DSCP
 
 | Arquivo | O que é |
 |---|---|
-| [`qos-classification-marking-start.pkt`](../../foundations/37-qos-classification-marking/qos-classification-marking-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`qos-classification-marking-start.pkt`](../../foundations/37-qos-classification-marking/qos-classification-marking-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`qos-classification-marking-solution.pkt`](../../foundations/37-qos-classification-marking/qos-classification-marking-solution.pkt) | O laboratório pronto |
 | [`qos-classification-marking-broken.pkt`](../../foundations/37-qos-classification-marking/qos-classification-marking-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

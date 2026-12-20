@@ -22,7 +22,7 @@ Un router y dos switches, gestionados desde un solo lugar. Les das un usuario, a
 
 | Archivo | Qué es |
 |---|---|
-| [`network-controller-sdn-start.pkt`](../../5-ai-and-network-operations/50-network-controller-sdn/network-controller-sdn-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`network-controller-sdn-start.pkt`](../../5-ai-and-network-operations/50-network-controller-sdn/network-controller-sdn-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`network-controller-sdn-solution.pkt`](../../5-ai-and-network-operations/50-network-controller-sdn/network-controller-sdn-solution.pkt) | El laboratorio terminado |
 | [`network-controller-sdn-broken.pkt`](../../5-ai-and-network-operations/50-network-controller-sdn/network-controller-sdn-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

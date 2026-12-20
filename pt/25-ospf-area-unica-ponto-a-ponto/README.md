@@ -22,7 +22,7 @@ Três roteadores 2911 em linha com OSPF de área única, enlaces ponto a ponto e
 
 | Arquivo | O que é |
 |---|---|
-| [`ospf-single-area-point-to-point-start.pkt`](../../3-ip-routing/25-ospf-single-area-point-to-point/ospf-single-area-point-to-point-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`ospf-single-area-point-to-point-start.pkt`](../../3-ip-routing/25-ospf-single-area-point-to-point/ospf-single-area-point-to-point-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`ospf-single-area-point-to-point-solution.pkt`](../../3-ip-routing/25-ospf-single-area-point-to-point/ospf-single-area-point-to-point-solution.pkt) | O laboratório pronto |
 | [`ospf-single-area-point-to-point-broken.pkt`](../../3-ip-routing/25-ospf-single-area-point-to-point/ospf-single-area-point-to-point-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

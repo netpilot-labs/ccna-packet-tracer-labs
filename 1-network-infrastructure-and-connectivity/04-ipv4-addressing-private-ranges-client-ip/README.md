@@ -22,7 +22,7 @@ One router joins two private networks, 10.1.1.0/24 and 172.16.1.0/24: address ea
 
 | File | What it is |
 |---|---|
-| [`ipv4-addressing-private-ranges-client-ip-start.pkt`](ipv4-addressing-private-ranges-client-ip-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`ipv4-addressing-private-ranges-client-ip-start.pkt`](ipv4-addressing-private-ranges-client-ip-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`ipv4-addressing-private-ranges-client-ip-solution.pkt`](ipv4-addressing-private-ranges-client-ip-solution.pkt) | The finished lab |
 | [`ipv4-addressing-private-ranges-client-ip-broken.pkt`](ipv4-addressing-private-ranges-client-ip-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

@@ -22,7 +22,7 @@ Three servers on their own LAN give three PCs name lookup, a web page and email,
 
 | File | What it is |
 |---|---|
-| [`dns-web-email-servers-start.pkt`](dns-web-email-servers-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`dns-web-email-servers-start.pkt`](dns-web-email-servers-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`dns-web-email-servers-solution.pkt`](dns-web-email-servers-solution.pkt) | The finished lab |
 | [`dns-web-email-servers-broken.pkt`](dns-web-email-servers-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

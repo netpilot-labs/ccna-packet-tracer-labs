@@ -22,7 +22,7 @@ Dois telefones IP 7960 num 3560-24PS recebem endereço e ramal de um roteador 28
 
 | Arquivo | O que é |
 |---|---|
-| [`ip-phones-voice-vlan-start.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`ip-phones-voice-vlan-start.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`ip-phones-voice-vlan-solution.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-solution.pkt) | O laboratório pronto |
 | [`ip-phones-voice-vlan-broken.pkt`](../../2-switching-and-network-access/18-ip-phones-voice-vlan/ip-phones-voice-vlan-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

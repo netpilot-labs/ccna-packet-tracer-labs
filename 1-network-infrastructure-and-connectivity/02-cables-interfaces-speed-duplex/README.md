@@ -22,7 +22,7 @@ Two switches on a cross-over link and two PCs: set speed and duplex by hand, shu
 
 | File | What it is |
 |---|---|
-| [`cables-interfaces-speed-duplex-start.pkt`](cables-interfaces-speed-duplex-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`cables-interfaces-speed-duplex-start.pkt`](cables-interfaces-speed-duplex-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`cables-interfaces-speed-duplex-solution.pkt`](cables-interfaces-speed-duplex-solution.pkt) | The finished lab |
 | [`cables-interfaces-speed-duplex-broken.pkt`](cables-interfaces-speed-duplex-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

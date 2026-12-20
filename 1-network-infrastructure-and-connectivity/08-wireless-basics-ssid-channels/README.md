@@ -22,7 +22,7 @@ A home router with one SSID and WPA2-PSK, a laptop and a phone on Wi-Fi, and one
 
 | File | What it is |
 |---|---|
-| [`wireless-basics-ssid-channels-start.pkt`](wireless-basics-ssid-channels-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`wireless-basics-ssid-channels-start.pkt`](wireless-basics-ssid-channels-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`wireless-basics-ssid-channels-solution.pkt`](wireless-basics-ssid-channels-solution.pkt) | The finished lab |
 | [`wireless-basics-ssid-channels-broken.pkt`](wireless-basics-ssid-channels-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

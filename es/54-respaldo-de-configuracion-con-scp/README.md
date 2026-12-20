@@ -22,7 +22,7 @@ Un router guarda una copia de la configuración de otro por SCP, el reemplazo ci
 
 | Archivo | Qué es |
 |---|---|
-| [`scp-config-backup-ios-start.pkt`](../../4-network-services-and-security/54-scp-config-backup-ios/scp-config-backup-ios-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`scp-config-backup-ios-start.pkt`](../../4-network-services-and-security/54-scp-config-backup-ios/scp-config-backup-ios-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`scp-config-backup-ios-solution.pkt`](../../4-network-services-and-security/54-scp-config-backup-ios/scp-config-backup-ios-solution.pkt) | El laboratorio terminado |
 | [`scp-config-backup-ios-broken.pkt`](../../4-network-services-and-security/54-scp-config-backup-ios/scp-config-backup-ios-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

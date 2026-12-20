@@ -22,7 +22,7 @@ A layer 2 LACP EtherChannel trunk joins a 2960 to a 3560, and a layer 3 LACP Eth
 
 | File | What it is |
 |---|---|
-| [`etherchannel-lacp-layer-2-layer-3-start.pkt`](etherchannel-lacp-layer-2-layer-3-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`etherchannel-lacp-layer-2-layer-3-start.pkt`](etherchannel-lacp-layer-2-layer-3-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`etherchannel-lacp-layer-2-layer-3-solution.pkt`](etherchannel-lacp-layer-2-layer-3-solution.pkt) | The finished lab |
 | [`etherchannel-lacp-layer-2-layer-3-broken.pkt`](etherchannel-lacp-layer-2-layer-3-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

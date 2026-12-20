@@ -22,7 +22,7 @@ Copie a configuração de um roteador e de um switch para um servidor com TFTP e
 
 | Arquivo | O que é |
 |---|---|
-| [`tftp-ftp-config-backup-start.pkt`](../../foundations/38-tftp-ftp-config-backup/tftp-ftp-config-backup-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`tftp-ftp-config-backup-start.pkt`](../../foundations/38-tftp-ftp-config-backup/tftp-ftp-config-backup-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`tftp-ftp-config-backup-solution.pkt`](../../foundations/38-tftp-ftp-config-backup/tftp-ftp-config-backup-solution.pkt) | O laboratório pronto |
 | [`tftp-ftp-config-backup-broken.pkt`](../../foundations/38-tftp-ftp-config-backup/tftp-ftp-config-backup-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

@@ -22,7 +22,7 @@ Cuatro routers 2911 comparten una LAN Ethernet, y OSPF elige un DR y un BDR por 
 
 | Archivo | Qué es |
 |---|---|
-| [`ospf-dr-bdr-election-router-id-start.pkt`](../../3-ip-routing/26-ospf-dr-bdr-election-router-id/ospf-dr-bdr-election-router-id-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`ospf-dr-bdr-election-router-id-start.pkt`](../../3-ip-routing/26-ospf-dr-bdr-election-router-id/ospf-dr-bdr-election-router-id-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`ospf-dr-bdr-election-router-id-solution.pkt`](../../3-ip-routing/26-ospf-dr-bdr-election-router-id/ospf-dr-bdr-election-router-id-solution.pkt) | El laboratorio terminado |
 | [`ospf-dr-bdr-election-router-id-broken.pkt`](../../3-ip-routing/26-ospf-dr-bdr-election-router-id/ospf-dr-bdr-election-router-id-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

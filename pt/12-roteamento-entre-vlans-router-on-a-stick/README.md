@@ -22,7 +22,7 @@ Um roteador 2911 roteia entre três VLANs de um switch 2960 por um único trunk 
 
 | Arquivo | O que é |
 |---|---|
-| [`router-on-a-stick-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`router-on-a-stick-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`router-on-a-stick-inter-vlan-routing-solution.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-solution.pkt) | O laboratório pronto |
 | [`router-on-a-stick-inter-vlan-routing-broken.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 

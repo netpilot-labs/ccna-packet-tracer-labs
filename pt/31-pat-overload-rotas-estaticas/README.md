@@ -22,7 +22,7 @@ Duas LANs, uma delas atrás de um segundo roteador, dividem o único endereço p
 
 | Arquivo | O que é |
 |---|---|
-| [`pat-overload-static-routing-start.pkt`](../../4-network-services-and-security/31-pat-overload-static-routing/pat-overload-static-routing-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`pat-overload-static-routing-start.pkt`](../../4-network-services-and-security/31-pat-overload-static-routing/pat-overload-static-routing-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`pat-overload-static-routing-solution.pkt`](../../4-network-services-and-security/31-pat-overload-static-routing/pat-overload-static-routing-solution.pkt) | O laboratório pronto |
 | [`pat-overload-static-routing-broken.pkt`](../../4-network-services-and-security/31-pat-overload-static-routing/pat-overload-static-routing-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

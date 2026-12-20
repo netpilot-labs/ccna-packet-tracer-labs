@@ -22,7 +22,7 @@ One DHCP server two routers away serves two LANs, because R1 forwards each PC's 
 
 | File | What it is |
 |---|---|
-| [`dhcp-relay-ip-helper-start.pkt`](dhcp-relay-ip-helper-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`dhcp-relay-ip-helper-start.pkt`](dhcp-relay-ip-helper-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`dhcp-relay-ip-helper-solution.pkt`](dhcp-relay-ip-helper-solution.pkt) | The finished lab |
 | [`dhcp-relay-ip-helper-broken.pkt`](dhcp-relay-ip-helper-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

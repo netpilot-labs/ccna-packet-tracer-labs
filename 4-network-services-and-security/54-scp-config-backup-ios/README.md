@@ -22,7 +22,7 @@ One router keeps a copy of another's configuration over SCP, the encrypted repla
 
 | File | What it is |
 |---|---|
-| [`scp-config-backup-ios-start.pkt`](scp-config-backup-ios-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`scp-config-backup-ios-start.pkt`](scp-config-backup-ios-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`scp-config-backup-ios-solution.pkt`](scp-config-backup-ios-solution.pkt) | The finished lab |
 | [`scp-config-backup-ios-broken.pkt`](scp-config-backup-ios-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

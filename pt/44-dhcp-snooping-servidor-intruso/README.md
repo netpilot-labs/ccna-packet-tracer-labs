@@ -22,7 +22,7 @@ Um servidor intruso na LAN se oferece como gateway. O DHCP snooping em dois swit
 
 | Arquivo | O que é |
 |---|---|
-| [`dhcp-snooping-start.pkt`](../../4-network-services-and-security/44-dhcp-snooping/dhcp-snooping-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`dhcp-snooping-start.pkt`](../../4-network-services-and-security/44-dhcp-snooping/dhcp-snooping-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`dhcp-snooping-solution.pkt`](../../4-network-services-and-security/44-dhcp-snooping/dhcp-snooping-solution.pkt) | O laboratório pronto |
 | [`dhcp-snooping-broken.pkt`](../../4-network-services-and-security/44-dhcp-snooping/dhcp-snooping-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

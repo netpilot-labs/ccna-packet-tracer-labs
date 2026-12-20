@@ -22,7 +22,7 @@ A two-core campus: LACP EtherChannel trunks to every access switch, HSRP gateway
 
 | File | What it is |
 |---|---|
-| [`project-campus-vlans-hsrp-etherchannel-dhcp-start.pkt`](project-campus-vlans-hsrp-etherchannel-dhcp-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`project-campus-vlans-hsrp-etherchannel-dhcp-start.pkt`](project-campus-vlans-hsrp-etherchannel-dhcp-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`project-campus-vlans-hsrp-etherchannel-dhcp-solution.pkt`](project-campus-vlans-hsrp-etherchannel-dhcp-solution.pkt) | The finished lab |
 | [`project-campus-vlans-hsrp-etherchannel-dhcp-broken.pkt`](project-campus-vlans-hsrp-etherchannel-dhcp-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

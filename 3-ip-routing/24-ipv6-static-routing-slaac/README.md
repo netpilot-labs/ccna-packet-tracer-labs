@@ -22,7 +22,7 @@ Two 1941 routers route IPv6 between two LANs with static routes, and every PC ta
 
 | File | What it is |
 |---|---|
-| [`ipv6-static-routing-slaac-start.pkt`](ipv6-static-routing-slaac-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`ipv6-static-routing-slaac-start.pkt`](ipv6-static-routing-slaac-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`ipv6-static-routing-slaac-solution.pkt`](ipv6-static-routing-slaac-solution.pkt) | The finished lab |
 | [`ipv6-static-routing-slaac-broken.pkt`](ipv6-static-routing-slaac-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

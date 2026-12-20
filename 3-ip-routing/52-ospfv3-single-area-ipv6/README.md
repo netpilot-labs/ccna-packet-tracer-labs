@@ -22,7 +22,7 @@ Three routers run OSPFv2 for IPv4 and OSPFv3 for IPv6 side by side in area 0, so
 
 | File | What it is |
 |---|---|
-| [`ospfv3-single-area-ipv6-start.pkt`](ospfv3-single-area-ipv6-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`ospfv3-single-area-ipv6-start.pkt`](ospfv3-single-area-ipv6-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`ospfv3-single-area-ipv6-solution.pkt`](ospfv3-single-area-ipv6-solution.pkt) | The finished lab |
 | [`ospfv3-single-area-ipv6-broken.pkt`](ospfv3-single-area-ipv6-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

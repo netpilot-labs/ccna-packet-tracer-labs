@@ -22,7 +22,7 @@ Três switches em linha: o root guard impede que o último vire a raiz do spanni
 
 | Arquivo | O que é |
 |---|---|
-| [`root-guard-storm-control-start.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`root-guard-storm-control-start.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`root-guard-storm-control-solution.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-solution.pkt) | O laboratório pronto |
 | [`root-guard-storm-control-broken.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

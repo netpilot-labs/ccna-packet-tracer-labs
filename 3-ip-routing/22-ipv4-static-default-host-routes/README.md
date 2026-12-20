@@ -22,7 +22,7 @@ Three 2911 routers in a line with no routing protocol: a stub router with only a
 
 | File | What it is |
 |---|---|
-| [`ipv4-static-default-host-routes-start.pkt`](ipv4-static-default-host-routes-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`ipv4-static-default-host-routes-start.pkt`](ipv4-static-default-host-routes-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`ipv4-static-default-host-routes-solution.pkt`](ipv4-static-default-host-routes-solution.pkt) | The finished lab |
 | [`ipv4-static-default-host-routes-broken.pkt`](ipv4-static-default-host-routes-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

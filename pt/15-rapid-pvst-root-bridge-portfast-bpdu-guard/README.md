@@ -22,7 +22,7 @@ Três switches 2960 em laço rodam Rapid PVST+ com um root bridge diferente por 
 
 | Arquivo | O que é |
 |---|---|
-| [`rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt`](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt`](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`rapid-pvst-root-bridge-portfast-bpdu-guard-solution.pkt`](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/rapid-pvst-root-bridge-portfast-bpdu-guard-solution.pkt) | O laboratório pronto |
 | [`rapid-pvst-root-bridge-portfast-bpdu-guard-broken.pkt`](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/rapid-pvst-root-bridge-portfast-bpdu-guard-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

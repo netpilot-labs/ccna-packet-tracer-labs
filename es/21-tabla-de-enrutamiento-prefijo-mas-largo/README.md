@@ -22,7 +22,7 @@ Tres routers 2911 donde un destino coincide con dos rutas: una /24 de OSPF por R
 
 | Archivo | Qué es |
 |---|---|
-| [`routing-table-longest-prefix-match-start.pkt`](../../3-ip-routing/21-routing-table-longest-prefix-match/routing-table-longest-prefix-match-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`routing-table-longest-prefix-match-start.pkt`](../../3-ip-routing/21-routing-table-longest-prefix-match/routing-table-longest-prefix-match-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`routing-table-longest-prefix-match-solution.pkt`](../../3-ip-routing/21-routing-table-longest-prefix-match/routing-table-longest-prefix-match-solution.pkt) | El laboratorio terminado |
 | [`routing-table-longest-prefix-match-broken.pkt`](../../3-ip-routing/21-routing-table-longest-prefix-match/routing-table-longest-prefix-match-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

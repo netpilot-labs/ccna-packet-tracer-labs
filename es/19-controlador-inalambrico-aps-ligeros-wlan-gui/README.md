@@ -22,7 +22,7 @@ Un WLC-2504 maneja dos puntos de acceso ligeros con una WLAN de personal en WPA2
 
 | Archivo | Qué es |
 |---|---|
-| [`wlc-lightweight-aps-wlan-gui-start.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`wlc-lightweight-aps-wlan-gui-start.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`wlc-lightweight-aps-wlan-gui-solution.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-solution.pkt) | El laboratorio terminado |
 | [`wlc-lightweight-aps-wlan-gui-broken.pkt`](../../2-switching-and-network-access/19-wlc-lightweight-aps-wlan-gui/wlc-lightweight-aps-wlan-gui-broken.pkt) | El laboratorio terminado con 3 fallas plantadas para encontrar y corregir |
 

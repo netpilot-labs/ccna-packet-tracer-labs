@@ -22,7 +22,7 @@ Tres routers usan OSPFv2 para IPv4 y OSPFv3 para IPv6 al mismo tiempo en el áre
 
 | Archivo | Qué es |
 |---|---|
-| [`ospfv3-single-area-ipv6-start.pkt`](../../3-ip-routing/52-ospfv3-single-area-ipv6/ospfv3-single-area-ipv6-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`ospfv3-single-area-ipv6-start.pkt`](../../3-ip-routing/52-ospfv3-single-area-ipv6/ospfv3-single-area-ipv6-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`ospfv3-single-area-ipv6-solution.pkt`](../../3-ip-routing/52-ospfv3-single-area-ipv6/ospfv3-single-area-ipv6-solution.pkt) | El laboratorio terminado |
 | [`ospfv3-single-area-ipv6-broken.pkt`](../../3-ip-routing/52-ospfv3-single-area-ipv6/ospfv3-single-area-ipv6-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

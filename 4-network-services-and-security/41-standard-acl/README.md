@@ -22,7 +22,7 @@ One named standard ACL on R2 decides which hosts reach a server LAN: PC1 gets in
 
 | File | What it is |
 |---|---|
-| [`standard-acl-start.pkt`](standard-acl-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`standard-acl-start.pkt`](standard-acl-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`standard-acl-solution.pkt`](standard-acl-solution.pkt) | The finished lab |
 | [`standard-acl-broken.pkt`](standard-acl-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

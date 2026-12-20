@@ -22,7 +22,7 @@ R1 and SW1 report every event to a syslog server, and a PC reads their details o
 
 | File | What it is |
 |---|---|
-| [`snmp-and-syslog-start.pkt`](snmp-and-syslog-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`snmp-and-syslog-start.pkt`](snmp-and-syslog-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`snmp-and-syslog-solution.pkt`](snmp-and-syslog-solution.pkt) | The finished lab |
 | [`snmp-and-syslog-broken.pkt`](snmp-and-syslog-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

@@ -22,7 +22,7 @@ Um roteador distribui endereços, gateways e DNS aos PCs de duas LANs, e reserva
 
 | Arquivo | O que é |
 |---|---|
-| [`dhcp-server-on-a-router-start.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`dhcp-server-on-a-router-start.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`dhcp-server-on-a-router-solution.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-solution.pkt) | O laboratório pronto |
 | [`dhcp-server-on-a-router-broken.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
 

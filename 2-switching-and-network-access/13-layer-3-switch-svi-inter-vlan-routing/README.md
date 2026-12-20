@@ -22,7 +22,7 @@ A 3560 multilayer switch routes between three VLANs with SVIs, one of them on it
 
 | File | What it is |
 |---|---|
-| [`layer-3-switch-svi-inter-vlan-routing-start.pkt`](layer-3-switch-svi-inter-vlan-routing-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`layer-3-switch-svi-inter-vlan-routing-start.pkt`](layer-3-switch-svi-inter-vlan-routing-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`layer-3-switch-svi-inter-vlan-routing-solution.pkt`](layer-3-switch-svi-inter-vlan-routing-solution.pkt) | The finished lab |
 | [`layer-3-switch-svi-inter-vlan-routing-broken.pkt`](layer-3-switch-svi-inter-vlan-routing-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

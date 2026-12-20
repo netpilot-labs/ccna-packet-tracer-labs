@@ -22,7 +22,7 @@ Dos switches 2960 llevan dos VLANs por un troncal 802.1Q estático con la VLAN n
 
 | Archivo | Qué es |
 |---|---|
-| [`trunks-802-1q-native-vlan-start.pkt`](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`trunks-802-1q-native-vlan-start.pkt`](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`trunks-802-1q-native-vlan-solution.pkt`](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-solution.pkt) | El laboratorio terminado |
 | [`trunks-802-1q-native-vlan-broken.pkt`](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

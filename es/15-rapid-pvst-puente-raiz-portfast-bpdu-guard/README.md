@@ -22,7 +22,7 @@ Tres switches 2960 en bucle usan Rapid PVST+ con un puente raíz distinto por VL
 
 | Archivo | Qué es |
 |---|---|
-| [`rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt`](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt`](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/rapid-pvst-root-bridge-portfast-bpdu-guard-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`rapid-pvst-root-bridge-portfast-bpdu-guard-solution.pkt`](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/rapid-pvst-root-bridge-portfast-bpdu-guard-solution.pkt) | El laboratorio terminado |
 | [`rapid-pvst-root-bridge-portfast-bpdu-guard-broken.pkt`](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/rapid-pvst-root-bridge-portfast-bpdu-guard-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

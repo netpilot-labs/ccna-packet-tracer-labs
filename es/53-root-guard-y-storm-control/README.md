@@ -22,7 +22,7 @@ Tres switches en línea: root guard impide que el último se convierta en la ra�
 
 | Archivo | Qué es |
 |---|---|
-| [`root-guard-storm-control-start.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`root-guard-storm-control-start.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`root-guard-storm-control-solution.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-solution.pkt) | El laboratorio terminado |
 | [`root-guard-storm-control-broken.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 

@@ -22,7 +22,7 @@ Um roteador 2911 e um switch 2960 recebem as senhas que o equipamento guarda soz
 
 | Arquivo | O que é |
 |---|---|
-| [`local-passwords-enable-secret-start.pkt`](../../4-network-services-and-security/40-local-passwords-enable-secret/local-passwords-enable-secret-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
+| [`local-passwords-enable-secret-start.pkt`](../../4-network-services-and-security/40-local-passwords-enable-secret/local-passwords-enable-secret-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`local-passwords-enable-secret-solution.pkt`](../../4-network-services-and-security/40-local-passwords-enable-secret/local-passwords-enable-secret-solution.pkt) | O laboratório pronto |
 | [`local-passwords-enable-secret-broken.pkt`](../../4-network-services-and-security/40-local-passwords-enable-secret/local-passwords-enable-secret-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
 

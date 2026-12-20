@@ -22,7 +22,7 @@ Three clients that should all open one web page by name: a PC on DHCP, a PC with
 
 | File | What it is |
 |---|---|
-| [`client-connectivity-troubleshooting-start.pkt`](client-connectivity-troubleshooting-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`client-connectivity-troubleshooting-start.pkt`](client-connectivity-troubleshooting-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`client-connectivity-troubleshooting-solution.pkt`](client-connectivity-troubleshooting-solution.pkt) | The finished lab |
 | [`client-connectivity-troubleshooting-broken.pkt`](client-connectivity-troubleshooting-broken.pkt) | The finished lab with 4 planted faults to find and fix |
 

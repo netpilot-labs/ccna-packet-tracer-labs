@@ -22,7 +22,7 @@ R1 sorts traffic into voice and web, marks each with its own DSCP value and give
 
 | File | What it is |
 |---|---|
-| [`qos-classification-marking-start.pkt`](qos-classification-marking-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`qos-classification-marking-start.pkt`](qos-classification-marking-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`qos-classification-marking-solution.pkt`](qos-classification-marking-solution.pkt) | The finished lab |
 | [`qos-classification-marking-broken.pkt`](qos-classification-marking-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 

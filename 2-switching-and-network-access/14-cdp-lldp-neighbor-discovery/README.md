@@ -22,7 +22,7 @@ Two routers, two switches and a PC in one subnet, mapped from the command line w
 
 | File | What it is |
 |---|---|
-| [`cdp-lldp-neighbor-discovery-start.pkt`](cdp-lldp-neighbor-discovery-start.pkt) | Devices placed and cabled, nothing configured: do the tasks here |
+| [`cdp-lldp-neighbor-discovery-start.pkt`](cdp-lldp-neighbor-discovery-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`cdp-lldp-neighbor-discovery-solution.pkt`](cdp-lldp-neighbor-discovery-solution.pkt) | The finished lab |
 | [`cdp-lldp-neighbor-discovery-broken.pkt`](cdp-lldp-neighbor-discovery-broken.pkt) | The finished lab with 3 planted faults to find and fix |
 

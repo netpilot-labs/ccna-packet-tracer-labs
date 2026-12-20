@@ -22,7 +22,7 @@ Cuatro PCs en dos switches: mira cómo se llena la tabla de direcciones MAC a me
 
 | Archivo | Qué es |
 |---|---|
-| [`switching-mac-address-table-start.pkt`](../../foundations/03-switching-mac-address-table/switching-mac-address-table-start.pkt) | Dispositivos colocados y cableados, sin configurar: haz aquí las tareas |
+| [`switching-mac-address-table-start.pkt`](../../foundations/03-switching-mac-address-table/switching-mac-address-table-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`switching-mac-address-table-solution.pkt`](../../foundations/03-switching-mac-address-table/switching-mac-address-table-solution.pkt) | El laboratorio terminado |
 | [`switching-mac-address-table-broken.pkt`](../../foundations/03-switching-mac-address-table/switching-mac-address-table-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
 
