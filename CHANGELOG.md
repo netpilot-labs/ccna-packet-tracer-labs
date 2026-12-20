@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-20: lab 12 laid out again, and the same areas in every lab's three files
+
+All 55 labs are live. No config changed, so no check or fault was run again.
+
+- Lab 12, router-on-a-stick: the devices are placed again so all eight fit one window, with each department's PCs side by side under SW1. The IT PCs used to sit outside the lab area, the last one off the screen. New files and a new topology picture.
+- Labs 01, 02, 04, 07, 09, 11, 13, 14, 18, 23, 25, 26, 30, 31, 33, 35, 36, 39, 43 and 44: the start and broken files now have the same shaded areas and area names as the solution. In labs 07, 30 and 33 a few devices used to sit outside their area.
+
 ## 2026-12-18: v1.2, 16 labs laid out again
 
 All 55 labs are live. The configs did not change, so no check or fault was run again.
