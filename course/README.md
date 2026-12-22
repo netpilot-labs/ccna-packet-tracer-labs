@@ -37,7 +37,7 @@ The groundwork the exam assumes you already have.
 
 | Lesson | v2.0 topics | Lab | Video |
 |---|---|---|---|
-| [01. Your first network: cabling, CLI basics and ping](0-start-here/01-first-network-cli-basics/) | 1.3, 2.4 | [1](../1-network-infrastructure-and-connectivity/01-first-network-cli-basics/) | coming |
+| [01. Your first network: cabling, CLI basics and ping](0-start-here/01-first-network-cli-basics/) | 1.3, 2.4 | [1](../1-network-infrastructure-and-connectivity/01-first-network-cli-basics/) | [watch](https://www.youtube.com/watch?v=GuphW3SNTno) |
 | [02. How a switch learns: the MAC address table, flooding and aging](0-start-here/02-how-a-switch-learns/) | groundwork | [3](../foundations/03-switching-mac-address-table/) | coming |
 | [03. TCP and UDP: a web page and a DNS lookup in simulation mode](0-start-here/03-tcp-and-udp/) | groundwork | [6](../foundations/06-tcp-udp-web-dns-simulation/) | coming |
 

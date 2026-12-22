@@ -28,6 +28,10 @@ A router, a switch and two PCs: the first network every CCNA learner builds, con
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
+## Video
+
+[CCNA v2.0 Lesson 1: Your First Network in Cisco Packet Tracer](https://www.youtube.com/watch?v=GuphW3SNTno) builds this lab step by step, from the start file to the saved configs.
+
 ## Devices
 
 | Device | Model | Type |

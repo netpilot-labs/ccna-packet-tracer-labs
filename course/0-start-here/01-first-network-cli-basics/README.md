@@ -2,7 +2,7 @@
 
 [Free CCNA course](../../README.md) · Part 0. Start here · CCNA 200-301 v2.0: 1.3, 2.4
 
-**Video:** coming
+**Video:** [CCNA v2.0 Lesson 1: Your First Network in Cisco Packet Tracer](https://www.youtube.com/watch?v=GuphW3SNTno)
 
 One router, one switch and two PCs. You cable them, give the router a name and an address, and prove it works with ping.
 
