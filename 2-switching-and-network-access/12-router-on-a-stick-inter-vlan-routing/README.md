@@ -28,6 +28,10 @@ One 2911 router routes between three VLANs on a 2960 switch over a single 802.1Q
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
+## Video
+
+[3 VLANs, 3 Faults: Fix This Broken Cisco Packet Tracer Lab](https://www.youtube.com/watch?v=TZIhPIQ1cTM) finds and fixes all three faults in the broken file. Try the file first: the video gives the answers.
+
 ## Devices
 
 | Device | Model | Type |
