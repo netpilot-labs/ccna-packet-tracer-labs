@@ -270,6 +270,7 @@ The last test day is 2 February 2027. Use the v1.1 column in the tables above, o
 | [ASA 5506 firewall: inside, outside and NAT](asa-5506-firewall-inside-outside-nat/) | an ASA is a CCNP Security device |
 | [ASA 5506 firewalls: DMZ, NAT and a site-to-site IPsec VPN](asa-firewall-dmz-site-to-site-vpn/) | an ASA is a CCNP Security device, and the IPsec VPN is v2.0 topic 4.5 |
 | [IoT smart home](iot-smart-home-packet-tracer/) | IoT is not on the CCNA list |
+| [Star, bus, ring and mesh topologies compared](star-bus-ring-mesh-topology-comparison/) | network shapes are a class project topic, not on the CCNA list |
 
 ## How these files are made
 

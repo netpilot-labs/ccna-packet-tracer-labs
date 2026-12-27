@@ -2,6 +2,12 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-27: star, bus, ring and mesh topologies compared
+
+All 55 labs are live, and there is one more lab beyond the CCNA.
+
+- Star, bus, ring and mesh topologies compared: four separate networks in one file, four PCs in each. Every PC pings the others in its network, and the ring and the mesh keep working after a switch-to-switch cable is deleted. Checked in Packet Tracer 9.0.1.
+
 ## 2026-12-20: start files with every router port shut
 
 All 55 labs are live. Solutions and broken files did not change.
