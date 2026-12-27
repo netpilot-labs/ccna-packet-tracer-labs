@@ -104,6 +104,8 @@ Laboratorios gratis de Cisco Packet Tracer ordenados por los cinco dominios del 
 - [Topologías en estrella, bus, anillo y malla comparadas: laboratorio de Cisco Packet Tracer (.pkt)](comparacion-topologias-estrella-bus-anillo-malla/)
 - [Firewall ASA 5506-X: inside, outside, PAT e inspección: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-5506-x-inside-outside-pat/)
 - [Firewalls ASA 5506-X con DMZ, NAT y VPN de sitio a sitio: laboratorio de Cisco Packet Tracer (.pkt)](firewall-asa-dmz-nat-vpn-ipsec-sitio-a-sitio/)
+- [Práctica de troubleshooting de VLAN con tres fallas plantadas: laboratorio de Cisco Packet Tracer (.pkt)](practica-troubleshooting-vlan-trunk-gateway/)
+- [VPN IPsec sitio a sitio entre dos routers, con NAT a internet: laboratorio de Cisco Packet Tracer (.pkt)](vpn-ipsec-sitio-a-sitio-routers-nat-internet/)
 - [WAN serial con PPP CHAP, HDLC, OSPF, EIGRP, RIPv2 y eBGP: laboratorio de Cisco Packet Tracer (.pkt)](wan-serial-ppp-chap-ospf-eigrp-rip-bgp/)
 
 Estos laboratorios no son de Cisco y no tienen calificación: son archivos `.pkt` normales para practicar.

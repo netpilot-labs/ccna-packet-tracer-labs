@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-27: a VLAN troubleshooting practice lab, and a router VPN with NAT
+
+All 55 labs are live, and there are two more labs beyond the CCNA.
+
+- VLAN troubleshooting practice with three planted faults: one router, two switches, two VLANs and six PCs, with the answers folded at the bottom of the page. The symptoms and the three fixes were checked in Packet Tracer 9.0.1.
+- Site-to-site IPsec VPN between two routers, with NAT: two offices ping each other through the tunnel, and their PCs open a web server on the internet with PAT on the same routers. Checked in Packet Tracer 9.0.1.
+
 ## 2026-12-27: star, bus, ring and mesh topologies compared
 
 All 55 labs are live, and there is one more lab beyond the CCNA.
