@@ -111,3 +111,5 @@ Precisa de um laboratório que não está aqui, ou de um com os seus próprios e
 - [WAN serial com PPP CHAP, HDLC, OSPF, EIGRP, RIPv2 e eBGP: laboratório do Cisco Packet Tracer (.pkt)](wan-serial-ppp-chap-hdlc-ospf-eigrp-rip-bgp/)
 
 Estes laboratórios não são da Cisco e não têm correção: são arquivos `.pkt` comuns para praticar.
+
+Monte um arquivo do Packet Tracer para a sua própria rede: [abra o NetPilot](https://app.netpilot.io/sign-in?utm_source=github&utm_medium=readme&utm_campaign=ccna-labs&utm_content=front-bottom).
