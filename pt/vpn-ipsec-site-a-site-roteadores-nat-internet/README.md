@@ -6,6 +6,8 @@ Dois escritórios, cada um atrás de um roteador 2911, ligados por um roteador I
 
 **Download:** [`router-site-to-site-ipsec-vpn-nat-internet.pkt`](../../router-site-to-site-ipsec-vpn-nat-internet/router-site-to-site-ipsec-vpn-nat-internet.pkt) (10 dispositivos, 9 links). Packet Tracer 9.0 ou mais recente.
 
+**Quer este laboratório com os seus próprios endereços, ou uma nova versão com falhas?** [Monte a partir deste prompt](https://app.netpilot.io/?prompt=Two%20offices%20with%20a%202911%20router%20each%2C%20joined%20through%20an%20ISP%20router%20that%20knows%20nothing%20about%20the%20office%20networks.%20Build%20a%20site-to-site%20IPsec%20VPN%20between%20the%20two%20routers%2C%20PCs%20in%20each%20office%20still%20reach%20a%20web%20server%20on%20the%20internet%20with%20NAT%2C%20and%20tell%20me%20how%20to%20prove%20the%20traffic%20is%20encrypted.%20As%20a%20Packet%20Tracer%20file%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=router-site-to-site-ipsec-vpn-nat-internet-top).
+
 **Verificado:** Aberto e testado no Cisco Packet Tracer 9.0.1 em 2026-12-27: todos os testes abaixo passaram lá.
 
 **CCNA 200-301 v2.0:** 4.3 (NAT e PAT), 4.5 (VPNs IPsec).
@@ -55,8 +57,10 @@ O [NetPilot](https://netpilot.io) montou este arquivo a partir deste prompt em i
 
 Mude o prompt (outros endereços, mais dispositivos, outro modelo, um arquivo para o Packet Tracer 8.2) e receba um `.pkt` novo:
 
-- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=Two%20offices%20with%20a%202911%20router%20each%2C%20joined%20through%20an%20ISP%20router%20that%20knows%20nothing%20about%20the%20office%20networks.%20Build%20a%20site-to-site%20IPsec%20VPN%20between%20the%20two%20routers%2C%20PCs%20in%20each%20office%20still%20reach%20a%20web%20server%20on%20the%20internet%20with%20NAT%2C%20and%20tell%20me%20how%20to%20prove%20the%20traffic%20is%20encrypted.%20As%20a%20Packet%20Tracer%20file%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=router-site-to-site-ipsec-vpn-nat-internet), edite e baixe o arquivo no cartão de exportação.
+- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=Two%20offices%20with%20a%202911%20router%20each%2C%20joined%20through%20an%20ISP%20router%20that%20knows%20nothing%20about%20the%20office%20networks.%20Build%20a%20site-to-site%20IPsec%20VPN%20between%20the%20two%20routers%2C%20PCs%20in%20each%20office%20still%20reach%20a%20web%20server%20on%20the%20internet%20with%20NAT%2C%20and%20tell%20me%20how%20to%20prove%20the%20traffic%20is%20encrypted.%20As%20a%20Packet%20Tracer%20file%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=router-site-to-site-ipsec-vpn-nat-internet-bottom), edite e baixe o arquivo no cartão de exportação.
 - **ChatGPT:** adicione [o plugin do NetPilot](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32) e cole o prompt.
 - **Claude:** adicione [o conector do NetPilot](https://claude.ai/directory/netpilot) e cole o prompt.
+
+Este laboratório ajudou? [Dê uma estrela ao repositório](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que outros estudantes de CCNA o encontrem.
 
 [Todos os laboratórios do Packet Tracer](../README.md)

@@ -1,4 +1,4 @@
-# 53. Root guard y storm control: laboratorio de Cisco Packet Tracer (.pkt)
+# 53. Root guard y storm control: laboratorio de Cisco Packet Tracer para el CCNA 2.0 (.pkt)
 
 [English](../../2-switching-and-network-access/53-root-guard-storm-control/) · Español · [Português](../../pt/53-root-guard-e-storm-control/)
 
@@ -25,6 +25,8 @@ Tres switches en línea: root guard impide que el último se convierta en la ra�
 | [`root-guard-storm-control-start.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`root-guard-storm-control-solution.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-solution.pkt) | El laboratorio terminado |
 | [`root-guard-storm-control-broken.pkt`](../../2-switching-and-network-access/53-root-guard-storm-control/root-guard-storm-control-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
+
+**¿Quieres este laboratorio con tus propias direcciones, o una nueva versión con fallas?** [Créalo a partir de este prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20switch%20protection%20lab%20with%20root%20guard%20and%20storm%20control.%20Three%202960%20switches%20in%20a%20line%3A%20SW1%20G0%2F1%20to%20SW2%20G0%2F1%20and%20SW2%20G0%2F2%20to%20SW3%20G0%2F1%2C%20both%20links%20802.1Q%20trunks.%20VLAN%2010%20USERS%20%28192.168.10.0%2F24%29%20on%20all%20three%20switches.%20spanning-tree%20mode%20rapid-pvst%20on%20every%20switch.%20SW1%20is%20the%20root%20for%20VLAN%2010%20with%20priority%204096.%20SW2%20G0%2F2%20has%20spanning-tree%20guard%20root.%20PC1%20on%20SW1%20F0%2F1%20at%20192.168.10.11%2C%20PC2%20on%20SW2%20F0%2F1%20at%20192.168.10.12%20and%20PC3%20on%20SW3%20F0%2F1%20at%20192.168.10.13.%20Every%20PC%20port%20is%20an%20access%20port%20in%20VLAN%2010%20with%20spanning-tree%20portfast%2C%20spanning-tree%20bpduguard%20enable%20and%20storm-control%20broadcast%20level%2010.%20Every%20PC%20pings%20the%20other%20two.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=53-root-guard-storm-control-top).
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -156,8 +158,10 @@ interface FastEthernet0/1
 
 </details>
 
+¿Te sirvió este laboratorio? [Dale una estrella al repositorio](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que otros estudiantes de CCNA lo encuentren.
+
 ---
 
 [← Anterior](../15-rapid-pvst-puente-raiz-portfast-bpdu-guard/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../16-etherchannel-lacp-capa-2-y-capa-3/)
 
-¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20switch%20protection%20lab%20with%20root%20guard%20and%20storm%20control.%20Three%202960%20switches%20in%20a%20line%3A%20SW1%20G0%2F1%20to%20SW2%20G0%2F1%20and%20SW2%20G0%2F2%20to%20SW3%20G0%2F1%2C%20both%20links%20802.1Q%20trunks.%20VLAN%2010%20USERS%20%28192.168.10.0%2F24%29%20on%20all%20three%20switches.%20spanning-tree%20mode%20rapid-pvst%20on%20every%20switch.%20SW1%20is%20the%20root%20for%20VLAN%2010%20with%20priority%204096.%20SW2%20G0%2F2%20has%20spanning-tree%20guard%20root.%20PC1%20on%20SW1%20F0%2F1%20at%20192.168.10.11%2C%20PC2%20on%20SW2%20F0%2F1%20at%20192.168.10.12%20and%20PC3%20on%20SW3%20F0%2F1%20at%20192.168.10.13.%20Every%20PC%20port%20is%20an%20access%20port%20in%20VLAN%2010%20with%20spanning-tree%20portfast%2C%20spanning-tree%20bpduguard%20enable%20and%20storm-control%20broadcast%20level%2010.%20Every%20PC%20pings%20the%20other%20two.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=53-root-guard-storm-control).
+¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20switch%20protection%20lab%20with%20root%20guard%20and%20storm%20control.%20Three%202960%20switches%20in%20a%20line%3A%20SW1%20G0%2F1%20to%20SW2%20G0%2F1%20and%20SW2%20G0%2F2%20to%20SW3%20G0%2F1%2C%20both%20links%20802.1Q%20trunks.%20VLAN%2010%20USERS%20%28192.168.10.0%2F24%29%20on%20all%20three%20switches.%20spanning-tree%20mode%20rapid-pvst%20on%20every%20switch.%20SW1%20is%20the%20root%20for%20VLAN%2010%20with%20priority%204096.%20SW2%20G0%2F2%20has%20spanning-tree%20guard%20root.%20PC1%20on%20SW1%20F0%2F1%20at%20192.168.10.11%2C%20PC2%20on%20SW2%20F0%2F1%20at%20192.168.10.12%20and%20PC3%20on%20SW3%20F0%2F1%20at%20192.168.10.13.%20Every%20PC%20port%20is%20an%20access%20port%20in%20VLAN%2010%20with%20spanning-tree%20portfast%2C%20spanning-tree%20bpduguard%20enable%20and%20storm-control%20broadcast%20level%2010.%20Every%20PC%20pings%20the%20other%20two.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=53-root-guard-storm-control-bottom).

@@ -1,4 +1,4 @@
-# 23. A floating static route as a backup link: Cisco Packet Tracer lab (.pkt)
+# 23. A floating static route as a backup link: Cisco Packet Tracer lab for CCNA 2.0 (.pkt)
 
 English · [Español](../../es/23-ruta-estatica-flotante-enlace-de-respaldo/) · [Português](../../pt/23-rota-estatica-flutuante-enlace-de-backup/)
 
@@ -25,6 +25,8 @@ Two 2911 routers joined by two links: static routes use the primary, and floatin
 | [`floating-static-route-backup-link-start.pkt`](floating-static-route-backup-link-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`floating-static-route-backup-link-solution.pkt`](floating-static-route-backup-link-solution.pkt) | The finished lab |
 | [`floating-static-route-backup-link-broken.pkt`](floating-static-route-backup-link-broken.pkt) | The finished lab with 2 planted faults to find and fix |
+
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20floating%20static%20route%20as%20a%20backup%20link.%20Two%202911%20routers%20R1%20and%20R2%20joined%20by%20two%20links%3A%20the%20primary%20R1%20G0%2F0%20to%20R2%20G0%2F0%20on%2010.0.1.0%2F30%20and%20the%20backup%20R1%20G0%2F1%20to%20R2%20G0%2F1%20on%2010.0.2.0%2F30%2C%20R1%20.1%20and%20R2%20.2%20on%20both.%20R1%20G0%2F2%20goes%20to%202960%20switch%20SW1%20G0%2F1%20with%20PC1%20on%20SW1%20F0%2F1%2C%20LAN%20192.168.1.0%2F24.%20R2%20G0%2F2%20goes%20to%202960%20switch%20SW2%20G0%2F1%20with%20PC2%20on%20SW2%20F0%2F1%2C%20LAN%20192.168.2.0%2F24.%20Routers%20are%20.1%20on%20their%20LANs%20and%20the%20PCs%20.10%20with%20gateway%20.1.%20Each%20router%20has%20a%20static%20route%20to%20the%20other%20LAN%20over%20the%20primary%20link%20and%20a%20floating%20static%20route%20to%20it%20over%20the%20backup%20link%20with%20administrative%20distance%2010.%20When%20the%20primary%20link%20goes%20down%2C%20PC1%20must%20still%20ping%20PC2.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=23-floating-static-route-backup-link-top).
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
@@ -171,8 +173,10 @@ end
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../3-ip-routing/22-ipv4-static-default-host-routes/) · [All CCNA labs](../../README.md) · [Next →](../../3-ip-routing/24-ipv6-static-routing-slaac/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20floating%20static%20route%20as%20a%20backup%20link.%20Two%202911%20routers%20R1%20and%20R2%20joined%20by%20two%20links%3A%20the%20primary%20R1%20G0%2F0%20to%20R2%20G0%2F0%20on%2010.0.1.0%2F30%20and%20the%20backup%20R1%20G0%2F1%20to%20R2%20G0%2F1%20on%2010.0.2.0%2F30%2C%20R1%20.1%20and%20R2%20.2%20on%20both.%20R1%20G0%2F2%20goes%20to%202960%20switch%20SW1%20G0%2F1%20with%20PC1%20on%20SW1%20F0%2F1%2C%20LAN%20192.168.1.0%2F24.%20R2%20G0%2F2%20goes%20to%202960%20switch%20SW2%20G0%2F1%20with%20PC2%20on%20SW2%20F0%2F1%2C%20LAN%20192.168.2.0%2F24.%20Routers%20are%20.1%20on%20their%20LANs%20and%20the%20PCs%20.10%20with%20gateway%20.1.%20Each%20router%20has%20a%20static%20route%20to%20the%20other%20LAN%20over%20the%20primary%20link%20and%20a%20floating%20static%20route%20to%20it%20over%20the%20backup%20link%20with%20administrative%20distance%2010.%20When%20the%20primary%20link%20goes%20down%2C%20PC1%20must%20still%20ping%20PC2.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=23-floating-static-route-backup-link).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20floating%20static%20route%20as%20a%20backup%20link.%20Two%202911%20routers%20R1%20and%20R2%20joined%20by%20two%20links%3A%20the%20primary%20R1%20G0%2F0%20to%20R2%20G0%2F0%20on%2010.0.1.0%2F30%20and%20the%20backup%20R1%20G0%2F1%20to%20R2%20G0%2F1%20on%2010.0.2.0%2F30%2C%20R1%20.1%20and%20R2%20.2%20on%20both.%20R1%20G0%2F2%20goes%20to%202960%20switch%20SW1%20G0%2F1%20with%20PC1%20on%20SW1%20F0%2F1%2C%20LAN%20192.168.1.0%2F24.%20R2%20G0%2F2%20goes%20to%202960%20switch%20SW2%20G0%2F1%20with%20PC2%20on%20SW2%20F0%2F1%2C%20LAN%20192.168.2.0%2F24.%20Routers%20are%20.1%20on%20their%20LANs%20and%20the%20PCs%20.10%20with%20gateway%20.1.%20Each%20router%20has%20a%20static%20route%20to%20the%20other%20LAN%20over%20the%20primary%20link%20and%20a%20floating%20static%20route%20to%20it%20over%20the%20backup%20link%20with%20administrative%20distance%2010.%20When%20the%20primary%20link%20goes%20down%2C%20PC1%20must%20still%20ping%20PC2.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=23-floating-static-route-backup-link-bottom).

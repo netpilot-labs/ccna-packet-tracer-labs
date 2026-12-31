@@ -1,4 +1,4 @@
-# 4. Direccionamiento IPv4, rangos privados y la configuración IP de un cliente: laboratorio de Cisco Packet Tracer (.pkt)
+# 4. Direccionamiento IPv4, rangos privados y la configuración IP de un cliente: laboratorio de Cisco Packet Tracer para el CCNA 2.0 (.pkt)
 
 [English](../../1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/) · Español · [Português](../../pt/04-enderecamento-ipv4-enderecos-privados/)
 
@@ -25,6 +25,8 @@ Un router une dos redes privadas, 10.1.1.0/24 y 172.16.1.0/24: asigna la direcci
 | [`ipv4-addressing-private-ranges-client-ip-start.pkt`](../../1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/ipv4-addressing-private-ranges-client-ip-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`ipv4-addressing-private-ranges-client-ip-solution.pkt`](../../1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/ipv4-addressing-private-ranges-client-ip-solution.pkt) | El laboratorio terminado |
 | [`ipv4-addressing-private-ranges-client-ip-broken.pkt`](../../1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/ipv4-addressing-private-ranges-client-ip-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
+
+**¿Quieres este laboratorio con tus propias direcciones, o una nueva versión con fallas?** [Créalo a partir de este prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20IPv4%20addressing%2C%20private%20ranges%20and%20client%20IP%20settings.%20One%202911%20router%20R1.%20R1%20G0%2F0%20to%20switch%20SW1%20G0%2F1%20with%20the%20LAN%2010.1.1.0%2F24%2C%20R1%20at%2010.1.1.1%2C%20PC-A1%20on%20SW1%20F0%2F1%20at%2010.1.1.10%20and%20PC-A2%20on%20SW1%20F0%2F2%20at%2010.1.1.11.%20R1%20G0%2F1%20to%20switch%20SW2%20G0%2F1%20with%20the%20LAN%20172.16.1.0%2F24%2C%20R1%20at%20172.16.1.1%2C%20PC-B1%20on%20SW2%20F0%2F1%20at%20172.16.1.10%20and%20Laptop-B2%20on%20SW2%20F0%2F2%20at%20172.16.1.11.%20SW1%20and%20SW2%20are%202960%20switches.%20Every%20host%20uses%20its%20LAN%27s%20.1%20as%20the%20default%20gateway%20and%2010.1.1.1%20as%20the%20DNS%20server.%20Every%20host%20must%20ping%20every%20other%20host.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=04-ipv4-addressing-private-ranges-client-ip-top).
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -143,8 +145,10 @@ end
 
 </details>
 
+¿Te sirvió este laboratorio? [Dale una estrella al repositorio](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que otros estudiantes de CCNA lo encuentren.
+
 ---
 
 [← Anterior](../02-cables-interfaces-velocidad-duplex/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../05-subneteo-vlsm-tres-lans/)
 
-¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20IPv4%20addressing%2C%20private%20ranges%20and%20client%20IP%20settings.%20One%202911%20router%20R1.%20R1%20G0%2F0%20to%20switch%20SW1%20G0%2F1%20with%20the%20LAN%2010.1.1.0%2F24%2C%20R1%20at%2010.1.1.1%2C%20PC-A1%20on%20SW1%20F0%2F1%20at%2010.1.1.10%20and%20PC-A2%20on%20SW1%20F0%2F2%20at%2010.1.1.11.%20R1%20G0%2F1%20to%20switch%20SW2%20G0%2F1%20with%20the%20LAN%20172.16.1.0%2F24%2C%20R1%20at%20172.16.1.1%2C%20PC-B1%20on%20SW2%20F0%2F1%20at%20172.16.1.10%20and%20Laptop-B2%20on%20SW2%20F0%2F2%20at%20172.16.1.11.%20SW1%20and%20SW2%20are%202960%20switches.%20Every%20host%20uses%20its%20LAN%27s%20.1%20as%20the%20default%20gateway%20and%2010.1.1.1%20as%20the%20DNS%20server.%20Every%20host%20must%20ping%20every%20other%20host.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=04-ipv4-addressing-private-ranges-client-ip).
+¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20IPv4%20addressing%2C%20private%20ranges%20and%20client%20IP%20settings.%20One%202911%20router%20R1.%20R1%20G0%2F0%20to%20switch%20SW1%20G0%2F1%20with%20the%20LAN%2010.1.1.0%2F24%2C%20R1%20at%2010.1.1.1%2C%20PC-A1%20on%20SW1%20F0%2F1%20at%2010.1.1.10%20and%20PC-A2%20on%20SW1%20F0%2F2%20at%2010.1.1.11.%20R1%20G0%2F1%20to%20switch%20SW2%20G0%2F1%20with%20the%20LAN%20172.16.1.0%2F24%2C%20R1%20at%20172.16.1.1%2C%20PC-B1%20on%20SW2%20F0%2F1%20at%20172.16.1.10%20and%20Laptop-B2%20on%20SW2%20F0%2F2%20at%20172.16.1.11.%20SW1%20and%20SW2%20are%202960%20switches.%20Every%20host%20uses%20its%20LAN%27s%20.1%20as%20the%20default%20gateway%20and%2010.1.1.1%20as%20the%20DNS%20server.%20Every%20host%20must%20ping%20every%20other%20host.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=04-ipv4-addressing-private-ranges-client-ip-bottom).

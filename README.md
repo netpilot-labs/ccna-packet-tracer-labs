@@ -1,18 +1,19 @@
-# CCNA Packet Tracer labs: free .pkt files for CCNA 200-301 v2.0
+# CCNA 2.0 Packet Tracer labs: free .pkt files for CCNA 200-301 v2.0
 
 English · [Español](es/) · [Português](pt/)
 
-## Free CCNA course: watch, lab, quiz
+## Free CCNA course: lab, quiz, video
 
 These labs are the home of a **[free CCNA 200-301 v2.0 course](course/README.md)**: 45 lessons in the order of the
-five exam domains, each with a video on the [NetPilot YouTube channel](https://www.youtube.com/@NetPilotio), the
-Packet Tracer lab to do yourself, a broken copy to troubleshoot and a five-question quiz. For anyone starting the CCNA,
-from zero to exam day.
+five exam domains, with Packet Tracer labs to do yourself, broken copies to troubleshoot and a five-question quiz each.
+For anyone starting the CCNA, from zero to exam day.
 
-1. **Watch** the lesson video, linked on each [lesson page](course/README.md).
-2. **Open the lab**: do the start file, then fix the broken file.
-3. **Take the quiz** on the lesson page.
-4. **Tick it off** in your copy of the [progress checklist](PROGRESS.md), and keep your work in a [portfolio](PORTFOLIO.md).
+1. **Open the lab** on the [lesson page](course/README.md): do the start file, then fix the broken file.
+2. **Take the quiz** on the lesson page.
+3. **Tick it off** in your copy of the [progress checklist](PROGRESS.md), and keep your work in a [portfolio](PORTFOLIO.md).
+
+New videos join the lessons as they come out on the [NetPilot YouTube channel](https://www.youtube.com/@NetPilotio).
+The first one is [lesson 1, your first network](https://www.youtube.com/watch?v=GuphW3SNTno).
 
 Questions and study partners: the [study group](https://github.com/netpilot-labs/ccna-packet-tracer-labs/discussions).
 
@@ -27,9 +28,10 @@ page shows the screenshots from that check. No sign-up needed.
 code is 200-301 for both, and every lab below lists its topics in both: [v2.0 coverage](#ccna-v20-exam-topic-coverage),
 [v1.1 coverage](#taking-ccna-v11).
 
-**[Download all 55 labs in one zip](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases/latest/download/ccna-packet-tracer-labs.zip)**, or open one lab below and take its files there.
+**[Download all 55 labs in one zip](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases/latest/download/ccna-packet-tracer-labs.zip)**, or open one lab below and take its files there. If the labs help you,
+[star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
 
-All 55 labs are live. Watch or star the repository to hear when one changes.
+All 55 labs are live. Watch the repository to hear when one changes.
 
 ## CCNA v2.0 troubleshooting labs
 
@@ -52,6 +54,7 @@ Every other lab has a broken file too.
 
 ## The labs
 
+**Need a lab that is not here, or one with your own addresses?** [Describe it in NetPilot](https://app.netpilot.io/sign-in?utm_source=github&utm_medium=readme&utm_campaign=ccna-labs&utm_content=front-top) and get the `.pkt` file.
 
 ### 1. Network Infrastructure and Connectivity
 
@@ -287,7 +290,7 @@ there. A file is published only after it passes. For example, lab 1's prompt:
 
 Describe the network you need (devices, models, VLANs, addresses, protocols) and get a `.pkt` back:
 
-- **NetPilot app:** [app.netpilot.io](https://app.netpilot.io/sign-in?utm_source=github&utm_medium=readme&utm_campaign=ccna-labs), then download the file from the export card.
+- **NetPilot app:** [app.netpilot.io](https://app.netpilot.io/sign-in?utm_source=github&utm_medium=readme&utm_campaign=ccna-labs&utm_content=front-bottom), then download the file from the export card.
 - **ChatGPT:** add [the NetPilot plugin](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32) and ask for a Packet Tracer file.
 - **Claude:** add [the NetPilot connector](https://claude.ai/directory/netpilot) and ask for a Packet Tracer file.
 

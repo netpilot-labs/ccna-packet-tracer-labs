@@ -1,4 +1,4 @@
-# 33. Un servidor DHCP en un router: laboratorio de Cisco Packet Tracer (.pkt)
+# 33. Un servidor DHCP en un router: laboratorio de Cisco Packet Tracer para el CCNA 2.0 (.pkt)
 
 [English](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/) · Español · [Português](../../pt/33-servidor-dhcp-em-um-roteador/)
 
@@ -25,6 +25,8 @@ Un router reparte direcciones, puertas de enlace y DNS a los PCs de dos LANs, y 
 | [`dhcp-server-on-a-router-start.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`dhcp-server-on-a-router-solution.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-solution.pkt) | El laboratorio terminado |
 | [`dhcp-server-on-a-router-broken.pkt`](../../1-network-infrastructure-and-connectivity/33-dhcp-server-on-a-router/dhcp-server-on-a-router-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
+
+**¿Quieres este laboratorio con tus propias direcciones, o una nueva versión con fallas?** [Créalo a partir de este prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20router%20as%20the%20DHCP%20server%20for%20two%20LANs.%20One%202911%20router%20R1%2C%20two%202960%20switches%20SW1%20and%20SW2%2C%20and%20four%20PCs.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20with%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW1%20F0%2F2.%20R1%20G0%2F1%20to%20SW2%20G0%2F1%2C%20with%20PC3%20on%20SW2%20F0%2F1%20and%20PC4%20on%20SW2%20F0%2F2.%20R1%20G0%2F0%20is%20192.168.10.1%2F24%20and%20R1%20G0%2F1%20is%20192.168.20.1%2F24.%20On%20R1%2C%20exclude%20192.168.10.1%20to%20192.168.10.10%20and%20192.168.20.1%20to%20192.168.20.10%20from%20DHCP.%20Pool%20LAN10%20serves%20192.168.10.0%2F24%20with%20the%20default%20router%20192.168.10.1%20and%20pool%20LAN20%20serves%20192.168.20.0%2F24%20with%20the%20default%20router%20192.168.20.1%2C%20both%20with%20the%20DNS%20server%208.8.8.8.%20All%20four%20PCs%20use%20DHCP%2C%20and%20every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=33-dhcp-server-on-a-router-top).
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -165,8 +167,10 @@ end
 
 </details>
 
+¿Te sirvió este laboratorio? [Dale una estrella al repositorio](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que otros estudiantes de CCNA lo encuentren.
+
 ---
 
 [← Anterior](../09-proyecto-oficina-pequena-wifi-dhcp-dns-web/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../34-relay-dhcp-ip-helper-address/)
 
-¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20router%20as%20the%20DHCP%20server%20for%20two%20LANs.%20One%202911%20router%20R1%2C%20two%202960%20switches%20SW1%20and%20SW2%2C%20and%20four%20PCs.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20with%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW1%20F0%2F2.%20R1%20G0%2F1%20to%20SW2%20G0%2F1%2C%20with%20PC3%20on%20SW2%20F0%2F1%20and%20PC4%20on%20SW2%20F0%2F2.%20R1%20G0%2F0%20is%20192.168.10.1%2F24%20and%20R1%20G0%2F1%20is%20192.168.20.1%2F24.%20On%20R1%2C%20exclude%20192.168.10.1%20to%20192.168.10.10%20and%20192.168.20.1%20to%20192.168.20.10%20from%20DHCP.%20Pool%20LAN10%20serves%20192.168.10.0%2F24%20with%20the%20default%20router%20192.168.10.1%20and%20pool%20LAN20%20serves%20192.168.20.0%2F24%20with%20the%20default%20router%20192.168.20.1%2C%20both%20with%20the%20DNS%20server%208.8.8.8.%20All%20four%20PCs%20use%20DHCP%2C%20and%20every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=33-dhcp-server-on-a-router).
+¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20router%20as%20the%20DHCP%20server%20for%20two%20LANs.%20One%202911%20router%20R1%2C%20two%202960%20switches%20SW1%20and%20SW2%2C%20and%20four%20PCs.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20with%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW1%20F0%2F2.%20R1%20G0%2F1%20to%20SW2%20G0%2F1%2C%20with%20PC3%20on%20SW2%20F0%2F1%20and%20PC4%20on%20SW2%20F0%2F2.%20R1%20G0%2F0%20is%20192.168.10.1%2F24%20and%20R1%20G0%2F1%20is%20192.168.20.1%2F24.%20On%20R1%2C%20exclude%20192.168.10.1%20to%20192.168.10.10%20and%20192.168.20.1%20to%20192.168.20.10%20from%20DHCP.%20Pool%20LAN10%20serves%20192.168.10.0%2F24%20with%20the%20default%20router%20192.168.10.1%20and%20pool%20LAN20%20serves%20192.168.20.0%2F24%20with%20the%20default%20router%20192.168.20.1%2C%20both%20with%20the%20DNS%20server%208.8.8.8.%20All%20four%20PCs%20use%20DHCP%2C%20and%20every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=33-dhcp-server-on-a-router-bottom).

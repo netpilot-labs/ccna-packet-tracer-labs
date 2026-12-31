@@ -1,4 +1,4 @@
-# 11. Trunks: 802.1Q, VLANs permitidas e a VLAN nativa: laboratório do Cisco Packet Tracer (.pkt)
+# 11. Trunks: 802.1Q, VLANs permitidas e a VLAN nativa: laboratório do Cisco Packet Tracer para o CCNA 2.0 (.pkt)
 
 [English](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/) · [Español](../../es/11-troncales-802-1q-vlan-nativa/) · Português
 
@@ -25,6 +25,8 @@ Dois switches 2960 levam duas VLANs por um trunk 802.1Q estático com a VLAN nat
 | [`trunks-802-1q-native-vlan-start.pkt`](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`trunks-802-1q-native-vlan-solution.pkt`](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-solution.pkt) | O laboratório pronto |
 | [`trunks-802-1q-native-vlan-broken.pkt`](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/trunks-802-1q-native-vlan-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
+
+**Quer este laboratório com os seus próprios endereços, ou uma nova versão com falhas?** [Monte a partir deste prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20802.1Q%20trunk%20lab.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20VLAN%2010%20SALES%20%28192.168.10.0%2F24%29%2C%20VLAN%2020%20ENG%20%28192.168.20.0%2F24%29%20and%20VLAN%2099%20NATIVE%20on%20both%20switches.%20PC-A1%20on%20SW1%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.11%2C%20PC-B1%20on%20SW1%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.11%2C%20PC-A2%20on%20SW2%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.12%2C%20PC-B2%20on%20SW2%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.12.%20G0%2F1%20on%20both%20switches%20is%20a%20static%20802.1Q%20trunk%20with%20switchport%20nonegotiate%2C%20native%20VLAN%2099%20and%20allowed%20VLANs%2010%2C%2020%20and%2099.%20PC-A1%20pings%20PC-A2%20and%20PC-B1%20pings%20PC-B2%20across%20the%20trunk.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=11-trunks-802-1q-native-vlan-top).
 
 Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-15: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
@@ -157,8 +159,10 @@ end
 
 </details>
 
+Este laboratório ajudou? [Dê uma estrela ao repositório](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que outros estudantes de CCNA o encontrem.
+
 ---
 
 [← Anterior](../10-vlans-portas-de-acesso-dados-e-voz/) · [Todos os laboratórios do CCNA](../README.md) · [Próximo →](../12-roteamento-entre-vlans-router-on-a-stick/)
 
-Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20802.1Q%20trunk%20lab.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20VLAN%2010%20SALES%20%28192.168.10.0%2F24%29%2C%20VLAN%2020%20ENG%20%28192.168.20.0%2F24%29%20and%20VLAN%2099%20NATIVE%20on%20both%20switches.%20PC-A1%20on%20SW1%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.11%2C%20PC-B1%20on%20SW1%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.11%2C%20PC-A2%20on%20SW2%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.12%2C%20PC-B2%20on%20SW2%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.12.%20G0%2F1%20on%20both%20switches%20is%20a%20static%20802.1Q%20trunk%20with%20switchport%20nonegotiate%2C%20native%20VLAN%2099%20and%20allowed%20VLANs%2010%2C%2020%20and%2099.%20PC-A1%20pings%20PC-A2%20and%20PC-B1%20pings%20PC-B2%20across%20the%20trunk.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=11-trunks-802-1q-native-vlan).
+Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20802.1Q%20trunk%20lab.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20VLAN%2010%20SALES%20%28192.168.10.0%2F24%29%2C%20VLAN%2020%20ENG%20%28192.168.20.0%2F24%29%20and%20VLAN%2099%20NATIVE%20on%20both%20switches.%20PC-A1%20on%20SW1%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.11%2C%20PC-B1%20on%20SW1%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.11%2C%20PC-A2%20on%20SW2%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.12%2C%20PC-B2%20on%20SW2%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.12.%20G0%2F1%20on%20both%20switches%20is%20a%20static%20802.1Q%20trunk%20with%20switchport%20nonegotiate%2C%20native%20VLAN%2099%20and%20allowed%20VLANs%2010%2C%2020%20and%2099.%20PC-A1%20pings%20PC-A2%20and%20PC-B1%20pings%20PC-B2%20across%20the%20trunk.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=11-trunks-802-1q-native-vlan-bottom).

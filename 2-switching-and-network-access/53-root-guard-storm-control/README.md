@@ -1,4 +1,4 @@
-# 53. Root guard and storm control on switch ports: Cisco Packet Tracer lab (.pkt)
+# 53. Root guard and storm control on switch ports: Cisco Packet Tracer lab for CCNA 2.0 (.pkt)
 
 English · [Español](../../es/53-root-guard-y-storm-control/) · [Português](../../pt/53-root-guard-e-storm-control/)
 
@@ -25,6 +25,8 @@ Three switches in a line: root guard stops the last one from taking over as span
 | [`root-guard-storm-control-start.pkt`](root-guard-storm-control-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`root-guard-storm-control-solution.pkt`](root-guard-storm-control-solution.pkt) | The finished lab |
 | [`root-guard-storm-control-broken.pkt`](root-guard-storm-control-broken.pkt) | The finished lab with 2 planted faults to find and fix |
+
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20switch%20protection%20lab%20with%20root%20guard%20and%20storm%20control.%20Three%202960%20switches%20in%20a%20line%3A%20SW1%20G0%2F1%20to%20SW2%20G0%2F1%20and%20SW2%20G0%2F2%20to%20SW3%20G0%2F1%2C%20both%20links%20802.1Q%20trunks.%20VLAN%2010%20USERS%20%28192.168.10.0%2F24%29%20on%20all%20three%20switches.%20spanning-tree%20mode%20rapid-pvst%20on%20every%20switch.%20SW1%20is%20the%20root%20for%20VLAN%2010%20with%20priority%204096.%20SW2%20G0%2F2%20has%20spanning-tree%20guard%20root.%20PC1%20on%20SW1%20F0%2F1%20at%20192.168.10.11%2C%20PC2%20on%20SW2%20F0%2F1%20at%20192.168.10.12%20and%20PC3%20on%20SW3%20F0%2F1%20at%20192.168.10.13.%20Every%20PC%20port%20is%20an%20access%20port%20in%20VLAN%2010%20with%20spanning-tree%20portfast%2C%20spanning-tree%20bpduguard%20enable%20and%20storm-control%20broadcast%20level%2010.%20Every%20PC%20pings%20the%20other%20two.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=53-root-guard-storm-control-top).
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
@@ -156,8 +158,10 @@ interface FastEthernet0/1
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/) · [All CCNA labs](../../README.md) · [Next →](../../2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20switch%20protection%20lab%20with%20root%20guard%20and%20storm%20control.%20Three%202960%20switches%20in%20a%20line%3A%20SW1%20G0%2F1%20to%20SW2%20G0%2F1%20and%20SW2%20G0%2F2%20to%20SW3%20G0%2F1%2C%20both%20links%20802.1Q%20trunks.%20VLAN%2010%20USERS%20%28192.168.10.0%2F24%29%20on%20all%20three%20switches.%20spanning-tree%20mode%20rapid-pvst%20on%20every%20switch.%20SW1%20is%20the%20root%20for%20VLAN%2010%20with%20priority%204096.%20SW2%20G0%2F2%20has%20spanning-tree%20guard%20root.%20PC1%20on%20SW1%20F0%2F1%20at%20192.168.10.11%2C%20PC2%20on%20SW2%20F0%2F1%20at%20192.168.10.12%20and%20PC3%20on%20SW3%20F0%2F1%20at%20192.168.10.13.%20Every%20PC%20port%20is%20an%20access%20port%20in%20VLAN%2010%20with%20spanning-tree%20portfast%2C%20spanning-tree%20bpduguard%20enable%20and%20storm-control%20broadcast%20level%2010.%20Every%20PC%20pings%20the%20other%20two.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=53-root-guard-storm-control).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20switch%20protection%20lab%20with%20root%20guard%20and%20storm%20control.%20Three%202960%20switches%20in%20a%20line%3A%20SW1%20G0%2F1%20to%20SW2%20G0%2F1%20and%20SW2%20G0%2F2%20to%20SW3%20G0%2F1%2C%20both%20links%20802.1Q%20trunks.%20VLAN%2010%20USERS%20%28192.168.10.0%2F24%29%20on%20all%20three%20switches.%20spanning-tree%20mode%20rapid-pvst%20on%20every%20switch.%20SW1%20is%20the%20root%20for%20VLAN%2010%20with%20priority%204096.%20SW2%20G0%2F2%20has%20spanning-tree%20guard%20root.%20PC1%20on%20SW1%20F0%2F1%20at%20192.168.10.11%2C%20PC2%20on%20SW2%20F0%2F1%20at%20192.168.10.12%20and%20PC3%20on%20SW3%20F0%2F1%20at%20192.168.10.13.%20Every%20PC%20port%20is%20an%20access%20port%20in%20VLAN%2010%20with%20spanning-tree%20portfast%2C%20spanning-tree%20bpduguard%20enable%20and%20storm-control%20broadcast%20level%2010.%20Every%20PC%20pings%20the%20other%20two.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=53-root-guard-storm-control-bottom).

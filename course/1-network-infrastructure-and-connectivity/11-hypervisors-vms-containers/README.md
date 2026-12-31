@@ -2,7 +2,7 @@
 
 [Free CCNA course](../../README.md) · Part 1. Network Infrastructure and Connectivity · CCNA 200-301 v2.0: 1.2
 
-**Video:** coming
+**Ready now:** the quiz below. **Video:** coming
 
 What a hypervisor does, how a virtual machine differs from a container, and how they connect to the network.
 
@@ -18,9 +18,8 @@ What a hypervisor does, how a virtual machine differs from a container, and how 
 
 ## Do this lesson
 
-1. Watch the lesson video (the link above, once it is out).
-2. Take the quiz below without looking at the answers.
-3. Tick lesson 11 in your copy of [PROGRESS.md](../../../PROGRESS.md).
+1. Take the quiz below without looking at the answers.
+2. Tick lesson 11 in your copy of [PROGRESS.md](../../../PROGRESS.md).
 
 ## Quiz
 

@@ -1,7 +1,7 @@
 # Your CCNA course progress
 
-Copy this checklist and tick each lesson when you have watched the video, done the lab (start file and broken file)
-and scored 5 out of 5 on the quiz. Two easy ways to keep your copy:
+Copy this checklist and tick each lesson when you have done the lab (start file and broken file), scored 5 out of 5 on the
+quiz, and watched the video where there is one. Two easy ways to keep your copy:
 
 - **In your own GitHub repository:** create a repository (your portfolio repository from the [portfolio guide](PORTFOLIO.md)
   works), add a file named `PROGRESS.md`, paste this list in and tick boxes by changing `[ ]` to `[x]`.

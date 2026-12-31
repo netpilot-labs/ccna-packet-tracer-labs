@@ -1,4 +1,4 @@
-# 8. Wireless basics: SSID, channels and a home router: Cisco Packet Tracer lab (.pkt)
+# 8. Wireless basics: SSID, channels and a home router: Cisco Packet Tracer lab for CCNA 2.0 (.pkt)
 
 English · [Español](../../es/08-redes-inalambricas-wifi-ssid-canales/) · [Português](../../pt/08-redes-sem-fio-wifi-ssid-canais/)
 
@@ -25,6 +25,8 @@ A home router with one SSID and WPA2-PSK, a laptop and a phone on Wi-Fi, and one
 | [`wireless-basics-ssid-channels-start.pkt`](wireless-basics-ssid-channels-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`wireless-basics-ssid-channels-solution.pkt`](wireless-basics-ssid-channels-solution.pkt) | The finished lab |
 | [`wireless-basics-ssid-channels-broken.pkt`](wireless-basics-ssid-channels-broken.pkt) | The finished lab with 2 planted faults to find and fix |
+
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20wireless%20basics%20lab.%20One%20HomeRouter-PT-AC%20named%20HOME-RTR%20with%20LAN%20192.168.0.1%2F24%20handing%20out%20addresses%20by%20DHCP%2C%20wireless%20SSID%20HOME-LAB%20on%202.4%20GHz%20channel%206%20with%20WPA2-PSK%20key%20Practice2026.%20Two%20wireless%20clients%2C%20Laptop1%20and%20Phone1%2C%20join%20HOME-LAB%20and%20get%20addresses%20by%20DHCP.%20One%20wired%20PC%2C%20PC1%2C%20on%20the%20home%20router%27s%20Ethernet%201%20port%2C%20also%20by%20DHCP.%20Every%20client%20must%20ping%20192.168.0.1.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=08-wireless-basics-ssid-channels-top).
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
@@ -92,8 +94,10 @@ Open the start file and:
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/) · [All CCNA labs](../../README.md) · [Next →](../../1-network-infrastructure-and-connectivity/09-project-small-office-wireless-dhcp-dns-web/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20wireless%20basics%20lab.%20One%20HomeRouter-PT-AC%20named%20HOME-RTR%20with%20LAN%20192.168.0.1%2F24%20handing%20out%20addresses%20by%20DHCP%2C%20wireless%20SSID%20HOME-LAB%20on%202.4%20GHz%20channel%206%20with%20WPA2-PSK%20key%20Practice2026.%20Two%20wireless%20clients%2C%20Laptop1%20and%20Phone1%2C%20join%20HOME-LAB%20and%20get%20addresses%20by%20DHCP.%20One%20wired%20PC%2C%20PC1%2C%20on%20the%20home%20router%27s%20Ethernet%201%20port%2C%20also%20by%20DHCP.%20Every%20client%20must%20ping%20192.168.0.1.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=08-wireless-basics-ssid-channels).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20wireless%20basics%20lab.%20One%20HomeRouter-PT-AC%20named%20HOME-RTR%20with%20LAN%20192.168.0.1%2F24%20handing%20out%20addresses%20by%20DHCP%2C%20wireless%20SSID%20HOME-LAB%20on%202.4%20GHz%20channel%206%20with%20WPA2-PSK%20key%20Practice2026.%20Two%20wireless%20clients%2C%20Laptop1%20and%20Phone1%2C%20join%20HOME-LAB%20and%20get%20addresses%20by%20DHCP.%20One%20wired%20PC%2C%20PC1%2C%20on%20the%20home%20router%27s%20Ethernet%201%20port%2C%20also%20by%20DHCP.%20Every%20client%20must%20ping%20192.168.0.1.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=08-wireless-basics-ssid-channels-bottom).

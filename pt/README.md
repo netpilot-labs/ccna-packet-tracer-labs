@@ -4,7 +4,9 @@
 
 Laboratórios grátis do Cisco Packet Tracer organizados pelos cinco domínios do novo CCNA 200-301 v2.0 (CCNA 2.0), com provas a partir de 3 de fevereiro de 2027. Cada laboratório tem um arquivo inicial (cabeado e com nomes, nada mais configurado), a solução e uma versão com falhas para treinar troubleshooting, que é o que a v2.0 mais pede. Cada arquivo é aberto e testado no Packet Tracer de verdade antes de ser publicado. Não precisa de cadastro. Se você vai fazer a v1.1 (até 2 de fevereiro de 2027), use a coluna v1.1.
 
-**[Baixe os 55 laboratórios em um único zip](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases/latest/download/ccna-packet-tracer-labs.zip)**
+**[Baixe os 55 laboratórios em um único zip](https://github.com/netpilot-labs/ccna-packet-tracer-labs/releases/latest/download/ccna-packet-tracer-labs.zip)**. Se ajudar, [dê uma estrela ao repositório](https://github.com/netpilot-labs/ccna-packet-tracer-labs).
+
+Precisa de um laboratório que não está aqui, ou de um com os seus próprios endereços? [Descreva no NetPilot](https://app.netpilot.io/sign-in?utm_source=github&utm_medium=readme&utm_campaign=ccna-labs&utm_content=front-top) e receba o arquivo `.pkt`.
 
 
 ### 1. Infraestrutura de rede e conectividade

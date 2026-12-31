@@ -6,6 +6,8 @@ One 2911 router, two switches, two VLANs and six PCs, with three faults planted 
 
 **Download:** [`vlan-trunk-gateway-troubleshooting-practice.pkt`](vlan-trunk-gateway-troubleshooting-practice.pkt) (9 devices, 8 links). Packet Tracer 9.0 or later.
 
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Make%20me%20a%20Packet%20Tracer%20troubleshooting%20practice%20lab%3A%20one%20router%2C%20two%20switches%2C%20two%20VLANs%20and%20six%20PCs%2C%20with%20exactly%20three%20faults%20planted%20on%20purpose%3A%20a%20PC%20port%20in%20the%20wrong%20VLAN%2C%20a%20VLAN%20missing%20from%20the%20trunk%20between%20the%20switches%2C%20and%20a%20PC%20with%20the%20wrong%20default%20gateway.%20Do%20not%20show%20the%20faults%20in%20the%20file.%20Give%20me%20the%20answer%20key%20here%20in%20the%20chat%2C%20with%20the%20commands%20that%20fix%20each%20one%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=vlan-trunk-gateway-troubleshooting-practice-top).
+
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-27: every check below passed there.
 
 **CCNA 200-301 v2.0:** 1.6 (Wired and wireless client connectivity), 2.4 (Layer 2 and layer 3 connectivity with show, ping and traceroute).
@@ -54,7 +56,7 @@ This file was built by [NetPilot](https://netpilot.io) from this prompt, word fo
 
 Change the prompt (other addresses, more devices, another model, a Packet Tracer 8.2 file) and get a new `.pkt`:
 
-- **NetPilot app:** [open this prompt in NetPilot](https://app.netpilot.io/?prompt=Make%20me%20a%20Packet%20Tracer%20troubleshooting%20practice%20lab%3A%20one%20router%2C%20two%20switches%2C%20two%20VLANs%20and%20six%20PCs%2C%20with%20exactly%20three%20faults%20planted%20on%20purpose%3A%20a%20PC%20port%20in%20the%20wrong%20VLAN%2C%20a%20VLAN%20missing%20from%20the%20trunk%20between%20the%20switches%2C%20and%20a%20PC%20with%20the%20wrong%20default%20gateway.%20Do%20not%20show%20the%20faults%20in%20the%20file.%20Give%20me%20the%20answer%20key%20here%20in%20the%20chat%2C%20with%20the%20commands%20that%20fix%20each%20one%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=vlan-trunk-gateway-troubleshooting-practice), edit it, and download the file from the export card.
+- **NetPilot app:** [open this prompt in NetPilot](https://app.netpilot.io/?prompt=Make%20me%20a%20Packet%20Tracer%20troubleshooting%20practice%20lab%3A%20one%20router%2C%20two%20switches%2C%20two%20VLANs%20and%20six%20PCs%2C%20with%20exactly%20three%20faults%20planted%20on%20purpose%3A%20a%20PC%20port%20in%20the%20wrong%20VLAN%2C%20a%20VLAN%20missing%20from%20the%20trunk%20between%20the%20switches%2C%20and%20a%20PC%20with%20the%20wrong%20default%20gateway.%20Do%20not%20show%20the%20faults%20in%20the%20file.%20Give%20me%20the%20answer%20key%20here%20in%20the%20chat%2C%20with%20the%20commands%20that%20fix%20each%20one%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=vlan-trunk-gateway-troubleshooting-practice-bottom), edit it, and download the file from the export card.
 - **ChatGPT:** add [the NetPilot plugin](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32), then paste the prompt.
 - **Claude:** add [the NetPilot connector](https://claude.ai/directory/netpilot), then paste the prompt.
 
@@ -68,5 +70,7 @@ Change the prompt (other addresses, more devices, another model, a Packet Tracer
 3. **Symptom:** PC5 pings PC1 in its own VLAN but nothing in VLAN 20. Its default gateway is 192.168.10.254. **Fix:** On PC5, Desktop > IP Configuration, set the default gateway to 192.168.10.1.
 
 </details>
+
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
 
 [All Packet Tracer labs](../README.md)

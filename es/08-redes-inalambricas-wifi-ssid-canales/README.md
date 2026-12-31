@@ -1,4 +1,4 @@
-# 8. Conceptos básicos de redes inalámbricas: SSID, canales y un router hogareño: laboratorio de Cisco Packet Tracer (.pkt)
+# 8. Conceptos básicos de redes inalámbricas: SSID, canales y un router hogareño: laboratorio de Cisco Packet Tracer para el CCNA 2.0 (.pkt)
 
 [English](../../1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/) · Español · [Português](../../pt/08-redes-sem-fio-wifi-ssid-canais/)
 
@@ -25,6 +25,8 @@ Un router hogareño con un SSID y WPA2-PSK, una laptop y un teléfono por Wi-Fi,
 | [`wireless-basics-ssid-channels-start.pkt`](../../1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/wireless-basics-ssid-channels-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`wireless-basics-ssid-channels-solution.pkt`](../../1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/wireless-basics-ssid-channels-solution.pkt) | El laboratorio terminado |
 | [`wireless-basics-ssid-channels-broken.pkt`](../../1-network-infrastructure-and-connectivity/08-wireless-basics-ssid-channels/wireless-basics-ssid-channels-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
+
+**¿Quieres este laboratorio con tus propias direcciones, o una nueva versión con fallas?** [Créalo a partir de este prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20wireless%20basics%20lab.%20One%20HomeRouter-PT-AC%20named%20HOME-RTR%20with%20LAN%20192.168.0.1%2F24%20handing%20out%20addresses%20by%20DHCP%2C%20wireless%20SSID%20HOME-LAB%20on%202.4%20GHz%20channel%206%20with%20WPA2-PSK%20key%20Practice2026.%20Two%20wireless%20clients%2C%20Laptop1%20and%20Phone1%2C%20join%20HOME-LAB%20and%20get%20addresses%20by%20DHCP.%20One%20wired%20PC%2C%20PC1%2C%20on%20the%20home%20router%27s%20Ethernet%201%20port%2C%20also%20by%20DHCP.%20Every%20client%20must%20ping%20192.168.0.1.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=08-wireless-basics-ssid-channels-top).
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -92,8 +94,10 @@ Abre el archivo de inicio y:
 
 </details>
 
+¿Te sirvió este laboratorio? [Dale una estrella al repositorio](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que otros estudiantes de CCNA lo encuentren.
+
 ---
 
 [← Anterior](../07-direccionamiento-ipv6-link-local-eui-64/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../09-proyecto-oficina-pequena-wifi-dhcp-dns-web/)
 
-¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20wireless%20basics%20lab.%20One%20HomeRouter-PT-AC%20named%20HOME-RTR%20with%20LAN%20192.168.0.1%2F24%20handing%20out%20addresses%20by%20DHCP%2C%20wireless%20SSID%20HOME-LAB%20on%202.4%20GHz%20channel%206%20with%20WPA2-PSK%20key%20Practice2026.%20Two%20wireless%20clients%2C%20Laptop1%20and%20Phone1%2C%20join%20HOME-LAB%20and%20get%20addresses%20by%20DHCP.%20One%20wired%20PC%2C%20PC1%2C%20on%20the%20home%20router%27s%20Ethernet%201%20port%2C%20also%20by%20DHCP.%20Every%20client%20must%20ping%20192.168.0.1.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=08-wireless-basics-ssid-channels).
+¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20wireless%20basics%20lab.%20One%20HomeRouter-PT-AC%20named%20HOME-RTR%20with%20LAN%20192.168.0.1%2F24%20handing%20out%20addresses%20by%20DHCP%2C%20wireless%20SSID%20HOME-LAB%20on%202.4%20GHz%20channel%206%20with%20WPA2-PSK%20key%20Practice2026.%20Two%20wireless%20clients%2C%20Laptop1%20and%20Phone1%2C%20join%20HOME-LAB%20and%20get%20addresses%20by%20DHCP.%20One%20wired%20PC%2C%20PC1%2C%20on%20the%20home%20router%27s%20Ethernet%201%20port%2C%20also%20by%20DHCP.%20Every%20client%20must%20ping%20192.168.0.1.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=08-wireless-basics-ssid-channels-bottom).

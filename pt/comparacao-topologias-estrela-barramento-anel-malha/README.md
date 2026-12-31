@@ -6,6 +6,8 @@ Quatro redes separadas em um só arquivo, com quatro PCs em cada uma e um rótul
 
 **Download:** [`star-bus-ring-mesh-topology-comparison.pkt`](../../star-bus-ring-mesh-topology-comparison/star-bus-ring-mesh-topology-comparison.pkt) (29 dispositivos, 29 links). Packet Tracer 9.0 ou mais recente.
 
+**Quer este laboratório com os seus próprios endereços, ou uma nova versão com falhas?** [Monte a partir deste prompt](https://app.netpilot.io/?prompt=For%20my%20project%20I%20need%20one%20Packet%20Tracer%20file%20that%20compares%20a%20star%2C%20a%20bus%2C%20a%20ring%20and%20a%20mesh%20network%20side%20by%20side%2C%20four%20PCs%20in%20each%2C%20with%20a%20label%20above%20each%20one%2C%20so%20I%20can%20ping%20inside%20each%20network%20and%20show%20what%20happens%20when%20a%20cable%20is%20cut%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=star-bus-ring-mesh-topology-comparison-top).
+
 **Verificado:** Aberto e testado no Cisco Packet Tracer 9.0.1 em 2026-12-27: todos os testes abaixo passaram lá.
 
 **CCNA 200-301 v2.0:** 2.4 (Conectividade de camada 2 e 3 com show, ping e traceroute).
@@ -75,8 +77,10 @@ O [NetPilot](https://netpilot.io) montou este arquivo a partir deste prompt em i
 
 Mude o prompt (outros endereços, mais dispositivos, outro modelo, um arquivo para o Packet Tracer 8.2) e receba um `.pkt` novo:
 
-- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=For%20my%20project%20I%20need%20one%20Packet%20Tracer%20file%20that%20compares%20a%20star%2C%20a%20bus%2C%20a%20ring%20and%20a%20mesh%20network%20side%20by%20side%2C%20four%20PCs%20in%20each%2C%20with%20a%20label%20above%20each%20one%2C%20so%20I%20can%20ping%20inside%20each%20network%20and%20show%20what%20happens%20when%20a%20cable%20is%20cut%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=star-bus-ring-mesh-topology-comparison), edite e baixe o arquivo no cartão de exportação.
+- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=For%20my%20project%20I%20need%20one%20Packet%20Tracer%20file%20that%20compares%20a%20star%2C%20a%20bus%2C%20a%20ring%20and%20a%20mesh%20network%20side%20by%20side%2C%20four%20PCs%20in%20each%2C%20with%20a%20label%20above%20each%20one%2C%20so%20I%20can%20ping%20inside%20each%20network%20and%20show%20what%20happens%20when%20a%20cable%20is%20cut%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=star-bus-ring-mesh-topology-comparison-bottom), edite e baixe o arquivo no cartão de exportação.
 - **ChatGPT:** adicione [o plugin do NetPilot](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32) e cole o prompt.
 - **Claude:** adicione [o conector do NetPilot](https://claude.ai/directory/netpilot) e cole o prompt.
+
+Este laboratório ajudou? [Dê uma estrela ao repositório](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que outros estudantes de CCNA o encontrem.
 
 [Todos os laboratórios do Packet Tracer](../README.md)

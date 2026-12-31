@@ -1,4 +1,4 @@
-# 11. Trunks: 802.1Q, allowed VLANs and the native VLAN: Cisco Packet Tracer lab (.pkt)
+# 11. Trunks: 802.1Q, allowed VLANs and the native VLAN: Cisco Packet Tracer lab for CCNA 2.0 (.pkt)
 
 English · [Español](../../es/11-troncales-802-1q-vlan-nativa/) · [Português](../../pt/11-trunks-802-1q-vlan-nativa/)
 
@@ -25,6 +25,8 @@ Two 2960 switches carry two VLANs over one static 802.1Q trunk with native VLAN 
 | [`trunks-802-1q-native-vlan-start.pkt`](trunks-802-1q-native-vlan-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`trunks-802-1q-native-vlan-solution.pkt`](trunks-802-1q-native-vlan-solution.pkt) | The finished lab |
 | [`trunks-802-1q-native-vlan-broken.pkt`](trunks-802-1q-native-vlan-broken.pkt) | The finished lab with 2 planted faults to find and fix |
+
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20802.1Q%20trunk%20lab.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20VLAN%2010%20SALES%20%28192.168.10.0%2F24%29%2C%20VLAN%2020%20ENG%20%28192.168.20.0%2F24%29%20and%20VLAN%2099%20NATIVE%20on%20both%20switches.%20PC-A1%20on%20SW1%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.11%2C%20PC-B1%20on%20SW1%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.11%2C%20PC-A2%20on%20SW2%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.12%2C%20PC-B2%20on%20SW2%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.12.%20G0%2F1%20on%20both%20switches%20is%20a%20static%20802.1Q%20trunk%20with%20switchport%20nonegotiate%2C%20native%20VLAN%2099%20and%20allowed%20VLANs%2010%2C%2020%20and%2099.%20PC-A1%20pings%20PC-A2%20and%20PC-B1%20pings%20PC-B2%20across%20the%20trunk.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=11-trunks-802-1q-native-vlan-top).
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
@@ -157,8 +159,10 @@ end
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../2-switching-and-network-access/10-vlans-access-ports-data-voice/) · [All CCNA labs](../../README.md) · [Next →](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20802.1Q%20trunk%20lab.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20VLAN%2010%20SALES%20%28192.168.10.0%2F24%29%2C%20VLAN%2020%20ENG%20%28192.168.20.0%2F24%29%20and%20VLAN%2099%20NATIVE%20on%20both%20switches.%20PC-A1%20on%20SW1%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.11%2C%20PC-B1%20on%20SW1%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.11%2C%20PC-A2%20on%20SW2%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.12%2C%20PC-B2%20on%20SW2%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.12.%20G0%2F1%20on%20both%20switches%20is%20a%20static%20802.1Q%20trunk%20with%20switchport%20nonegotiate%2C%20native%20VLAN%2099%20and%20allowed%20VLANs%2010%2C%2020%20and%2099.%20PC-A1%20pings%20PC-A2%20and%20PC-B1%20pings%20PC-B2%20across%20the%20trunk.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=11-trunks-802-1q-native-vlan).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20802.1Q%20trunk%20lab.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20VLAN%2010%20SALES%20%28192.168.10.0%2F24%29%2C%20VLAN%2020%20ENG%20%28192.168.20.0%2F24%29%20and%20VLAN%2099%20NATIVE%20on%20both%20switches.%20PC-A1%20on%20SW1%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.11%2C%20PC-B1%20on%20SW1%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.11%2C%20PC-A2%20on%20SW2%20F0%2F1%20in%20VLAN%2010%20at%20192.168.10.12%2C%20PC-B2%20on%20SW2%20F0%2F2%20in%20VLAN%2020%20at%20192.168.20.12.%20G0%2F1%20on%20both%20switches%20is%20a%20static%20802.1Q%20trunk%20with%20switchport%20nonegotiate%2C%20native%20VLAN%2099%20and%20allowed%20VLANs%2010%2C%2020%20and%2099.%20PC-A1%20pings%20PC-A2%20and%20PC-B1%20pings%20PC-B2%20across%20the%20trunk.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=11-trunks-802-1q-native-vlan-bottom).

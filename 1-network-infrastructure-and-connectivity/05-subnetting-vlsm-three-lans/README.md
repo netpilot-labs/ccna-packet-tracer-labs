@@ -1,4 +1,4 @@
-# 5. Subnetting with VLSM: one block split across three LANs: Cisco Packet Tracer lab (.pkt)
+# 5. Subnetting with VLSM: one block split across three LANs: Cisco Packet Tracer lab for CCNA 2.0 (.pkt)
 
 English · [Español](../../es/05-subneteo-vlsm-tres-lans/) · [Português](../../pt/05-sub-redes-vlsm-tres-lans/)
 
@@ -25,6 +25,8 @@ One /24 split three ways with VLSM, biggest LAN first: 100, 50 and 20 hosts on o
 | [`subnetting-vlsm-three-lans-start.pkt`](subnetting-vlsm-three-lans-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`subnetting-vlsm-three-lans-solution.pkt`](subnetting-vlsm-three-lans-solution.pkt) | The finished lab |
 | [`subnetting-vlsm-three-lans-broken.pkt`](subnetting-vlsm-three-lans-broken.pkt) | The finished lab with 2 planted faults to find and fix |
+
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20VLSM%20subnetting%20lab.%20Split%20192.168.10.0%2F24%20for%20three%20LANs%20on%20one%202911%20router%20R1%3A%20LAN-A%20for%20100%20hosts%20is%20192.168.10.0%2F25%20on%20R1%20G0%2F0%2C%20LAN-B%20for%2050%20hosts%20is%20192.168.10.128%2F26%20on%20R1%20G0%2F1%2C%20LAN-C%20for%2020%20hosts%20is%20192.168.10.192%2F27%20on%20R1%20G0%2F2.%20R1%20takes%20the%20first%20usable%20address%20of%20each%20subnet.%20Each%20LAN%20has%20a%202960%20switch%20%28SW-A%2C%20SW-B%2C%20SW-C%29%20cabled%20from%20its%20R1%20port%20to%20the%20switch%20G0%2F1%2C%20and%20one%20PC%20on%20the%20switch%20F0%2F1%20%28PC-A%2C%20PC-B%2C%20PC-C%29%20with%20the%20last%20usable%20address%20of%20its%20subnet%20and%20R1%20as%20the%20default%20gateway.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=05-subnetting-vlsm-three-lans-top).
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-18: every check below passed there, and every planted fault showed its symptom.
 
@@ -165,8 +167,10 @@ end
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../1-network-infrastructure-and-connectivity/04-ipv4-addressing-private-ranges-client-ip/) · [All CCNA labs](../../README.md) · [Next →](../../1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20VLSM%20subnetting%20lab.%20Split%20192.168.10.0%2F24%20for%20three%20LANs%20on%20one%202911%20router%20R1%3A%20LAN-A%20for%20100%20hosts%20is%20192.168.10.0%2F25%20on%20R1%20G0%2F0%2C%20LAN-B%20for%2050%20hosts%20is%20192.168.10.128%2F26%20on%20R1%20G0%2F1%2C%20LAN-C%20for%2020%20hosts%20is%20192.168.10.192%2F27%20on%20R1%20G0%2F2.%20R1%20takes%20the%20first%20usable%20address%20of%20each%20subnet.%20Each%20LAN%20has%20a%202960%20switch%20%28SW-A%2C%20SW-B%2C%20SW-C%29%20cabled%20from%20its%20R1%20port%20to%20the%20switch%20G0%2F1%2C%20and%20one%20PC%20on%20the%20switch%20F0%2F1%20%28PC-A%2C%20PC-B%2C%20PC-C%29%20with%20the%20last%20usable%20address%20of%20its%20subnet%20and%20R1%20as%20the%20default%20gateway.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=05-subnetting-vlsm-three-lans).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20VLSM%20subnetting%20lab.%20Split%20192.168.10.0%2F24%20for%20three%20LANs%20on%20one%202911%20router%20R1%3A%20LAN-A%20for%20100%20hosts%20is%20192.168.10.0%2F25%20on%20R1%20G0%2F0%2C%20LAN-B%20for%2050%20hosts%20is%20192.168.10.128%2F26%20on%20R1%20G0%2F1%2C%20LAN-C%20for%2020%20hosts%20is%20192.168.10.192%2F27%20on%20R1%20G0%2F2.%20R1%20takes%20the%20first%20usable%20address%20of%20each%20subnet.%20Each%20LAN%20has%20a%202960%20switch%20%28SW-A%2C%20SW-B%2C%20SW-C%29%20cabled%20from%20its%20R1%20port%20to%20the%20switch%20G0%2F1%2C%20and%20one%20PC%20on%20the%20switch%20F0%2F1%20%28PC-A%2C%20PC-B%2C%20PC-C%29%20with%20the%20last%20usable%20address%20of%20its%20subnet%20and%20R1%20as%20the%20default%20gateway.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=05-subnetting-vlsm-three-lans-bottom).

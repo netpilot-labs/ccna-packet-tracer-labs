@@ -6,6 +6,8 @@ Two sites, each behind an ASA 5506-X: PAT to the internet, a DMZ web server publ
 
 **Download:** [`asa-firewall-dmz-site-to-site-vpn.pkt`](asa-firewall-dmz-site-to-site-vpn.pkt) (13 devices, 12 links). Packet Tracer 9.0 or later.
 
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Two%20sites%2C%20each%20behind%20an%20ASA%205506-X%2C%20a%20DMZ%20web%20server%20at%20one%2C%20NAT%20to%20an%20ISP%2C%20and%20a%20site-to-site%20IPsec%20VPN%20between%20the%20inside%20LANs.%20As%20a%20Packet%20Tracer%20file%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=asa-firewall-dmz-site-to-site-vpn-top).
+
 **Verified:** Opened and checked in Cisco Packet Tracer 9.0.1 on 2026-12-16: every check below passed there.
 
 **CCNA 200-301 v2.0:** 4.3 (NAT and PAT), 4.5 (IPsec VPNs), 4.6 (IPv4 access control lists).
@@ -62,8 +64,10 @@ This file was built by [NetPilot](https://netpilot.io) from this prompt, word fo
 
 Change the prompt (other addresses, more devices, another model, a Packet Tracer 8.2 file) and get a new `.pkt`:
 
-- **NetPilot app:** [open this prompt in NetPilot](https://app.netpilot.io/?prompt=Two%20sites%2C%20each%20behind%20an%20ASA%205506-X%2C%20a%20DMZ%20web%20server%20at%20one%2C%20NAT%20to%20an%20ISP%2C%20and%20a%20site-to-site%20IPsec%20VPN%20between%20the%20inside%20LANs.%20As%20a%20Packet%20Tracer%20file.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=asa-firewall-dmz-site-to-site-vpn), edit it, and download the file from the export card.
+- **NetPilot app:** [open this prompt in NetPilot](https://app.netpilot.io/?prompt=Two%20sites%2C%20each%20behind%20an%20ASA%205506-X%2C%20a%20DMZ%20web%20server%20at%20one%2C%20NAT%20to%20an%20ISP%2C%20and%20a%20site-to-site%20IPsec%20VPN%20between%20the%20inside%20LANs.%20As%20a%20Packet%20Tracer%20file%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=asa-firewall-dmz-site-to-site-vpn-bottom), edit it, and download the file from the export card.
 - **ChatGPT:** add [the NetPilot plugin](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32), then paste the prompt.
 - **Claude:** add [the NetPilot connector](https://claude.ai/directory/netpilot), then paste the prompt.
+
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
 
 [All Packet Tracer labs](../README.md)

@@ -2,11 +2,12 @@
 
 [All labs](../README.md) · [Progress checklist](../PROGRESS.md) · [Portfolio guide](../PORTFOLIO.md) · [Study group](https://github.com/netpilot-labs/ccna-packet-tracer-labs/discussions)
 
-A free video course for the new CCNA exam, 200-301 v2.0, which starts on 3 February 2027. Every lesson has a video on
-the [NetPilot YouTube channel](https://www.youtube.com/@NetPilotio), a Packet Tracer lab you open and do yourself, a broken copy of that lab to troubleshoot,
-and a five-question quiz. The course follows the five domains of Cisco's
+A free course for the new CCNA exam, 200-301 v2.0 (CCNA 2.0), which starts on 3 February 2027. The labs and quizzes
+are ready now: Packet Tracer labs you open and do yourself, a broken copy of each lab to troubleshoot, and a
+five-question quiz on every lesson. The 45 lessons follow the five domains of Cisco's
 [v2.0 exam topics](https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf),
-in the order you learn them best. David Kim from the NetPilot team narrates the videos.
+in the order you learn them best. Videos join the lessons as they come out on the
+[NetPilot YouTube channel](https://www.youtube.com/@NetPilotio), with David Kim from the NetPilot team.
 
 ## Who it is for
 
@@ -16,18 +17,17 @@ in the order you learn them best. David Kim from the NetPilot team narrates the 
 
 ## How to follow it
 
-1. **Watch** the lesson video. Each lesson page has a `Video:` line that links it once it is out.
-2. **Open the lab.** Do the tasks in the start file, run the checks, then find the planted faults in the broken file.
-3. **Take the quiz** at the bottom of the lesson page. The answers are folded under it.
-4. **Tick the lesson** in your copy of the [progress checklist](../PROGRESS.md).
-5. **Keep your work.** The [portfolio guide](../PORTFOLIO.md) turns your finished labs into a GitHub portfolio you can show an employer.
+1. **Open the lab.** Do the tasks in the start file, run the checks, then find the planted faults in the broken file.
+2. **Take the quiz** at the bottom of the lesson page. The answers are folded under it.
+3. **Tick the lesson** in your copy of the [progress checklist](../PROGRESS.md).
+4. **Keep your work.** The [portfolio guide](../PORTFOLIO.md) turns your finished labs into a GitHub portfolio you can show an employer.
+5. **Watch the video** where the lesson has one. Start with [lesson 1](https://www.youtube.com/watch?v=GuphW3SNTno).
 
-Stuck? Ask in the [study group](https://github.com/netpilot-labs/ccna-packet-tracer-labs/discussions). Two videos come
-out each week: lessons, troubleshooting labs built on a broken file, and project builds with a client and a deadline.
-A lesson video carries the lesson's number in its title, so "Lesson 13" on YouTube is lesson 13 here.
+Stuck? Ask in the [study group](https://github.com/netpilot-labs/ccna-packet-tracer-labs/discussions). A lesson video
+carries the lesson's number in its title, so "Lesson 13" on YouTube is lesson 13 here.
 
 A "coming" in the Lab column means the lab is not published yet. A "coming" in the Video column means the video is not
-out yet: watch or star the repository to hear when it is.
+out yet: watch the repository to hear when it is.
 
 ## The lessons
 
@@ -66,7 +66,7 @@ The groundwork the exam assumes you already have.
 |---|---|---|---|
 | [12. VLANs: access ports for data and voice](2-switching-and-network-access/12-vlans-access-ports/) | 2.2.a, 2.2.c | [10](../2-switching-and-network-access/10-vlans-access-ports-data-voice/) | coming |
 | [13. Trunks: 802.1Q, allowed VLANs and the native VLAN](2-switching-and-network-access/13-trunks-802-1q-native-vlan/) | 2.1.b | [11](../2-switching-and-network-access/11-trunks-802-1q-native-vlan/) | coming |
-| [14. Inter-VLAN routing: router-on-a-stick and SVIs](2-switching-and-network-access/14-inter-vlan-routing/) | 2.1.a, 2.1.d | [12](../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/), [13](../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) | coming |
+| [14. Inter-VLAN routing: router-on-a-stick and SVIs](2-switching-and-network-access/14-inter-vlan-routing/) | 2.1.a, 2.1.d | [12](../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/), [13](../2-switching-and-network-access/13-layer-3-switch-svi-inter-vlan-routing/) | [lab 12 faults](https://www.youtube.com/watch?v=TZIhPIQ1cTM), lesson coming |
 | [15. EtherChannel with LACP, layer 2 and layer 3](2-switching-and-network-access/15-etherchannel-lacp/) | 2.1.c | [16](../2-switching-and-network-access/16-etherchannel-lacp-layer-2-layer-3/) | coming |
 | [16. CDP and LLDP: check the network against its documentation](2-switching-and-network-access/16-cdp-lldp/) | 2.3 | [14](../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/) | coming |
 | [17. Rapid PVST+: root bridge, port roles, PortFast and the guards](2-switching-and-network-access/17-rapid-pvst/) | 2.5 | [15](../2-switching-and-network-access/15-rapid-pvst-root-bridge-portfast-bpdu-guard/), [53](../2-switching-and-network-access/53-root-guard-storm-control/) | coming |
@@ -143,6 +143,6 @@ and the English page links it in a language line under its title. No lesson is t
 
 ## Want a lab that is not here?
 
-[Request a lab](https://github.com/netpilot-labs/ccna-packet-tracer-labs/issues/new?template=request-a-lab.yml), or describe it in [NetPilot](https://app.netpilot.io/sign-in?utm_source=github&utm_medium=readme&utm_campaign=ccna-course) and get the Packet Tracer file free.
+[Request a lab](https://github.com/netpilot-labs/ccna-packet-tracer-labs/issues/new?template=request-a-lab.yml), or describe it in [NetPilot](https://app.netpilot.io/sign-in?utm_source=github&utm_medium=readme&utm_campaign=ccna-course&utm_content=course-bottom) and get the Packet Tracer file free.
 
 These lessons and labs are not from Cisco and are not graded: they are practice for the exam.

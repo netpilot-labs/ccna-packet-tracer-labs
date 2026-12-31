@@ -1,4 +1,4 @@
-# 40. Device access with local passwords and enable secret: Cisco Packet Tracer lab (.pkt)
+# 40. Device access with local passwords and enable secret: Cisco Packet Tracer lab for CCNA 2.0 (.pkt)
 
 English · [Español](../../es/40-contrasenas-locales-enable-secret/) · [Português](../../pt/40-senhas-locais-enable-secret/)
 
@@ -25,6 +25,8 @@ A 2911 router and a 2960 switch get the passwords a device can hold by itself: t
 | [`local-passwords-enable-secret-start.pkt`](local-passwords-enable-secret-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`local-passwords-enable-secret-solution.pkt`](local-passwords-enable-secret-solution.pkt) | The finished lab |
 | [`local-passwords-enable-secret-broken.pkt`](local-passwords-enable-secret-broken.pkt) | The finished lab with 3 planted faults to find and fix |
+
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20device%20access%20with%20local%20passwords.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%20and%20two%20PCs%20PC1%20and%20PC2.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW1%20F0%2F2.%20A%20console%20cable%20also%20runs%20from%20PC1%20RS%20232%20to%20R1%20Console.%20LAN%20192.168.1.0%2F24%3A%20R1%20G0%2F0%20is%20192.168.1.1%2C%20PC1%20192.168.1.11%20and%20PC2%20192.168.1.12%2C%20both%20with%20the%20gateway%20192.168.1.1.%20On%20R1%20and%20SW1%3A%20enable%20secret%20Enable123%2C%20service%20password-encryption%2C%20and%20a%20console%20line%20with%20password%20Console123%2C%20login%20and%20exec-timeout%205%200.%20On%20R1%20also%20two%20local%20users%2C%20admin%20with%20secret%20Admin123%20and%20helpdesk%20with%20secret%20Help123%2C%20and%20VTY%20lines%200%20to%204%20with%20login%20local%20and%20transport%20input%20telnet.%20PC1%20opens%20R1%20over%20the%20console%20cable%20and%20PC2%20opens%20R1%20by%20Telnet.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=40-local-passwords-enable-secret-top).
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-16: every check below passed there, and every planted fault showed its symptom.
 
@@ -130,8 +132,10 @@ end
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../4-network-services-and-security/17-device-management-console-telnet-ssh-https/) · [All CCNA labs](../../README.md) · [Next →](../../4-network-services-and-security/46-aaa-radius-server-login/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20device%20access%20with%20local%20passwords.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%20and%20two%20PCs%20PC1%20and%20PC2.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW1%20F0%2F2.%20A%20console%20cable%20also%20runs%20from%20PC1%20RS%20232%20to%20R1%20Console.%20LAN%20192.168.1.0%2F24%3A%20R1%20G0%2F0%20is%20192.168.1.1%2C%20PC1%20192.168.1.11%20and%20PC2%20192.168.1.12%2C%20both%20with%20the%20gateway%20192.168.1.1.%20On%20R1%20and%20SW1%3A%20enable%20secret%20Enable123%2C%20service%20password-encryption%2C%20and%20a%20console%20line%20with%20password%20Console123%2C%20login%20and%20exec-timeout%205%200.%20On%20R1%20also%20two%20local%20users%2C%20admin%20with%20secret%20Admin123%20and%20helpdesk%20with%20secret%20Help123%2C%20and%20VTY%20lines%200%20to%204%20with%20login%20local%20and%20transport%20input%20telnet.%20PC1%20opens%20R1%20over%20the%20console%20cable%20and%20PC2%20opens%20R1%20by%20Telnet.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=40-local-passwords-enable-secret).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20device%20access%20with%20local%20passwords.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%20and%20two%20PCs%20PC1%20and%20PC2.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW1%20F0%2F2.%20A%20console%20cable%20also%20runs%20from%20PC1%20RS%20232%20to%20R1%20Console.%20LAN%20192.168.1.0%2F24%3A%20R1%20G0%2F0%20is%20192.168.1.1%2C%20PC1%20192.168.1.11%20and%20PC2%20192.168.1.12%2C%20both%20with%20the%20gateway%20192.168.1.1.%20On%20R1%20and%20SW1%3A%20enable%20secret%20Enable123%2C%20service%20password-encryption%2C%20and%20a%20console%20line%20with%20password%20Console123%2C%20login%20and%20exec-timeout%205%200.%20On%20R1%20also%20two%20local%20users%2C%20admin%20with%20secret%20Admin123%20and%20helpdesk%20with%20secret%20Help123%2C%20and%20VTY%20lines%200%20to%204%20with%20login%20local%20and%20transport%20input%20telnet.%20PC1%20opens%20R1%20over%20the%20console%20cable%20and%20PC2%20opens%20R1%20by%20Telnet.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=40-local-passwords-enable-secret-bottom).

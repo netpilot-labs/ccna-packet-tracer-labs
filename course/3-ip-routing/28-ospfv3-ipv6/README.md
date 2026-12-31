@@ -2,7 +2,7 @@
 
 [Free CCNA course](../../README.md) · Part 3. IP Routing · CCNA 200-301 v2.0: 3.3
 
-**Video:** coming
+**Ready now:** the lab and the quiz below. **Video:** coming
 
 Run OSPFv3 for IPv6 next to OSPFv2 for IPv4 on the same routers.
 
@@ -18,11 +18,10 @@ Run OSPFv3 for IPv6 next to OSPFv2 for IPv4 on the same routers.
 
 ## Do this lesson
 
-1. Watch the lesson video (the link above, once it is out).
-2. Open the lab's **start** file in Packet Tracer and do the tasks on its page, then run its checks.
-3. Open the **broken** file and find the planted faults with `show` commands and ping, then compare with the fault list on the lab page.
-4. Take the quiz below without looking at the answers.
-5. Tick lesson 28 in your copy of [PROGRESS.md](../../../PROGRESS.md).
+1. Open the lab's **start** file in Packet Tracer and do the tasks on its page, then run its checks.
+2. Open the **broken** file and find the planted faults with `show` commands and ping, then compare with the fault list on the lab page.
+3. Take the quiz below without looking at the answers.
+4. Tick lesson 28 in your copy of [PROGRESS.md](../../../PROGRESS.md).
 
 ## Quiz
 

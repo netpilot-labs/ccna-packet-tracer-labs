@@ -26,6 +26,8 @@ Copy a router's and a switch's configuration to a server with TFTP and FTP, then
 | [`tftp-ftp-config-backup-solution.pkt`](tftp-ftp-config-backup-solution.pkt) | The finished lab |
 | [`tftp-ftp-config-backup-broken.pkt`](tftp-ftp-config-backup-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20backing%20up%20configurations%20with%20TFTP%20and%20FTP.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20a%20server%20SRV1%20and%20a%20PC%20PC1.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20SRV1%20on%20SW1%20F0%2F1%20and%20PC1%20on%20SW1%20F0%2F2.%20R1%20G0%2F0%20is%20192.168.1.1%2F24.%20SW1%20interface%20Vlan1%20is%20192.168.1.2%2F24%2C%20up%2C%20with%20the%20default%20gateway%20192.168.1.1.%20SRV1%20is%20192.168.1.10%20and%20PC1%20is%20192.168.1.11%2C%20both%20with%20the%20gateway%20192.168.1.1.%20SRV1%20runs%20the%20TFTP%20service%20and%20the%20FTP%20service%20with%20the%20FTP%20user%20backup%2C%20password%20Backup123%20and%20all%20permissions.%20R1%20has%20ip%20ftp%20username%20backup%20and%20ip%20ftp%20password%20Backup123.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=38-tftp-ftp-config-backup-top).
+
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
@@ -124,8 +126,10 @@ end
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../foundations/37-qos-classification-marking/) · [All CCNA labs](../../README.md) · [Next →](../../foundations/51-rest-api-json-network-controller/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20backing%20up%20configurations%20with%20TFTP%20and%20FTP.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20a%20server%20SRV1%20and%20a%20PC%20PC1.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20SRV1%20on%20SW1%20F0%2F1%20and%20PC1%20on%20SW1%20F0%2F2.%20R1%20G0%2F0%20is%20192.168.1.1%2F24.%20SW1%20interface%20Vlan1%20is%20192.168.1.2%2F24%2C%20up%2C%20with%20the%20default%20gateway%20192.168.1.1.%20SRV1%20is%20192.168.1.10%20and%20PC1%20is%20192.168.1.11%2C%20both%20with%20the%20gateway%20192.168.1.1.%20SRV1%20runs%20the%20TFTP%20service%20and%20the%20FTP%20service%20with%20the%20FTP%20user%20backup%2C%20password%20Backup123%20and%20all%20permissions.%20R1%20has%20ip%20ftp%20username%20backup%20and%20ip%20ftp%20password%20Backup123.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=38-tftp-ftp-config-backup).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20backing%20up%20configurations%20with%20TFTP%20and%20FTP.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20a%20server%20SRV1%20and%20a%20PC%20PC1.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20SRV1%20on%20SW1%20F0%2F1%20and%20PC1%20on%20SW1%20F0%2F2.%20R1%20G0%2F0%20is%20192.168.1.1%2F24.%20SW1%20interface%20Vlan1%20is%20192.168.1.2%2F24%2C%20up%2C%20with%20the%20default%20gateway%20192.168.1.1.%20SRV1%20is%20192.168.1.10%20and%20PC1%20is%20192.168.1.11%2C%20both%20with%20the%20gateway%20192.168.1.1.%20SRV1%20runs%20the%20TFTP%20service%20and%20the%20FTP%20service%20with%20the%20FTP%20user%20backup%2C%20password%20Backup123%20and%20all%20permissions.%20R1%20has%20ip%20ftp%20username%20backup%20and%20ip%20ftp%20password%20Backup123.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=38-tftp-ftp-config-backup-bottom).

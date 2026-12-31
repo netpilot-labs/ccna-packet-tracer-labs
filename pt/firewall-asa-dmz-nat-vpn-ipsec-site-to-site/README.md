@@ -6,6 +6,8 @@ Dois sites, cada um atrás de um ASA 5506-X: PAT para a internet, um servidor we
 
 **Download:** [`asa-firewall-dmz-site-to-site-vpn.pkt`](../../asa-firewall-dmz-site-to-site-vpn/asa-firewall-dmz-site-to-site-vpn.pkt) (13 dispositivos, 12 links). Packet Tracer 9.0 ou mais recente.
 
+**Quer este laboratório com os seus próprios endereços, ou uma nova versão com falhas?** [Monte a partir deste prompt](https://app.netpilot.io/?prompt=Two%20sites%2C%20each%20behind%20an%20ASA%205506-X%2C%20a%20DMZ%20web%20server%20at%20one%2C%20NAT%20to%20an%20ISP%2C%20and%20a%20site-to-site%20IPsec%20VPN%20between%20the%20inside%20LANs.%20As%20a%20Packet%20Tracer%20file%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=asa-firewall-dmz-site-to-site-vpn-top).
+
 **Verificado:** Aberto e testado no Cisco Packet Tracer 9.0.1 em 2026-12-16: todos os testes abaixo passaram lá.
 
 **CCNA 200-301 v2.0:** 4.3 (NAT e PAT), 4.5 (VPNs IPsec), 4.6 (Listas de controle de acesso IPv4).
@@ -62,8 +64,10 @@ O [NetPilot](https://netpilot.io) montou este arquivo a partir deste prompt em i
 
 Mude o prompt (outros endereços, mais dispositivos, outro modelo, um arquivo para o Packet Tracer 8.2) e receba um `.pkt` novo:
 
-- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=Two%20sites%2C%20each%20behind%20an%20ASA%205506-X%2C%20a%20DMZ%20web%20server%20at%20one%2C%20NAT%20to%20an%20ISP%2C%20and%20a%20site-to-site%20IPsec%20VPN%20between%20the%20inside%20LANs.%20As%20a%20Packet%20Tracer%20file.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=asa-firewall-dmz-site-to-site-vpn), edite e baixe o arquivo no cartão de exportação.
+- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=Two%20sites%2C%20each%20behind%20an%20ASA%205506-X%2C%20a%20DMZ%20web%20server%20at%20one%2C%20NAT%20to%20an%20ISP%2C%20and%20a%20site-to-site%20IPsec%20VPN%20between%20the%20inside%20LANs.%20As%20a%20Packet%20Tracer%20file%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=asa-firewall-dmz-site-to-site-vpn-bottom), edite e baixe o arquivo no cartão de exportação.
 - **ChatGPT:** adicione [o plugin do NetPilot](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32) e cole o prompt.
 - **Claude:** adicione [o conector do NetPilot](https://claude.ai/directory/netpilot) e cole o prompt.
+
+Este laboratório ajudou? [Dê uma estrela ao repositório](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que outros estudantes de CCNA o encontrem.
 
 [Todos os laboratórios do Packet Tracer](../README.md)

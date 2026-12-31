@@ -1,4 +1,4 @@
-# 5. Subneteo con VLSM: un bloque dividido en tres LANs: laboratorio de Cisco Packet Tracer (.pkt)
+# 5. Subneteo con VLSM: un bloque dividido en tres LANs: laboratorio de Cisco Packet Tracer para el CCNA 2.0 (.pkt)
 
 [English](../../1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/) · Español · [Português](../../pt/05-sub-redes-vlsm-tres-lans/)
 
@@ -25,6 +25,8 @@ Una /24 dividida en tres con VLSM, empezando por la LAN más grande: 100, 50 y 2
 | [`subnetting-vlsm-three-lans-start.pkt`](../../1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/subnetting-vlsm-three-lans-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`subnetting-vlsm-three-lans-solution.pkt`](../../1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/subnetting-vlsm-three-lans-solution.pkt) | El laboratorio terminado |
 | [`subnetting-vlsm-three-lans-broken.pkt`](../../1-network-infrastructure-and-connectivity/05-subnetting-vlsm-three-lans/subnetting-vlsm-three-lans-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
+
+**¿Quieres este laboratorio con tus propias direcciones, o una nueva versión con fallas?** [Créalo a partir de este prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20VLSM%20subnetting%20lab.%20Split%20192.168.10.0%2F24%20for%20three%20LANs%20on%20one%202911%20router%20R1%3A%20LAN-A%20for%20100%20hosts%20is%20192.168.10.0%2F25%20on%20R1%20G0%2F0%2C%20LAN-B%20for%2050%20hosts%20is%20192.168.10.128%2F26%20on%20R1%20G0%2F1%2C%20LAN-C%20for%2020%20hosts%20is%20192.168.10.192%2F27%20on%20R1%20G0%2F2.%20R1%20takes%20the%20first%20usable%20address%20of%20each%20subnet.%20Each%20LAN%20has%20a%202960%20switch%20%28SW-A%2C%20SW-B%2C%20SW-C%29%20cabled%20from%20its%20R1%20port%20to%20the%20switch%20G0%2F1%2C%20and%20one%20PC%20on%20the%20switch%20F0%2F1%20%28PC-A%2C%20PC-B%2C%20PC-C%29%20with%20the%20last%20usable%20address%20of%20its%20subnet%20and%20R1%20as%20the%20default%20gateway.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=05-subnetting-vlsm-three-lans-top).
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-18: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -165,8 +167,10 @@ end
 
 </details>
 
+¿Te sirvió este laboratorio? [Dale una estrella al repositorio](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que otros estudiantes de CCNA lo encuentren.
+
 ---
 
 [← Anterior](../04-direccionamiento-ipv4-direcciones-privadas/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../07-direccionamiento-ipv6-link-local-eui-64/)
 
-¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20VLSM%20subnetting%20lab.%20Split%20192.168.10.0%2F24%20for%20three%20LANs%20on%20one%202911%20router%20R1%3A%20LAN-A%20for%20100%20hosts%20is%20192.168.10.0%2F25%20on%20R1%20G0%2F0%2C%20LAN-B%20for%2050%20hosts%20is%20192.168.10.128%2F26%20on%20R1%20G0%2F1%2C%20LAN-C%20for%2020%20hosts%20is%20192.168.10.192%2F27%20on%20R1%20G0%2F2.%20R1%20takes%20the%20first%20usable%20address%20of%20each%20subnet.%20Each%20LAN%20has%20a%202960%20switch%20%28SW-A%2C%20SW-B%2C%20SW-C%29%20cabled%20from%20its%20R1%20port%20to%20the%20switch%20G0%2F1%2C%20and%20one%20PC%20on%20the%20switch%20F0%2F1%20%28PC-A%2C%20PC-B%2C%20PC-C%29%20with%20the%20last%20usable%20address%20of%20its%20subnet%20and%20R1%20as%20the%20default%20gateway.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=05-subnetting-vlsm-three-lans).
+¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20VLSM%20subnetting%20lab.%20Split%20192.168.10.0%2F24%20for%20three%20LANs%20on%20one%202911%20router%20R1%3A%20LAN-A%20for%20100%20hosts%20is%20192.168.10.0%2F25%20on%20R1%20G0%2F0%2C%20LAN-B%20for%2050%20hosts%20is%20192.168.10.128%2F26%20on%20R1%20G0%2F1%2C%20LAN-C%20for%2020%20hosts%20is%20192.168.10.192%2F27%20on%20R1%20G0%2F2.%20R1%20takes%20the%20first%20usable%20address%20of%20each%20subnet.%20Each%20LAN%20has%20a%202960%20switch%20%28SW-A%2C%20SW-B%2C%20SW-C%29%20cabled%20from%20its%20R1%20port%20to%20the%20switch%20G0%2F1%2C%20and%20one%20PC%20on%20the%20switch%20F0%2F1%20%28PC-A%2C%20PC-B%2C%20PC-C%29%20with%20the%20last%20usable%20address%20of%20its%20subnet%20and%20R1%20as%20the%20default%20gateway.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=05-subnetting-vlsm-three-lans-bottom).

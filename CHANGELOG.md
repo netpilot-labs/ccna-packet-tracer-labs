@@ -2,6 +2,13 @@
 
 Newest first. Each entry names the labs added or changed and the Packet Tracer version they were checked in.
 
+## 2026-12-31: course pages lead with the labs and quizzes
+
+All 55 labs are live. No lab file changed.
+
+- The course page and the lesson pages start with what is ready, the lab and the quiz, and list a video once it is out.
+- Every lab page links its prompt beside the files, in English, Spanish and Portuguese.
+
 ## 2026-12-27: a VLAN troubleshooting practice lab, and a router VPN with NAT
 
 All 55 labs are live, and there are two more labs beyond the CCNA.

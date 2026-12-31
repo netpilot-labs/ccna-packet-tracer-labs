@@ -1,4 +1,4 @@
-# 43. Port security: Cisco Packet Tracer lab (.pkt)
+# 43. Port security: Cisco Packet Tracer lab for CCNA 2.0 (.pkt)
 
 English · [Español](../../es/43-port-security-seguridad-de-puertos/) · [Português](../../pt/43-port-security-seguranca-de-portas/)
 
@@ -25,6 +25,8 @@ One 2960 switch limits who can plug in: sticky MAC addresses on three ports, eac
 | [`port-security-start.pkt`](port-security-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`port-security-solution.pkt`](port-security-solution.pkt) | The finished lab |
 | [`port-security-broken.pkt`](port-security-broken.pkt) | The finished lab with 3 planted faults to find and fix |
+
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20switch%20port%20security.%20One%202960%20switch%20SW1%2C%20one%20hub%20HUB1%2C%20one%20server%20SRV1%20and%20four%20PCs%20PC1%2C%20PC2%2C%20PC3%20and%20PC4.%20PC1%20on%20SW1%20F0%2F1%2C%20PC2%20on%20SW1%20F0%2F2%2C%20HUB1%20port%200%20to%20SW1%20F0%2F3%2C%20PC3%20on%20HUB1%20port%201%2C%20PC4%20on%20HUB1%20port%202%20and%20SRV1%20on%20SW1%20F0%2F24.%20One%20LAN%20in%20VLAN%201%2C%20192.168.1.0%2F24%3A%20PC1%20is%20.11%2C%20PC2%20.12%2C%20PC3%20.13%2C%20PC4%20.14%20and%20SRV1%20.10%2C%20with%20no%20gateway.%20SW1%20F0%2F1%2C%20F0%2F2%20and%20F0%2F3%20are%20access%20ports%20with%20port%20security%20on%20and%20sticky%20MAC%20learning%3A%20F0%2F1%20maximum%201%20with%20violation%20shutdown%2C%20F0%2F2%20maximum%201%20with%20violation%20restrict%2C%20F0%2F3%20maximum%202%20with%20violation%20protect.%20Leave%20every%20sticky%20MAC%20address%20to%20be%20learned%2C%20write%20none%20in%20the%20config.%20F0%2F24%20is%20an%20access%20port%20without%20port%20security.%20Every%20PC%20pings%20SRV1.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=43-port-security-top).
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
@@ -141,8 +143,10 @@ end
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../4-network-services-and-security/42-extended-acl/) · [All CCNA labs](../../README.md) · [Next →](../../4-network-services-and-security/44-dhcp-snooping/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20switch%20port%20security.%20One%202960%20switch%20SW1%2C%20one%20hub%20HUB1%2C%20one%20server%20SRV1%20and%20four%20PCs%20PC1%2C%20PC2%2C%20PC3%20and%20PC4.%20PC1%20on%20SW1%20F0%2F1%2C%20PC2%20on%20SW1%20F0%2F2%2C%20HUB1%20port%200%20to%20SW1%20F0%2F3%2C%20PC3%20on%20HUB1%20port%201%2C%20PC4%20on%20HUB1%20port%202%20and%20SRV1%20on%20SW1%20F0%2F24.%20One%20LAN%20in%20VLAN%201%2C%20192.168.1.0%2F24%3A%20PC1%20is%20.11%2C%20PC2%20.12%2C%20PC3%20.13%2C%20PC4%20.14%20and%20SRV1%20.10%2C%20with%20no%20gateway.%20SW1%20F0%2F1%2C%20F0%2F2%20and%20F0%2F3%20are%20access%20ports%20with%20port%20security%20on%20and%20sticky%20MAC%20learning%3A%20F0%2F1%20maximum%201%20with%20violation%20shutdown%2C%20F0%2F2%20maximum%201%20with%20violation%20restrict%2C%20F0%2F3%20maximum%202%20with%20violation%20protect.%20Leave%20every%20sticky%20MAC%20address%20to%20be%20learned%2C%20write%20none%20in%20the%20config.%20F0%2F24%20is%20an%20access%20port%20without%20port%20security.%20Every%20PC%20pings%20SRV1.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=43-port-security).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20switch%20port%20security.%20One%202960%20switch%20SW1%2C%20one%20hub%20HUB1%2C%20one%20server%20SRV1%20and%20four%20PCs%20PC1%2C%20PC2%2C%20PC3%20and%20PC4.%20PC1%20on%20SW1%20F0%2F1%2C%20PC2%20on%20SW1%20F0%2F2%2C%20HUB1%20port%200%20to%20SW1%20F0%2F3%2C%20PC3%20on%20HUB1%20port%201%2C%20PC4%20on%20HUB1%20port%202%20and%20SRV1%20on%20SW1%20F0%2F24.%20One%20LAN%20in%20VLAN%201%2C%20192.168.1.0%2F24%3A%20PC1%20is%20.11%2C%20PC2%20.12%2C%20PC3%20.13%2C%20PC4%20.14%20and%20SRV1%20.10%2C%20with%20no%20gateway.%20SW1%20F0%2F1%2C%20F0%2F2%20and%20F0%2F3%20are%20access%20ports%20with%20port%20security%20on%20and%20sticky%20MAC%20learning%3A%20F0%2F1%20maximum%201%20with%20violation%20shutdown%2C%20F0%2F2%20maximum%201%20with%20violation%20restrict%2C%20F0%2F3%20maximum%202%20with%20violation%20protect.%20Leave%20every%20sticky%20MAC%20address%20to%20be%20learned%2C%20write%20none%20in%20the%20config.%20F0%2F24%20is%20an%20access%20port%20without%20port%20security.%20Every%20PC%20pings%20SRV1.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=43-port-security-bottom).

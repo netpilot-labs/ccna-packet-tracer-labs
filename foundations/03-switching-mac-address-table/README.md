@@ -26,6 +26,8 @@ Four PCs on two switches: watch the MAC address table fill as frames arrive, flo
 | [`switching-mac-address-table-solution.pkt`](switching-mac-address-table-solution.pkt) | The finished lab |
 | [`switching-mac-address-table-broken.pkt`](switching-mac-address-table-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20how%20a%20switch%20learns%20MAC%20addresses.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20PC1%20and%20PC2%20on%20SW1%20F0%2F1%20and%20F0%2F2%2C%20PC3%20and%20PC4%20on%20SW2%20F0%2F1%20and%20F0%2F2%2C%20addresses%20192.168.1.11%20to%20192.168.1.14%20in%20192.168.1.0%2F24.%20Both%20switches%20have%20mac%20address-table%20aging-time%20600.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=03-switching-mac-address-table-top).
+
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
@@ -105,8 +107,10 @@ mac address-table aging-time 600
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../5-ai-and-network-operations/50-network-controller-sdn/) · [All CCNA labs](../../README.md) · [Next →](../../foundations/06-tcp-udp-web-dns-simulation/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20how%20a%20switch%20learns%20MAC%20addresses.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20PC1%20and%20PC2%20on%20SW1%20F0%2F1%20and%20F0%2F2%2C%20PC3%20and%20PC4%20on%20SW2%20F0%2F1%20and%20F0%2F2%2C%20addresses%20192.168.1.11%20to%20192.168.1.14%20in%20192.168.1.0%2F24.%20Both%20switches%20have%20mac%20address-table%20aging-time%20600.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=03-switching-mac-address-table).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20how%20a%20switch%20learns%20MAC%20addresses.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20G0%2F1%20to%20SW2%20G0%2F1.%20PC1%20and%20PC2%20on%20SW1%20F0%2F1%20and%20F0%2F2%2C%20PC3%20and%20PC4%20on%20SW2%20F0%2F1%20and%20F0%2F2%2C%20addresses%20192.168.1.11%20to%20192.168.1.14%20in%20192.168.1.0%2F24.%20Both%20switches%20have%20mac%20address-table%20aging-time%20600.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=03-switching-mac-address-table-bottom).

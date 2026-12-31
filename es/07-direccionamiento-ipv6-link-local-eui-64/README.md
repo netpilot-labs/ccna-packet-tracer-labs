@@ -1,4 +1,4 @@
-# 7. Direccionamiento IPv6: global, link-local, local única y EUI-64: laboratorio de Cisco Packet Tracer (.pkt)
+# 7. Direccionamiento IPv6: global, link-local, local única y EUI-64: laboratorio de Cisco Packet Tracer para el CCNA 2.0 (.pkt)
 
 [English](../../1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/) · Español · [Português](../../pt/07-enderecamento-ipv6-link-local-eui-64/)
 
@@ -25,6 +25,8 @@ Un router, dos LANs IPv6: una dirección global, una local única y una link-loc
 | [`ipv6-addressing-link-local-eui64-start.pkt`](../../1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/ipv6-addressing-link-local-eui64-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`ipv6-addressing-link-local-eui64-solution.pkt`](../../1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/ipv6-addressing-link-local-eui64-solution.pkt) | El laboratorio terminado |
 | [`ipv6-addressing-link-local-eui64-broken.pkt`](../../1-network-infrastructure-and-connectivity/07-ipv6-addressing-link-local-eui64/ipv6-addressing-link-local-eui64-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
+
+**¿Quieres este laboratorio con tus propias direcciones, o una nueva versión con fallas?** [Créalo a partir de este prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20IPv6%20addressing%20lab.%20One%202911%20router%20R1%20with%20ipv6%20unicast-routing.%20R1%20G0%2F0%20to%202960%20switch%20SW1%20G0%2F1%3A%20global%202001%3Adb8%3Aacad%3A1%3A%3A1%2F64%2C%20unique%20local%20fd00%3Aacad%3A1%3A%3A1%2F64%20and%20link-local%20fe80%3A%3A1.%20R1%20G0%2F1%20to%202960%20switch%20SW2%20G0%2F1%3A%20global%20from%202001%3Adb8%3Aacad%3A2%3A%3A%2F64%20with%20eui-64%20and%20link-local%20fe80%3A%3A1.%20PC1%20on%20SW1%20F0%2F1%20has%20the%20static%20address%202001%3Adb8%3Aacad%3A1%3A%3A10%2F64%20and%20PC2%20on%20SW2%20F0%2F1%20has%202001%3Adb8%3Aacad%3A2%3A%3A10%2F64%2C%20both%20with%20the%20gateway%20fe80%3A%3A1.%20PC1%20must%20ping%20PC2%20over%20IPv6.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=07-ipv6-addressing-link-local-eui64-top).
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -146,8 +148,10 @@ end
 
 </details>
 
+¿Te sirvió este laboratorio? [Dale una estrella al repositorio](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que otros estudiantes de CCNA lo encuentren.
+
 ---
 
 [← Anterior](../05-subneteo-vlsm-tres-lans/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../08-redes-inalambricas-wifi-ssid-canales/)
 
-¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20IPv6%20addressing%20lab.%20One%202911%20router%20R1%20with%20ipv6%20unicast-routing.%20R1%20G0%2F0%20to%202960%20switch%20SW1%20G0%2F1%3A%20global%202001%3Adb8%3Aacad%3A1%3A%3A1%2F64%2C%20unique%20local%20fd00%3Aacad%3A1%3A%3A1%2F64%20and%20link-local%20fe80%3A%3A1.%20R1%20G0%2F1%20to%202960%20switch%20SW2%20G0%2F1%3A%20global%20from%202001%3Adb8%3Aacad%3A2%3A%3A%2F64%20with%20eui-64%20and%20link-local%20fe80%3A%3A1.%20PC1%20on%20SW1%20F0%2F1%20has%20the%20static%20address%202001%3Adb8%3Aacad%3A1%3A%3A10%2F64%20and%20PC2%20on%20SW2%20F0%2F1%20has%202001%3Adb8%3Aacad%3A2%3A%3A10%2F64%2C%20both%20with%20the%20gateway%20fe80%3A%3A1.%20PC1%20must%20ping%20PC2%20over%20IPv6.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=07-ipv6-addressing-link-local-eui64).
+¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20an%20IPv6%20addressing%20lab.%20One%202911%20router%20R1%20with%20ipv6%20unicast-routing.%20R1%20G0%2F0%20to%202960%20switch%20SW1%20G0%2F1%3A%20global%202001%3Adb8%3Aacad%3A1%3A%3A1%2F64%2C%20unique%20local%20fd00%3Aacad%3A1%3A%3A1%2F64%20and%20link-local%20fe80%3A%3A1.%20R1%20G0%2F1%20to%202960%20switch%20SW2%20G0%2F1%3A%20global%20from%202001%3Adb8%3Aacad%3A2%3A%3A%2F64%20with%20eui-64%20and%20link-local%20fe80%3A%3A1.%20PC1%20on%20SW1%20F0%2F1%20has%20the%20static%20address%202001%3Adb8%3Aacad%3A1%3A%3A10%2F64%20and%20PC2%20on%20SW2%20F0%2F1%20has%202001%3Adb8%3Aacad%3A2%3A%3A10%2F64%2C%20both%20with%20the%20gateway%20fe80%3A%3A1.%20PC1%20must%20ping%20PC2%20over%20IPv6.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=07-ipv6-addressing-link-local-eui64-bottom).

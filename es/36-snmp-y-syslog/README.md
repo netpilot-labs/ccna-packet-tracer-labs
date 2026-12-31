@@ -1,4 +1,4 @@
-# 36. SNMP y syslog: lo que te cuenta la red: laboratorio de Cisco Packet Tracer (.pkt)
+# 36. SNMP y syslog: lo que te cuenta la red: laboratorio de Cisco Packet Tracer para el CCNA 2.0 (.pkt)
 
 [English](../../5-ai-and-network-operations/36-snmp-and-syslog/) · Español · [Português](../../pt/36-snmp-e-syslog/)
 
@@ -25,6 +25,8 @@ R1 y SW1 informan de cada evento a un servidor syslog, y un PC lee sus datos por
 | [`snmp-and-syslog-start.pkt`](../../5-ai-and-network-operations/36-snmp-and-syslog/snmp-and-syslog-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`snmp-and-syslog-solution.pkt`](../../5-ai-and-network-operations/36-snmp-and-syslog/snmp-and-syslog-solution.pkt) | El laboratorio terminado |
 | [`snmp-and-syslog-broken.pkt`](../../5-ai-and-network-operations/36-snmp-and-syslog/snmp-and-syslog-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
+
+**¿Quieres este laboratorio con tus propias direcciones, o una nueva versión con fallas?** [Créalo a partir de este prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20SNMP%20and%20syslog.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20a%20server%20SRV-LOG%20and%20a%20PC%20PC-ADMIN.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20SRV-LOG%20on%20SW1%20F0%2F1%20and%20PC-ADMIN%20on%20SW1%20F0%2F2.%20R1%20G0%2F0%20is%20192.168.1.1%2F24%20and%20R1%20Loopback0%20is%2010.1.1.1%2F32.%20SW1%20interface%20Vlan1%20is%20192.168.1.2%2F24%20with%20the%20default%20gateway%20192.168.1.1.%20SRV-LOG%20is%20192.168.1.10%20and%20PC-ADMIN%20is%20192.168.1.11%2C%20both%20with%20the%20gateway%20192.168.1.1.%20SRV-LOG%20runs%20the%20syslog%20service.%20R1%20and%20SW1%20send%20their%20log%20messages%20to%20192.168.1.10%20with%20logging%20trap%20debugging%2C%20and%20stamp%20them%20with%20service%20timestamps%20log%20datetime%20msec.%20R1%20and%20SW1%20have%20the%20SNMP%20read-only%20community%20NetRead%20and%20the%20read-write%20community%20NetWrite.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=36-snmp-and-syslog-top).
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -139,8 +141,10 @@ end
 
 </details>
 
+¿Te sirvió este laboratorio? [Dale una estrella al repositorio](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que otros estudiantes de CCNA lo encuentren.
+
 ---
 
 [← Anterior](../49-proyecto-banco-oficina-central-sucursales/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../50-redes-basadas-en-controlador-network-controller/)
 
-¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20SNMP%20and%20syslog.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20a%20server%20SRV-LOG%20and%20a%20PC%20PC-ADMIN.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20SRV-LOG%20on%20SW1%20F0%2F1%20and%20PC-ADMIN%20on%20SW1%20F0%2F2.%20R1%20G0%2F0%20is%20192.168.1.1%2F24%20and%20R1%20Loopback0%20is%2010.1.1.1%2F32.%20SW1%20interface%20Vlan1%20is%20192.168.1.2%2F24%20with%20the%20default%20gateway%20192.168.1.1.%20SRV-LOG%20is%20192.168.1.10%20and%20PC-ADMIN%20is%20192.168.1.11%2C%20both%20with%20the%20gateway%20192.168.1.1.%20SRV-LOG%20runs%20the%20syslog%20service.%20R1%20and%20SW1%20send%20their%20log%20messages%20to%20192.168.1.10%20with%20logging%20trap%20debugging%2C%20and%20stamp%20them%20with%20service%20timestamps%20log%20datetime%20msec.%20R1%20and%20SW1%20have%20the%20SNMP%20read-only%20community%20NetRead%20and%20the%20read-write%20community%20NetWrite.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=36-snmp-and-syslog).
+¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20SNMP%20and%20syslog.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20a%20server%20SRV-LOG%20and%20a%20PC%20PC-ADMIN.%20R1%20G0%2F0%20to%20SW1%20G0%2F1%2C%20SRV-LOG%20on%20SW1%20F0%2F1%20and%20PC-ADMIN%20on%20SW1%20F0%2F2.%20R1%20G0%2F0%20is%20192.168.1.1%2F24%20and%20R1%20Loopback0%20is%2010.1.1.1%2F32.%20SW1%20interface%20Vlan1%20is%20192.168.1.2%2F24%20with%20the%20default%20gateway%20192.168.1.1.%20SRV-LOG%20is%20192.168.1.10%20and%20PC-ADMIN%20is%20192.168.1.11%2C%20both%20with%20the%20gateway%20192.168.1.1.%20SRV-LOG%20runs%20the%20syslog%20service.%20R1%20and%20SW1%20send%20their%20log%20messages%20to%20192.168.1.10%20with%20logging%20trap%20debugging%2C%20and%20stamp%20them%20with%20service%20timestamps%20log%20datetime%20msec.%20R1%20and%20SW1%20have%20the%20SNMP%20read-only%20community%20NetRead%20and%20the%20read-write%20community%20NetWrite.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=36-snmp-and-syslog-bottom).

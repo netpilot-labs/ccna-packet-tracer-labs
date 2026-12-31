@@ -2,7 +2,7 @@
 
 [Free CCNA course](../../README.md) · Part 5. AI, and Network Operations and Management · CCNA 200-301 v2.0: 5.1, 5.2
 
-**Video:** coming
+**Ready now:** the guide and the quiz below. **Video:** coming
 
 What agentic AI does in network operations, how to write a prompt that gets a usable answer, and how to check what comes back.
 
@@ -18,10 +18,9 @@ What agentic AI does in network operations, how to write a prompt that gets a us
 
 ## Do this lesson
 
-1. Watch the lesson video (the link above, once it is out).
-2. Work through the guide and try its prompts.
-3. Take the quiz below without looking at the answers.
-4. Tick lesson 44 in your copy of [PROGRESS.md](../../../PROGRESS.md).
+1. Work through the guide and try its prompts.
+2. Take the quiz below without looking at the answers.
+3. Tick lesson 44 in your copy of [PROGRESS.md](../../../PROGRESS.md).
 
 ## Quiz
 

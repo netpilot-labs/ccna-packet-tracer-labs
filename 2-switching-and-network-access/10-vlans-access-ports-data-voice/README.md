@@ -1,4 +1,4 @@
-# 10. VLANs: access ports for data and voice: Cisco Packet Tracer lab (.pkt)
+# 10. VLANs: access ports for data and voice: Cisco Packet Tracer lab for CCNA 2.0 (.pkt)
 
 English · [Español](../../es/10-vlans-puertos-de-acceso-datos-y-voz/) · [Português](../../pt/10-vlans-portas-de-acesso-dados-e-voz/)
 
@@ -25,6 +25,8 @@ One 2960 switch splits four PCs into two VLANs, with a voice VLAN on every PC po
 | [`vlans-access-ports-data-voice-start.pkt`](vlans-access-ports-data-voice-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`vlans-access-ports-data-voice-solution.pkt`](vlans-access-ports-data-voice-solution.pkt) | The finished lab |
 | [`vlans-access-ports-data-voice-broken.pkt`](vlans-access-ports-data-voice-broken.pkt) | The finished lab with 3 planted faults to find and fix |
+
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20VLAN%20lab%20with%20access%20ports%20for%20data%20and%20voice.%20One%202960%20switch%20SW1%20and%20four%20PCs.%20VLAN%2010%20SALES%20%28192.168.10.0%2F24%29%2C%20VLAN%2020%20ENG%20%28192.168.20.0%2F24%29%20and%20VLAN%2050%20VOICE.%20PC-S1%20and%20PC-S2%20on%20SW1%20F0%2F1%20and%20F0%2F2%20in%20VLAN%2010%20at%20192.168.10.11%20and%20.12%2C%20PC-E1%20and%20PC-E2%20on%20SW1%20F0%2F3%20and%20F0%2F4%20in%20VLAN%2020%20at%20192.168.20.11%20and%20.12.%20F0%2F1%20to%20F0%2F4%20are%20static%20access%20ports%20with%20switchport%20voice%20vlan%2050.%20Every%20unused%20port%20from%20F0%2F5%20to%20F0%2F24%20and%20G0%2F1%20to%20G0%2F2%20is%20shut%20down.%20PCs%20in%20the%20same%20VLAN%20ping%20each%20other%2C%20and%20PCs%20in%20different%20VLANs%20cannot.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=10-vlans-access-ports-data-voice-top).
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
@@ -182,8 +184,10 @@ end
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../1-network-infrastructure-and-connectivity/56-client-connectivity-troubleshooting/) · [All CCNA labs](../../README.md) · [Next →](../../2-switching-and-network-access/11-trunks-802-1q-native-vlan/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20VLAN%20lab%20with%20access%20ports%20for%20data%20and%20voice.%20One%202960%20switch%20SW1%20and%20four%20PCs.%20VLAN%2010%20SALES%20%28192.168.10.0%2F24%29%2C%20VLAN%2020%20ENG%20%28192.168.20.0%2F24%29%20and%20VLAN%2050%20VOICE.%20PC-S1%20and%20PC-S2%20on%20SW1%20F0%2F1%20and%20F0%2F2%20in%20VLAN%2010%20at%20192.168.10.11%20and%20.12%2C%20PC-E1%20and%20PC-E2%20on%20SW1%20F0%2F3%20and%20F0%2F4%20in%20VLAN%2020%20at%20192.168.20.11%20and%20.12.%20F0%2F1%20to%20F0%2F4%20are%20static%20access%20ports%20with%20switchport%20voice%20vlan%2050.%20Every%20unused%20port%20from%20F0%2F5%20to%20F0%2F24%20and%20G0%2F1%20to%20G0%2F2%20is%20shut%20down.%20PCs%20in%20the%20same%20VLAN%20ping%20each%20other%2C%20and%20PCs%20in%20different%20VLANs%20cannot.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=10-vlans-access-ports-data-voice).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20VLAN%20lab%20with%20access%20ports%20for%20data%20and%20voice.%20One%202960%20switch%20SW1%20and%20four%20PCs.%20VLAN%2010%20SALES%20%28192.168.10.0%2F24%29%2C%20VLAN%2020%20ENG%20%28192.168.20.0%2F24%29%20and%20VLAN%2050%20VOICE.%20PC-S1%20and%20PC-S2%20on%20SW1%20F0%2F1%20and%20F0%2F2%20in%20VLAN%2010%20at%20192.168.10.11%20and%20.12%2C%20PC-E1%20and%20PC-E2%20on%20SW1%20F0%2F3%20and%20F0%2F4%20in%20VLAN%2020%20at%20192.168.20.11%20and%20.12.%20F0%2F1%20to%20F0%2F4%20are%20static%20access%20ports%20with%20switchport%20voice%20vlan%2050.%20Every%20unused%20port%20from%20F0%2F5%20to%20F0%2F24%20and%20G0%2F1%20to%20G0%2F2%20is%20shut%20down.%20PCs%20in%20the%20same%20VLAN%20ping%20each%20other%2C%20and%20PCs%20in%20different%20VLANs%20cannot.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=10-vlans-access-ports-data-voice-bottom).

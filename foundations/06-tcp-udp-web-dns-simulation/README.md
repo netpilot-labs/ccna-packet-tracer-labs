@@ -26,6 +26,8 @@ A PC and a server on one switch: open a web page by name and watch the DNS query
 | [`tcp-udp-web-dns-simulation-solution.pkt`](tcp-udp-web-dns-simulation-solution.pkt) | The finished lab |
 | [`tcp-udp-web-dns-simulation-broken.pkt`](tcp-udp-web-dns-simulation-broken.pkt) | The finished lab with 2 planted faults to find and fix |
 
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20TCP%20and%20UDP%20with%20a%20web%20page%20and%20a%20DNS%20lookup.%20One%202960%20switch%20SW1.%20PC1%20on%20SW1%20F0%2F1%20at%20192.168.1.10%20and%20server%20SRV1%20on%20SW1%20F0%2F2%20at%20192.168.1.100%2C%20mask%20255.255.255.0.%20SRV1%20runs%20HTTP%20with%20a%20home%20page%20that%20says%20Hello%20from%20SRV1%20and%20DNS%20with%20an%20A%20record%20for%20www.lab.local%20pointing%20to%20192.168.1.100.%20PC1%20uses%20192.168.1.100%20as%20its%20DNS%20server.%20PC1%20must%20open%20www.lab.local%20in%20its%20web%20browser.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=06-tcp-udp-web-dns-simulation-top).
+
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
 ## Devices
@@ -105,8 +107,10 @@ end
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../foundations/03-switching-mac-address-table/) · [All CCNA labs](../../README.md) · [Next →](../../foundations/32-ntp-client-server/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20TCP%20and%20UDP%20with%20a%20web%20page%20and%20a%20DNS%20lookup.%20One%202960%20switch%20SW1.%20PC1%20on%20SW1%20F0%2F1%20at%20192.168.1.10%20and%20server%20SRV1%20on%20SW1%20F0%2F2%20at%20192.168.1.100%2C%20mask%20255.255.255.0.%20SRV1%20runs%20HTTP%20with%20a%20home%20page%20that%20says%20Hello%20from%20SRV1%20and%20DNS%20with%20an%20A%20record%20for%20www.lab.local%20pointing%20to%20192.168.1.100.%20PC1%20uses%20192.168.1.100%20as%20its%20DNS%20server.%20PC1%20must%20open%20www.lab.local%20in%20its%20web%20browser.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=06-tcp-udp-web-dns-simulation).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20TCP%20and%20UDP%20with%20a%20web%20page%20and%20a%20DNS%20lookup.%20One%202960%20switch%20SW1.%20PC1%20on%20SW1%20F0%2F1%20at%20192.168.1.10%20and%20server%20SRV1%20on%20SW1%20F0%2F2%20at%20192.168.1.100%2C%20mask%20255.255.255.0.%20SRV1%20runs%20HTTP%20with%20a%20home%20page%20that%20says%20Hello%20from%20SRV1%20and%20DNS%20with%20an%20A%20record%20for%20www.lab.local%20pointing%20to%20192.168.1.100.%20PC1%20uses%20192.168.1.100%20as%20its%20DNS%20server.%20PC1%20must%20open%20www.lab.local%20in%20its%20web%20browser.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=06-tcp-udp-web-dns-simulation-bottom).

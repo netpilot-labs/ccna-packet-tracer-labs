@@ -1,4 +1,4 @@
-# 2. Cables e interfaces: velocidad, dúplex y errores de interfaz: laboratorio de Cisco Packet Tracer (.pkt)
+# 2. Cables e interfaces: velocidad, dúplex y errores de interfaz: laboratorio de Cisco Packet Tracer para el CCNA 2.0 (.pkt)
 
 [English](../../1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/) · Español · [Português](../../pt/02-cabos-interfaces-velocidade-duplex/)
 
@@ -25,6 +25,8 @@ Dos switches unidos con un cable cruzado y dos PCs: configura velocidad y dúple
 | [`cables-interfaces-speed-duplex-start.pkt`](../../1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/cables-interfaces-speed-duplex-start.pkt) | Dispositivos colocados, nombrados y cableados, nada más configurado: haz aquí las tareas |
 | [`cables-interfaces-speed-duplex-solution.pkt`](../../1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/cables-interfaces-speed-duplex-solution.pkt) | El laboratorio terminado |
 | [`cables-interfaces-speed-duplex-broken.pkt`](../../1-network-infrastructure-and-connectivity/02-cables-interfaces-speed-duplex/cables-interfaces-speed-duplex-broken.pkt) | El laboratorio terminado con 2 fallas plantadas para encontrar y corregir |
+
+**¿Quieres este laboratorio con tus propias direcciones, o una nueva versión con fallas?** [Créalo a partir de este prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20cables%2C%20interfaces%2C%20speed%20and%20duplex.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20F0%2F24%20to%20SW2%20F0%2F24%20with%20a%20copper%20cross-over%20cable.%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW2%20F0%2F1%20with%20straight-through%20cables%2C%20addresses%20192.168.1.10%20and%20192.168.1.11%20in%20192.168.1.0%2F24.%20On%20both%20switches%20F0%2F24%20has%20speed%20100%2C%20duplex%20full%20and%20the%20description%20link%20to%20the%20other%20switch%2C%20and%20the%20unused%20ports%20F0%2F2%20to%20F0%2F23%20are%20shut%20down.%20PC1%20must%20ping%20PC2.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=02-cables-interfaces-speed-duplex-top).
 
 Packet Tracer 9.0 o posterior. Comprobado en Cisco Packet Tracer 9.0.1 el 2026-12-15: todas las comprobaciones de abajo pasaron ahí y cada falla plantada mostró su síntoma.
 
@@ -209,8 +211,10 @@ end
 
 </details>
 
+¿Te sirvió este laboratorio? [Dale una estrella al repositorio](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que otros estudiantes de CCNA lo encuentren.
+
 ---
 
 [← Anterior](../01-primera-red-cableado-cli-basica-ping/) · [Todos los laboratorios CCNA](../README.md) · [Siguiente →](../04-direccionamiento-ipv4-direcciones-privadas/)
 
-¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20cables%2C%20interfaces%2C%20speed%20and%20duplex.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20F0%2F24%20to%20SW2%20F0%2F24%20with%20a%20copper%20cross-over%20cable.%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW2%20F0%2F1%20with%20straight-through%20cables%2C%20addresses%20192.168.1.10%20and%20192.168.1.11%20in%20192.168.1.0%2F24.%20On%20both%20switches%20F0%2F24%20has%20speed%20100%2C%20duplex%20full%20and%20the%20description%20link%20to%20the%20other%20switch%2C%20and%20the%20unused%20ports%20F0%2F2%20to%20F0%2F23%20are%20shut%20down.%20PC1%20must%20ping%20PC2.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=02-cables-interfaces-speed-duplex).
+¿Lo quieres con tus propias direcciones o dispositivos? Se creó a partir de un solo prompt: [crea tu propia versión](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20lab%20on%20cables%2C%20interfaces%2C%20speed%20and%20duplex.%20Two%202960%20switches%20SW1%20and%20SW2%20joined%20SW1%20F0%2F24%20to%20SW2%20F0%2F24%20with%20a%20copper%20cross-over%20cable.%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW2%20F0%2F1%20with%20straight-through%20cables%2C%20addresses%20192.168.1.10%20and%20192.168.1.11%20in%20192.168.1.0%2F24.%20On%20both%20switches%20F0%2F24%20has%20speed%20100%2C%20duplex%20full%20and%20the%20description%20link%20to%20the%20other%20switch%2C%20and%20the%20unused%20ports%20F0%2F2%20to%20F0%2F23%20are%20shut%20down.%20PC1%20must%20ping%20PC2.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=02-cables-interfaces-speed-duplex-bottom).

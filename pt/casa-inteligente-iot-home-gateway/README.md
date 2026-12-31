@@ -6,6 +6,8 @@ Um home gateway, um servidor IoT, uma porta, uma lâmpada, um sensor de moviment
 
 **Download:** [`iot-smart-home-packet-tracer.pkt`](../../iot-smart-home-packet-tracer/iot-smart-home-packet-tracer.pkt) (7 dispositivos, 1 link). Packet Tracer 9.0 ou mais recente.
 
+**Quer este laboratório com os seus próprios endereços, ou uma nova versão com falhas?** [Monte a partir deste prompt](https://app.netpilot.io/?prompt=Build%20a%20Cisco%20Packet%20Tracer%20IoT%20smart%20home%3A%20a%20home%20gateway%20%28DLC100%29%20with%20SSID%20HOME%2C%20a%20server%20running%20the%20IoT%20service%20with%20user%20admin%20%2F%20admin123%2C%20and%20a%20smart%20door%2C%20smart%20lamp%20%28light%29%2C%20motion%20detector%20and%20webcam%20all%20registered%20to%20the%20IoT%20server%2C%20plus%20a%20smartphone%20on%20the%20same%20wireless%20that%20logs%20in%20and%20controls%20them.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=iot-smart-home-packet-tracer-top).
+
 **Verificado:** Aberto e testado no Cisco Packet Tracer 9.0.1 em 2026-12-14: todos os testes abaixo passaram lá.
 
 **CCNA 200-301 v2.0:** 1.5 (Princípios de wireless).
@@ -53,8 +55,10 @@ O [NetPilot](https://netpilot.io) montou este arquivo a partir deste prompt em i
 
 Mude o prompt (outros endereços, mais dispositivos, outro modelo, um arquivo para o Packet Tracer 8.2) e receba um `.pkt` novo:
 
-- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=Build%20a%20Cisco%20Packet%20Tracer%20IoT%20smart%20home%3A%20a%20home%20gateway%20%28DLC100%29%20with%20SSID%20HOME%2C%20a%20server%20running%20the%20IoT%20service%20with%20user%20admin%20%2F%20admin123%2C%20and%20a%20smart%20door%2C%20smart%20lamp%20%28light%29%2C%20motion%20detector%20and%20webcam%20all%20registered%20to%20the%20IoT%20server%2C%20plus%20a%20smartphone%20on%20the%20same%20wireless%20that%20logs%20in%20and%20controls%20them.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=iot-smart-home-packet-tracer), edite e baixe o arquivo no cartão de exportação.
+- **App do NetPilot:** [abra este prompt no NetPilot](https://app.netpilot.io/?prompt=Build%20a%20Cisco%20Packet%20Tracer%20IoT%20smart%20home%3A%20a%20home%20gateway%20%28DLC100%29%20with%20SSID%20HOME%2C%20a%20server%20running%20the%20IoT%20service%20with%20user%20admin%20%2F%20admin123%2C%20and%20a%20smart%20door%2C%20smart%20lamp%20%28light%29%2C%20motion%20detector%20and%20webcam%20all%20registered%20to%20the%20IoT%20server%2C%20plus%20a%20smartphone%20on%20the%20same%20wireless%20that%20logs%20in%20and%20controls%20them.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=iot-smart-home-packet-tracer-bottom), edite e baixe o arquivo no cartão de exportação.
 - **ChatGPT:** adicione [o plugin do NetPilot](https://chatgpt.com/plugins/plugin_asdk_app_6acaccdeab748191a29804ffe6127f32) e cole o prompt.
 - **Claude:** adicione [o conector do NetPilot](https://claude.ai/directory/netpilot) e cole o prompt.
+
+Este laboratório ajudou? [Dê uma estrela ao repositório](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que outros estudantes de CCNA o encontrem.
 
 [Todos os laboratórios do Packet Tracer](../README.md)

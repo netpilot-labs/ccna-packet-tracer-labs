@@ -1,4 +1,4 @@
-# 12. Roteamento entre VLANs com router-on-a-stick: laboratório do Cisco Packet Tracer (.pkt)
+# 12. Roteamento entre VLANs com router-on-a-stick: laboratório do Cisco Packet Tracer para o CCNA 2.0 (.pkt)
 
 [English](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/) · [Español](../../es/12-enrutamiento-inter-vlan-router-on-a-stick/) · Português
 
@@ -25,6 +25,8 @@ Um roteador 2911 roteia entre três VLANs de um switch 2960 por um único trunk 
 | [`router-on-a-stick-inter-vlan-routing-start.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`router-on-a-stick-inter-vlan-routing-solution.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-solution.pkt) | O laboratório pronto |
 | [`router-on-a-stick-inter-vlan-routing-broken.pkt`](../../2-switching-and-network-access/12-router-on-a-stick-inter-vlan-routing/router-on-a-stick-inter-vlan-routing-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
+
+**Quer este laboratório com os seus próprios endereços, ou uma nova versão com falhas?** [Monte a partir deste prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20router-on-a-stick%20inter-VLAN%20routing.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20and%20six%20PCs%3A%20PC-S1%20and%20PC-S2%20in%20VLAN%2010%20%28Sales%2C%20192.168.10.0%2F24%29%20on%20SW1%20F0%2F1%20and%20F0%2F2%2C%20PC-H1%20and%20PC-H2%20in%20VLAN%2020%20%28HR%2C%20192.168.20.0%2F24%29%20on%20F0%2F3%20and%20F0%2F4%2C%20PC-I1%20and%20PC-I2%20in%20VLAN%2030%20%28IT%2C%20192.168.30.0%2F24%29%20on%20F0%2F5%20and%20F0%2F6.%20R1%20G0%2F0%20is%20an%20802.1Q%20trunk%20to%20SW1%20G0%2F1%20with%20sub-interfaces%20G0%2F0.10%2C%20G0%2F0.20%2C%20G0%2F0.30%20using%20.1%20as%20each%20gateway.%20PCs%20use%20static%20addresses%20.10%20and%20.11.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=12-router-on-a-stick-inter-vlan-routing-top).
 
 Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-15: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
@@ -167,8 +169,10 @@ end
 
 </details>
 
+Este laboratório ajudou? [Dê uma estrela ao repositório](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que outros estudantes de CCNA o encontrem.
+
 ---
 
 [← Anterior](../11-trunks-802-1q-vlan-nativa/) · [Todos os laboratórios do CCNA](../README.md) · [Próximo →](../13-roteamento-entre-vlans-switch-camada-3-svi/)
 
-Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20router-on-a-stick%20inter-VLAN%20routing.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20and%20six%20PCs%3A%20PC-S1%20and%20PC-S2%20in%20VLAN%2010%20%28Sales%2C%20192.168.10.0%2F24%29%20on%20SW1%20F0%2F1%20and%20F0%2F2%2C%20PC-H1%20and%20PC-H2%20in%20VLAN%2020%20%28HR%2C%20192.168.20.0%2F24%29%20on%20F0%2F3%20and%20F0%2F4%2C%20PC-I1%20and%20PC-I2%20in%20VLAN%2030%20%28IT%2C%20192.168.30.0%2F24%29%20on%20F0%2F5%20and%20F0%2F6.%20R1%20G0%2F0%20is%20an%20802.1Q%20trunk%20to%20SW1%20G0%2F1%20with%20sub-interfaces%20G0%2F0.10%2C%20G0%2F0.20%2C%20G0%2F0.30%20using%20.1%20as%20each%20gateway.%20PCs%20use%20static%20addresses%20.10%20and%20.11.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=12-router-on-a-stick-inter-vlan-routing).
+Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20router-on-a-stick%20inter-VLAN%20routing.%20One%202911%20router%20R1%2C%20one%202960%20switch%20SW1%2C%20and%20six%20PCs%3A%20PC-S1%20and%20PC-S2%20in%20VLAN%2010%20%28Sales%2C%20192.168.10.0%2F24%29%20on%20SW1%20F0%2F1%20and%20F0%2F2%2C%20PC-H1%20and%20PC-H2%20in%20VLAN%2020%20%28HR%2C%20192.168.20.0%2F24%29%20on%20F0%2F3%20and%20F0%2F4%2C%20PC-I1%20and%20PC-I2%20in%20VLAN%2030%20%28IT%2C%20192.168.30.0%2F24%29%20on%20F0%2F5%20and%20F0%2F6.%20R1%20G0%2F0%20is%20an%20802.1Q%20trunk%20to%20SW1%20G0%2F1%20with%20sub-interfaces%20G0%2F0.10%2C%20G0%2F0.20%2C%20G0%2F0.30%20using%20.1%20as%20each%20gateway.%20PCs%20use%20static%20addresses%20.10%20and%20.11.%20Every%20PC%20must%20ping%20every%20other%20PC.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=12-router-on-a-stick-inter-vlan-routing-bottom).

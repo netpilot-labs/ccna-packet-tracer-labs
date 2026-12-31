@@ -1,4 +1,4 @@
-# 14. CDP e LLDP: mapeie uma rede que você não vê: laboratório do Cisco Packet Tracer (.pkt)
+# 14. CDP e LLDP: mapeie uma rede que você não vê: laboratório do Cisco Packet Tracer para o CCNA 2.0 (.pkt)
 
 [English](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/) · [Español](../../es/14-cdp-lldp-descubrimiento-de-vecinos/) · Português
 
@@ -25,6 +25,8 @@ Dois roteadores, dois switches e um PC numa sub-rede, mapeados pela linha de com
 | [`cdp-lldp-neighbor-discovery-start.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-start.pkt) | Dispositivos posicionados, nomeados e cabeados, nada mais configurado: faça as tarefas aqui |
 | [`cdp-lldp-neighbor-discovery-solution.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-solution.pkt) | O laboratório pronto |
 | [`cdp-lldp-neighbor-discovery-broken.pkt`](../../2-switching-and-network-access/14-cdp-lldp-neighbor-discovery/cdp-lldp-neighbor-discovery-broken.pkt) | O laboratório pronto com 3 falhas plantadas para achar e corrigir |
+
+**Quer este laboratório com os seus próprios endereços, ou uma nova versão com falhas?** [Monte a partir deste prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20CDP%20and%20LLDP%20neighbor%20discovery%20lab.%20Two%202911%20routers%20R1%20and%20R2%2C%20two%202960%20switches%20SW1%20and%20SW2%20and%20one%20PC%20PC1%2C%20all%20in%20192.168.1.0%2F24.%20R1%20G0%2F0%20%28192.168.1.1%29%20to%20SW1%20G0%2F1%2C%20SW1%20G0%2F2%20to%20SW2%20G0%2F1%2C%20R2%20G0%2F0%20%28192.168.1.2%29%20to%20SW2%20F0%2F24%2C%20PC1%20%28192.168.1.100%2C%20gateway%20192.168.1.1%29%20on%20SW1%20F0%2F1.%20SW1%20interface%20Vlan1%20192.168.1.11%20and%20SW2%20interface%20Vlan1%20192.168.1.12.%20CDP%20runs%20on%20every%20device%20and%20lldp%20run%20is%20set%20on%20R1%2C%20R2%2C%20SW1%20and%20SW2.%20PC1%20must%20ping%20every%20device.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=14-cdp-lldp-neighbor-discovery-top).
 
 Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-15: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
@@ -150,8 +152,10 @@ ip default-gateway 192.168.1.1
 
 </details>
 
+Este laboratório ajudou? [Dê uma estrela ao repositório](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que outros estudantes de CCNA o encontrem.
+
 ---
 
 [← Anterior](../13-roteamento-entre-vlans-switch-camada-3-svi/) · [Todos os laboratórios do CCNA](../README.md) · [Próximo →](../15-rapid-pvst-root-bridge-portfast-bpdu-guard/)
 
-Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20CDP%20and%20LLDP%20neighbor%20discovery%20lab.%20Two%202911%20routers%20R1%20and%20R2%2C%20two%202960%20switches%20SW1%20and%20SW2%20and%20one%20PC%20PC1%2C%20all%20in%20192.168.1.0%2F24.%20R1%20G0%2F0%20%28192.168.1.1%29%20to%20SW1%20G0%2F1%2C%20SW1%20G0%2F2%20to%20SW2%20G0%2F1%2C%20R2%20G0%2F0%20%28192.168.1.2%29%20to%20SW2%20F0%2F24%2C%20PC1%20%28192.168.1.100%2C%20gateway%20192.168.1.1%29%20on%20SW1%20F0%2F1.%20SW1%20interface%20Vlan1%20192.168.1.11%20and%20SW2%20interface%20Vlan1%20192.168.1.12.%20CDP%20runs%20on%20every%20device%20and%20lldp%20run%20is%20set%20on%20R1%2C%20R2%2C%20SW1%20and%20SW2.%20PC1%20must%20ping%20every%20device.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=14-cdp-lldp-neighbor-discovery).
+Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20CDP%20and%20LLDP%20neighbor%20discovery%20lab.%20Two%202911%20routers%20R1%20and%20R2%2C%20two%202960%20switches%20SW1%20and%20SW2%20and%20one%20PC%20PC1%2C%20all%20in%20192.168.1.0%2F24.%20R1%20G0%2F0%20%28192.168.1.1%29%20to%20SW1%20G0%2F1%2C%20SW1%20G0%2F2%20to%20SW2%20G0%2F1%2C%20R2%20G0%2F0%20%28192.168.1.2%29%20to%20SW2%20F0%2F24%2C%20PC1%20%28192.168.1.100%2C%20gateway%20192.168.1.1%29%20on%20SW1%20F0%2F1.%20SW1%20interface%20Vlan1%20192.168.1.11%20and%20SW2%20interface%20Vlan1%20192.168.1.12.%20CDP%20runs%20on%20every%20device%20and%20lldp%20run%20is%20set%20on%20R1%2C%20R2%2C%20SW1%20and%20SW2.%20PC1%20must%20ping%20every%20device.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=14-cdp-lldp-neighbor-discovery-bottom).

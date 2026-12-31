@@ -1,4 +1,4 @@
-# 1. Sua primeira rede: cabeamento, CLI básica e ping: laboratório do Cisco Packet Tracer (.pkt)
+# 1. Sua primeira rede: cabeamento, CLI básica e ping: laboratório do Cisco Packet Tracer para o CCNA 2.0 (.pkt)
 
 [English](../../1-network-infrastructure-and-connectivity/01-first-network-cli-basics/) · [Español](../../es/01-primera-red-cableado-cli-basica-ping/) · Português
 
@@ -25,6 +25,8 @@ Um roteador, um switch e dois PCs: a primeira rede que todo estudante de CCNA mo
 | [`first-network-cli-basics-start.pkt`](../../1-network-infrastructure-and-connectivity/01-first-network-cli-basics/first-network-cli-basics-start.pkt) | Dispositivos posicionados e cabeados, sem configuração: faça as tarefas aqui |
 | [`first-network-cli-basics-solution.pkt`](../../1-network-infrastructure-and-connectivity/01-first-network-cli-basics/first-network-cli-basics-solution.pkt) | O laboratório pronto |
 | [`first-network-cli-basics-broken.pkt`](../../1-network-infrastructure-and-connectivity/01-first-network-cli-basics/first-network-cli-basics-broken.pkt) | O laboratório pronto com 2 falhas plantadas para achar e corrigir |
+
+**Quer este laboratório com os seus próprios endereços, ou uma nova versão com falhas?** [Monte a partir deste prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20first%20network%20with%20CLI%20basics.%20One%202911%20router%20R1%20and%20one%202960%20switch%20SW1%2C%20with%20R1%20G0%2F0%20cabled%20to%20SW1%20G0%2F1.%20Two%20PCs%2C%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW1%20F0%2F2.%20The%20LAN%20is%20192.168.1.0%2F24%3A%20R1%20G0%2F0%20is%20192.168.1.1%20with%20the%20description%20LAN%2C%20PC1%20is%20192.168.1.10%20and%20PC2%20is%20192.168.1.11%2C%20both%20with%20the%20default%20gateway%20192.168.1.1.%20SW1%20has%20the%20management%20address%20192.168.1.2%20on%20VLAN%201%20and%20the%20default%20gateway%20192.168.1.1.%20Both%20devices%20have%20a%20hostname%2C%20a%20banner%20motd%20that%20says%20Authorized%20access%20only%2C%20and%20no%20ip%20domain-lookup.%20Every%20device%20must%20ping%20every%20other%20device.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=01-first-network-cli-basics-top).
 
 Packet Tracer 9.0 ou mais recente. Testado no Cisco Packet Tracer 9.0.1 em 2026-12-15: todos os testes abaixo passaram lá e cada falha plantada mostrou o seu sintoma.
 
@@ -126,8 +128,10 @@ end
 
 </details>
 
+Este laboratório ajudou? [Dê uma estrela ao repositório](https://github.com/netpilot-labs/ccna-packet-tracer-labs) para que outros estudantes de CCNA o encontrem.
+
 ---
 
 [Todos os laboratórios do CCNA](../README.md) · [Próximo →](../02-cabos-interfaces-velocidade-duplex/)
 
-Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20first%20network%20with%20CLI%20basics.%20One%202911%20router%20R1%20and%20one%202960%20switch%20SW1%2C%20with%20R1%20G0%2F0%20cabled%20to%20SW1%20G0%2F1.%20Two%20PCs%2C%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW1%20F0%2F2.%20The%20LAN%20is%20192.168.1.0%2F24%3A%20R1%20G0%2F0%20is%20192.168.1.1%20with%20the%20description%20LAN%2C%20PC1%20is%20192.168.1.10%20and%20PC2%20is%20192.168.1.11%2C%20both%20with%20the%20default%20gateway%20192.168.1.1.%20SW1%20has%20the%20management%20address%20192.168.1.2%20on%20VLAN%201%20and%20the%20default%20gateway%20192.168.1.1.%20Both%20devices%20have%20a%20hostname%2C%20a%20banner%20motd%20that%20says%20Authorized%20access%20only%2C%20and%20no%20ip%20domain-lookup.%20Every%20device%20must%20ping%20every%20other%20device.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=01-first-network-cli-basics).
+Quer com os seus próprios endereços ou dispositivos? Ele foi montado a partir de um único prompt: [monte a sua versão](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20a%20first%20network%20with%20CLI%20basics.%20One%202911%20router%20R1%20and%20one%202960%20switch%20SW1%2C%20with%20R1%20G0%2F0%20cabled%20to%20SW1%20G0%2F1.%20Two%20PCs%2C%20PC1%20on%20SW1%20F0%2F1%20and%20PC2%20on%20SW1%20F0%2F2.%20The%20LAN%20is%20192.168.1.0%2F24%3A%20R1%20G0%2F0%20is%20192.168.1.1%20with%20the%20description%20LAN%2C%20PC1%20is%20192.168.1.10%20and%20PC2%20is%20192.168.1.11%2C%20both%20with%20the%20default%20gateway%20192.168.1.1.%20SW1%20has%20the%20management%20address%20192.168.1.2%20on%20VLAN%201%20and%20the%20default%20gateway%20192.168.1.1.%20Both%20devices%20have%20a%20hostname%2C%20a%20banner%20motd%20that%20says%20Authorized%20access%20only%2C%20and%20no%20ip%20domain-lookup.%20Every%20device%20must%20ping%20every%20other%20device.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=01-first-network-cli-basics-bottom).

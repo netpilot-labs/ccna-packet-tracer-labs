@@ -2,7 +2,7 @@
 
 [Free CCNA course](../../README.md) · Part 5. AI, and Network Operations and Management · CCNA 200-301 v2.0: 5.5
 
-**Video:** coming
+**Ready now:** the quiz below. **Video:** coming
 
 Run the same command on many devices at once with Ansible: an inventory, a playbook and a module.
 
@@ -18,9 +18,8 @@ Run the same command on many devices at once with Ansible: an inventory, a playb
 
 ## Do this lesson
 
-1. Watch the lesson video (the link above, once it is out).
-2. Take the quiz below without looking at the answers.
-3. Tick lesson 45 in your copy of [PROGRESS.md](../../../PROGRESS.md).
+1. Take the quiz below without looking at the answers.
+2. Tick lesson 45 in your copy of [PROGRESS.md](../../../PROGRESS.md).
 
 ## Quiz
 

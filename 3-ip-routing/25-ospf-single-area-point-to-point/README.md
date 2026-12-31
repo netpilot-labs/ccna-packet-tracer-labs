@@ -1,4 +1,4 @@
-# 25. Single-area OSPF: neighbors on point-to-point links: Cisco Packet Tracer lab (.pkt)
+# 25. Single-area OSPF: neighbors on point-to-point links: Cisco Packet Tracer lab for CCNA 2.0 (.pkt)
 
 English · [Español](../../es/25-ospf-area-unica-punto-a-punto/) · [Português](../../pt/25-ospf-area-unica-ponto-a-ponto/)
 
@@ -25,6 +25,8 @@ Three 2911 routers in a line run single-area OSPF with point-to-point links betw
 | [`ospf-single-area-point-to-point-start.pkt`](ospf-single-area-point-to-point-start.pkt) | Devices placed, named and cabled, nothing else configured: do the tasks here |
 | [`ospf-single-area-point-to-point-solution.pkt`](ospf-single-area-point-to-point-solution.pkt) | The finished lab |
 | [`ospf-single-area-point-to-point-broken.pkt`](ospf-single-area-point-to-point-broken.pkt) | The finished lab with 2 planted faults to find and fix |
+
+**Want this lab with your own addresses, or a new broken version?** [Build it from this prompt](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20single-area%20OSPF%20on%20point-to-point%20links.%20Three%202911%20routers%20in%20a%20line%3A%20R1%20G0%2F0%20to%20R2%20G0%2F0%20on%2010.0.12.0%2F30%20%28R1%20.1%2C%20R2%20.2%29%20and%20R2%20G0%2F1%20to%20R3%20G0%2F0%20on%2010.0.23.0%2F30%20%28R2%20.1%2C%20R3%20.2%29.%20R1%20G0%2F2%20goes%20to%202960%20switch%20SW1%20G0%2F1%20with%20PC1%20on%20SW1%20F0%2F1%2C%20LAN%20192.168.1.0%2F24.%20R3%20G0%2F2%20goes%20to%202960%20switch%20SW3%20G0%2F1%20with%20PC3%20on%20SW3%20F0%2F1%2C%20LAN%20192.168.3.0%2F24.%20Routers%20are%20.1%20on%20their%20LANs%20and%20the%20PCs%20.10%20with%20gateway%20.1.%20OSPF%20process%201%20area%200%20on%20every%20router%20interface%2C%20router%20IDs%201.1.1.1%2C%202.2.2.2%20and%203.3.3.3%2C%20ip%20ospf%20network%20point-to-point%20on%20all%20four%20router-to-router%20interfaces%2C%20and%20the%20two%20LAN%20interfaces%20passive.%20PC1%20must%20ping%20PC3.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=25-ospf-single-area-point-to-point-top).
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
@@ -191,8 +193,10 @@ end
 
 </details>
 
+Did this lab help? [Star the repository](https://github.com/netpilot-labs/ccna-packet-tracer-labs) so other CCNA students can find it.
+
 ---
 
 [← Previous](../../3-ip-routing/24-ipv6-static-routing-slaac/) · [All CCNA labs](../../README.md) · [Next →](../../3-ip-routing/26-ospf-dr-bdr-election-router-id/)
 
-Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20single-area%20OSPF%20on%20point-to-point%20links.%20Three%202911%20routers%20in%20a%20line%3A%20R1%20G0%2F0%20to%20R2%20G0%2F0%20on%2010.0.12.0%2F30%20%28R1%20.1%2C%20R2%20.2%29%20and%20R2%20G0%2F1%20to%20R3%20G0%2F0%20on%2010.0.23.0%2F30%20%28R2%20.1%2C%20R3%20.2%29.%20R1%20G0%2F2%20goes%20to%202960%20switch%20SW1%20G0%2F1%20with%20PC1%20on%20SW1%20F0%2F1%2C%20LAN%20192.168.1.0%2F24.%20R3%20G0%2F2%20goes%20to%202960%20switch%20SW3%20G0%2F1%20with%20PC3%20on%20SW3%20F0%2F1%2C%20LAN%20192.168.3.0%2F24.%20Routers%20are%20.1%20on%20their%20LANs%20and%20the%20PCs%20.10%20with%20gateway%20.1.%20OSPF%20process%201%20area%200%20on%20every%20router%20interface%2C%20router%20IDs%201.1.1.1%2C%202.2.2.2%20and%203.3.3.3%2C%20ip%20ospf%20network%20point-to-point%20on%20all%20four%20router-to-router%20interfaces%2C%20and%20the%20two%20LAN%20interfaces%20passive.%20PC1%20must%20ping%20PC3.%20Do%20not%20ask%20me%20questions.&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=25-ospf-single-area-point-to-point).
+Want this with your own addresses or devices? It was built from one prompt: [make your own version](https://app.netpilot.io/?prompt=Build%20me%20a%20Cisco%20Packet%20Tracer%20file%20for%20single-area%20OSPF%20on%20point-to-point%20links.%20Three%202911%20routers%20in%20a%20line%3A%20R1%20G0%2F0%20to%20R2%20G0%2F0%20on%2010.0.12.0%2F30%20%28R1%20.1%2C%20R2%20.2%29%20and%20R2%20G0%2F1%20to%20R3%20G0%2F0%20on%2010.0.23.0%2F30%20%28R2%20.1%2C%20R3%20.2%29.%20R1%20G0%2F2%20goes%20to%202960%20switch%20SW1%20G0%2F1%20with%20PC1%20on%20SW1%20F0%2F1%2C%20LAN%20192.168.1.0%2F24.%20R3%20G0%2F2%20goes%20to%202960%20switch%20SW3%20G0%2F1%20with%20PC3%20on%20SW3%20F0%2F1%2C%20LAN%20192.168.3.0%2F24.%20Routers%20are%20.1%20on%20their%20LANs%20and%20the%20PCs%20.10%20with%20gateway%20.1.%20OSPF%20process%201%20area%200%20on%20every%20router%20interface%2C%20router%20IDs%201.1.1.1%2C%202.2.2.2%20and%203.3.3.3%2C%20ip%20ospf%20network%20point-to-point%20on%20all%20four%20router-to-router%20interfaces%2C%20and%20the%20two%20LAN%20interfaces%20passive.%20PC1%20must%20ping%20PC3.%20Do%20not%20ask%20me%20questions%2E&utm_source=github&utm_medium=lab&utm_campaign=ccna-labs&utm_content=25-ospf-single-area-point-to-point-bottom).
