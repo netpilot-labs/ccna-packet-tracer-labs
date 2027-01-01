@@ -32,7 +32,7 @@ Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: 
 
 ## Video
 
-[3 VLANs, 3 Faults: Fix This Broken Cisco Packet Tracer Lab](https://www.youtube.com/watch?v=TZIhPIQ1cTM) finds and fixes all three faults in the broken file. Try the file first: the video gives the answers.
+[Router on a Stick Not Working? 3 Faults in Cisco Packet Tracer](https://www.youtube.com/watch?v=TZIhPIQ1cTM) finds and fixes all three faults in the broken file. Try the file first: the video gives the answers.
 
 ## Devices
 
