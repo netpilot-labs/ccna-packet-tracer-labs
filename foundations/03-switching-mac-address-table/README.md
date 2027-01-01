@@ -30,6 +30,10 @@ Four PCs on two switches: watch the MAC address table fill as frames arrive, flo
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-15: every check below passed there, and every planted fault showed its symptom.
 
+## Video
+
+[Cisco Packet Tracer: How a Switch Learns MAC Addresses (CCNA v2.0 Lesson 2)](https://www.youtube.com/watch?v=xtElorRigVA) steps through this lab frame by frame in simulation mode, then finds both faults in the broken file.
+
 ## Devices
 
 | Device | Model | Type |

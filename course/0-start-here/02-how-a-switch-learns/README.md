@@ -2,7 +2,7 @@
 
 [Free CCNA course](../../README.md) · Part 0. Start here · CCNA 200-301 v2.0: groundwork
 
-**Video:** coming
+**Video:** [Cisco Packet Tracer: How a Switch Learns MAC Addresses (CCNA v2.0 Lesson 2)](https://www.youtube.com/watch?v=xtElorRigVA)
 
 Watch a switch fill its MAC address table frame by frame in simulation mode, and see what it does with a frame it cannot place yet.
 
@@ -18,7 +18,7 @@ Watch a switch fill its MAC address table frame by frame in simulation mode, and
 
 ## Do this lesson
 
-1. Watch the lesson video (the link above, once it is out).
+1. Watch the lesson video (the link above).
 2. Open the lab's **start** file in Packet Tracer and do the tasks on its page, then run its checks.
 3. Open the **broken** file and find the planted faults with `show` commands and ping, then compare with the fault list on the lab page.
 4. Take the quiz below without looking at the answers.
