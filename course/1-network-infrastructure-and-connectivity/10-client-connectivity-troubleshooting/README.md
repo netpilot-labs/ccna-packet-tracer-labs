@@ -2,9 +2,9 @@
 
 [Free CCNA course](../../README.md) · Part 1. Network Infrastructure and Connectivity · CCNA 200-301 v2.0: 1.6
 
-**Video:** coming
+**Video:** [Cisco Packet Tracer Troubleshooting: 3 Clients, 4 Faults (DHCP, DNS, Wi-Fi)](https://www.youtube.com/watch?v=Mr89X3hzNe0)
 
-Four clients, four different reasons they cannot get online. Find each one from the client side first.
+Three clients that cannot open one web page, and four faults behind it. Find each one from the client side first.
 
 ## What you learn
 
@@ -18,7 +18,7 @@ Four clients, four different reasons they cannot get online. Find each one from 
 
 ## Do this lesson
 
-1. Watch the lesson video (the link above, once it is out).
+1. Watch the lesson video (the link above).
 2. Open the lab's **start** file in Packet Tracer and do the tasks on its page, then run its checks.
 3. Open the **broken** file and find the planted faults with `show` commands and ping, then compare with the fault list on the lab page.
 4. Take the quiz below without looking at the answers.

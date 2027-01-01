@@ -30,6 +30,10 @@ Three clients that should all open one web page by name: a PC on DHCP, a PC with
 
 Packet Tracer 9.0 or later. Checked in Cisco Packet Tracer 9.0.1 on 2026-12-18: every check below passed there, and every planted fault showed its symptom.
 
+## Video
+
+[Cisco Packet Tracer Troubleshooting: 3 Clients, 4 Faults (DHCP, DNS, Wi-Fi)](https://www.youtube.com/watch?v=Mr89X3hzNe0) works through the broken file: all four faults, one client at a time, then a five-step check for any client that cannot connect.
+
 ## Devices
 
 | Device | Model | Type |
